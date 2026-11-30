@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sporttiviikko</title>
+<meta name="theme-color" content="#0a1a2f">
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: #eef1f5; color: #111;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    font-size: 15px;
+  }
+  header {
+    background: #0a1a2f; color: #fff;
+    padding: 12px 16px; display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap;
+  }
+  .brand { font-weight: 800; font-style: italic; font-size: 22px; letter-spacing: .5px; }
+  .brand span { color: #f26522; }
+  .viikko { font-size: 14px; color: #c9d3df; }
+  main { max-width: 760px; margin: 0 auto; padding: 12px; }
+
+  .suodatin { display: flex; gap: 6px; flex-wrap: wrap; margin: 4px 0 12px; }
+  .suodatin button {
+    border: 1px solid #9aa7b5; background: #fff; color: #0a1a2f;
+    padding: 6px 12px; border-radius: 16px; font-size: 14px; cursor: pointer;
+  }
+  .suodatin button.valittu { background: #0a1a2f; color: #fff; border-color: #0a1a2f; }
+
+  .banneri {
+    background: #fff; border-left: 4px solid #f26522; border-radius: 6px;
+    padding: 10px 12px; margin-bottom: 12px;
+  }
+  .banneri .suomi { color: #1a4fa0; font-weight: 700; }
+
+  details.paiva {
+    background: #fff; border-radius: 8px; margin-bottom: 10px;
+    box-shadow: 0 1px 2px rgba(0,0,0,.08); overflow: hidden;
+  }
+  details.paiva > summary {
+    list-style: none; cursor: pointer; padding: 10px 12px;
+    background: #d5dde6; border-bottom: 1px solid #9aa7b5;
+    font-weight: 700; display: flex; justify-content: space-between;
+  }
+  details.paiva > summary::-webkit-details-marker { display: none; }
+  details.paiva > summary .maara { font-weight: 400; color: #445; font-size: 13px; }
+  details.paiva.tanaan > summary { border-left: 4px solid #f26522; }
+  details.paiva.tanaan > summary .nimi::after {
+    content: "TÄNÄÄN"; margin-left: 8px; font-size: 11px; color: #fff;
+    background: #f26522; padding: 2px 6px; border-radius: 3px; vertical-align: 2px;
+  }
+  details.paiva.mennyt > summary { color: #556; }
+
+  .laji {
+    padding: 6px 12px 2px; font-size: 12px; font-weight: 700;
+    color: #0a1a2f; text-transform: uppercase; letter-spacing: .5px;
+  }
+  table { width: 100%; border-collapse: collapse; }
+  td { padding: 6px 12px; border-bottom: 1px solid #eef1f5; vertical-align: top; }
+  tr:last-child td { border-bottom: none; }
+  td.aika { width: 58px; font-variant-numeric: tabular-nums; color: #333; white-space: nowrap; }
+  td.tulos { width: 74px; text-align: right; font-weight: 700; white-space: nowrap;
+             font-variant-numeric: tabular-nums; }
+  td.tulos small { font-weight: 400; color: #556; }
+  .lyh { display: none; }
+  .tyhja { padding: 10px 12px; color: #667; }
+
+  footer { text-align: center; font-size: 12px; color: #667; padding: 16px; }
+  .virhe { color: #b00020; }
+
+  @media (max-width: 600px) {
+    .nhl .pitka { display: none; }
+    .nhl .lyh { display: inline; }
+    td { padding: 6px 8px; }
+    td.aika { width: 48px; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">SPORTTI <span>VIIKKO</span></div>
+  <div class="viikko" id="otsikko"></div>
+</header>
+<main>
+  <div class="suodatin" id="suodatin"></div>
+  <div id="sisalto">Ladataan…</div>
+</main>
+<footer id="alatunniste"></footer>
+
+<script>
+const TZ = 'Europe/Helsinki';
+const LAJIT = ['Liiga', 'NHL', 'Valioliiga', 'F1', 'WRC'];
+const VKP = ['su', 'ma', 'ti', 'ke', 'to', 'pe', 'la'];
+let data = null;
+let valittuLaji = localStorage.getItem('sv-laji') || 'Kaikki';
+
+function suomiPv(d) {   // Date -> 'YYYY-MM-DD' Suomen aikaa
+  return new Intl.DateTimeFormat('sv-SE', { timeZone: TZ }).format(d);
+}
+function kello(d) {
+  return new Intl.DateTimeFormat('fi-FI', { timeZone: TZ, hour: '2-digit', minute: '2-digit' })
+    .format(d).replace(':', '.');
+}
+function pvTeksti(iso) {    // '2026-12-01' -> 'ti 1.12.'
+  const [y, m, p] = iso.split('-').map(Number);
+  const d = new Date(Date.UTC(y, m - 1, p, 12));
+  return `${VKP[d.getUTCDay()]} ${p}.${m}.`;
+}
+function esc(s) {
+  return String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+}
+
+function rivi(t) {
+  const alku = new Date(t.alku);
+  const aika = t.aikaAuki ? 'avoin' : kello(alku);
+  let ottelu, tulos = '';
+  if (t.laji === 'F1') {
+    ottelu = `<b>${esc(t.osa)}</b> – ${esc(t.nimi)}`;
+  } else if (t.laji === 'NHL') {
+    ottelu = `<span class="pitka">${esc(t.koti)} – ${esc(t.vieras)}</span>` +
+             `<span class="lyh">${esc(t.kotiLyh)} – ${esc(t.vierasLyh)}</span>`;
+  } else {
+    ottelu = `${esc(t.koti)} – ${esc(t.vieras)}`;
+  }
+  if (t.tulos) {
+    tulos = `${t.tulos[0]}–${t.tulos[1]}` + (t.lisa ? ` <small>${t.lisa}</small>` : '');
+  }
+  return `<tr><td class="aika">${aika}</td><td>${ottelu}</td><td class="tulos">${tulos}</td></tr>`;
+}
+
+function piirra() {
+  const v = data.viikko;
+  document.getElementById('otsikko').textContent =
+    `Viikko ${v.numero} · ${pvTeksti(v.alku).slice(3)}–${pvTeksti(v.loppu).slice(3)}`;
+
+  // Lajivalitsin: vain lajit, joilla on tällä viikolla jotain
+  const loytyy = LAJIT.filter(l => data.tapahtumat.some(t => t.laji === l));
+  if (valittuLaji !== 'Kaikki' && !loytyy.includes(valittuLaji)) valittuLaji = 'Kaikki';
+  document.getElementById('suodatin').innerHTML = ['Kaikki', ...loytyy].map(l =>
+    `<button class="${l === valittuLaji ? 'valittu' : ''}" data-laji="${l}">${l}</button>`).join('');
+
+  const nayta = t => valittuLaji === 'Kaikki' || t.laji === valittuLaji;
+  let html = '';
+
+  // Monipäiväiset (WRC) bannerina
+  for (const t of data.tapahtumat.filter(t => t.laji === 'WRC' && nayta(t))) {
+    html += `<div class="banneri">🏁 <b>WRC</b> – <span class="${t.suomi ? 'suomi' : ''}">${esc(t.nimi)}</span>
+             ${pvTeksti(t.alku)}–${pvTeksti(t.loppu).slice(3)}</div>`;
+  }
+
+  // Päivät ma–su
+  const tanaan = suomiPv(new Date());
+  const [y, m, p] = v.alku.split('-').map(Number);
+  let yhtaan = false;
+  for (let i = 0; i < 7; i++) {
+    const pv = new Date(Date.UTC(y, m - 1, p + i, 12)).toISOString().slice(0, 10);
+    const paivan = data.tapahtumat.filter(t => t.laji !== 'WRC' && nayta(t) && suomiPv(new Date(t.alku)) === pv);
+    if (!paivan.length) continue;
+    yhtaan = true;
+    const mennyt = pv < tanaan;
+    const luokka = pv === tanaan ? 'tanaan' : (mennyt ? 'mennyt' : '');
+    html += `<details class="paiva ${luokka}" ${mennyt ? '' : 'open'}>
+      <summary><span class="nimi">${pvTeksti(pv)}</span><span class="maara">${paivan.length} kpl</span></summary>`;
+    // Lajit päivän sisällä sen mukaan, mikä alkaa ensimmäisenä
+    const jarjestys = [...new Set(paivan.map(t => t.laji))];
+    for (const laji of jarjestys) {
+      const rivit = paivan.filter(t => t.laji === laji);
+      if (!rivit.length) continue;
+      html += `<div class="laji">${laji}</div><table class="${laji.toLowerCase()}">${rivit.map(rivi).join('')}</table>`;
+    }
+    html += `</details>`;
+  }
+  if (!yhtaan && !html) html = `<div class="tyhja">Ei otteluita tällä viikolla.</div>`;
+  document.getElementById('sisalto').innerHTML = html;
+
+  const p2 = new Date(data.paivitetty);
+  let ala = `Päivitetty ${pvTeksti(suomiPv(p2))} klo ${kello(p2)}`;
+  const virheet = Object.keys(data.virheet || {});
+  if (virheet.length) ala += ` · <span class="virhe">ei tietoja: ${virheet.join(', ')}</span>`;
+  document.getElementById('alatunniste').innerHTML = ala;
+}
+
+document.getElementById('suodatin').addEventListener('click', e => {
+  const l = e.target.dataset.laji;
+  if (!l) return;
+  valittuLaji = l;
+  try { localStorage.setItem('sv-laji', l); } catch (_) {}
+  piirra();
+});
+
+fetch('viikko.json?t=' + Date.now())
+  .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+  .then(j => { data = j; piirra(); })
+  .catch(e => { document.getElementById('sisalto').textContent = 'Tietojen haku epäonnistui (' + e.message + ').'; });
+</script>
+</body>
+</html>
