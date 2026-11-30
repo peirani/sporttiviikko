@@ -109,7 +109,16 @@ def liiga(alku, loppu):
                 if sarja == "runkosarja":
                     raise
                 continue  # playoffs-sarjaa ei ole syksyllä
-            for g in data if isinstance(data, list) else []:
+            # Päiväkohtainen haku palauttaa olion {"games": [...], ...},
+            # viikkohaku pelkän listan – hyväksytään molemmat.
+            if isinstance(data, dict):
+                pelit = data.get("games")
+                if pelit is None:
+                    print(f"  Liiga {sarja} {pv}: tuntematon muoto, avaimet {list(data)[:8]}")
+                    pelit = []
+            else:
+                pelit = data
+            for g in pelit:
                 if g["id"] in nahty:
                     continue
                 t = utc(g["start"])
