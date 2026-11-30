@@ -56,9 +56,15 @@
   details.paiva.mennyt > summary { color: #556; }
 
   .laji {
-    padding: 6px 12px 2px; font-size: 12px; font-weight: 700;
-    color: #0a1a2f; text-transform: uppercase; letter-spacing: .5px;
+    display: flex; justify-content: space-between; align-items: baseline;
+    padding: 7px 12px 6px 9px; margin-top: 2px;
+    background: #f3f5f8; border-top: 1px solid #d5dde6; border-bottom: 1px solid #d5dde6;
+    border-left: 3px solid #f26522;
+    font-size: 13px; font-weight: 800; color: #0a1a2f;
+    text-transform: uppercase; letter-spacing: .6px;
   }
+  .laji small { font-weight: 400; color: #667; text-transform: none; letter-spacing: 0; font-size: 12px; }
+  details.paiva > summary + .laji { margin-top: 0; border-top: none; }
   table { width: 100%; border-collapse: collapse; }
   td { padding: 6px 12px; border-bottom: 1px solid #eef1f5; vertical-align: top; }
   tr:last-child td { border-bottom: none; }
@@ -170,7 +176,7 @@ function piirra() {
     for (const laji of jarjestys) {
       const rivit = paivan.filter(t => t.laji === laji);
       if (!rivit.length) continue;
-      html += `<div class="laji">${laji}</div><table class="${laji.toLowerCase()}">${rivit.map(rivi).join('')}</table>`;
+      html += `<div class="laji">${laji}<small>${rivit.length} kpl</small></div><table class="${laji.toLowerCase()}">${rivit.map(rivi).join('')}</table>`;
     }
     html += `</details>`;
   }
