@@ -180,6 +180,40 @@ def valioliiga(alku, loppu):
     return tulos
 
 
+# ---------------------------------------------------------------- Mestarien liiga
+CL_NIMET = {"Paris": "PSG", "Atleti": "Atlético", "S. Bratislava": "Slovan Bratislava"}
+
+
+def mestarienliiga(alku, loppu):
+    ma = alku.date()
+    su = (alku + timedelta(days=6)).date()
+    data = hae("https://match.uefa.com/v5/matches?competitionId=1"
+               f"&fromDate={ma.isoformat()}&toDate={su.isoformat()}"
+               "&order=ASC&offset=0&limit=100")
+    tulos = []
+    for m in data:
+        t = utc(m["kickOffTime"]["dateTime"])
+        if not (alku <= t < loppu):
+            continue
+        h, a = m["homeTeam"], m["awayTeam"]
+        st = m.get("status", "")
+        tila = {"FINISHED": "paattynyt", "LIVE": "kaynnissa"}.get(st, "tulossa")
+        sc = (m.get("score") or {}).get("total")
+        syy = ((m.get("winner") or {}).get("match") or {}).get("reason", "")
+        lisa = "rp" if "PENALT" in syy else ("ja" if "EXTRA" in syy else "")
+        nimi = lambda x: CL_NIMET.get(x["internationalName"], x["internationalName"])
+        tulos.append({
+            "laji": "Mestarien liiga",
+            "alku": iso(t),
+            "koti": nimi(h),
+            "vieras": nimi(a),
+            "tila": tila,
+            "tulos": [sc["home"], sc["away"]] if sc and tila != "tulossa" else None,
+            "lisa": lisa,
+        })
+    return tulos
+
+
 # ---------------------------------------------------------------- F1
 def f1(alku, loppu):
     tulos = []
@@ -220,7 +254,8 @@ def wrc(alku, loppu):
     return tulos
 
 
-LAHTEET = [("NHL", nhl), ("Liiga", liiga), ("Valioliiga", valioliiga), ("F1", f1), ("WRC", wrc)]
+LAHTEET = [("NHL", nhl), ("Liiga", liiga), ("Valioliiga", valioliiga),
+           ("Mestarien liiga", mestarienliiga), ("F1", f1), ("WRC", wrc)]
 
 
 def main():
