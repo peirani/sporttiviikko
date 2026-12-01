@@ -99,7 +99,7 @@
 
 <script>
 const TZ = 'Europe/Helsinki';
-const LAJIT = ['Liiga', 'NHL', 'Valioliiga', 'Mestarien liiga', 'F1', 'WRC'];
+const LAJIT = ['MM-kiekko', 'Liiga', 'NHL', 'Valioliiga', 'Mestarien liiga', 'F1', 'WRC'];
 const VKP = ['su', 'ma', 'ti', 'ke', 'to', 'pe', 'la'];
 let data = null;
 let valittuLaji = localStorage.getItem('sv-laji') || 'Kaikki';
@@ -129,6 +129,8 @@ function rivi(t) {
   } else if (t.laji === 'NHL') {
     ottelu = `<span class="pitka">${esc(t.koti)} – ${esc(t.vieras)}</span>` +
              `<span class="lyh">${esc(t.kotiLyh)} – ${esc(t.vierasLyh)}</span>`;
+  } else if (!t.vieras) {
+    ottelu = esc(t.koti);              // esim. MM-kisojen puolivälierä, joukkueet vielä auki
   } else {
     ottelu = `${esc(t.koti)} – ${esc(t.vieras)}`;
   }

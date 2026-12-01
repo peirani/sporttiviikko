@@ -214,6 +214,107 @@ def mestarienliiga(alku, loppu):
     return tulos
 
 
+# ---------------------------------------------------------------- Jääkiekon MM 2027
+# IIHF:n otteluohjelma (versio 8.9.2026). Ajat paikallista aikaa GMT+2 (= Suomen aika -1 h).
+# Muoto: päivä toukokuuta | klo | lohko | koti | vieras  (jatkopeleissä nimi, joukkueet TBD)
+MM_2027 = """
+13|20:20|A|SUI|GER
+14|16:20|B|CZE|NOR
+14|16:20|A|UKR|SWE
+14|20:20|B|CAN|USA
+14|20:20|A|FIN|LAT
+15|12:20|B|SVK|DEN
+15|16:20|A|SUI|SLO
+15|16:20|B|KAZ|CZE
+15|20:20|A|AUT|GER
+15|20:20|B|HUN|CAN
+16|12:20|A|SWE|LAT
+16|12:20|B|SVK|KAZ
+16|16:20|A|SUI|FIN
+16|16:20|B|HUN|DEN
+16|20:20|A|GER|UKR
+16|20:20|B|NOR|USA
+17|16:20|A|SLO|SWE
+17|16:20|B|CAN|NOR
+17|20:20|A|AUT|FIN
+17|20:20|B|USA|CZE
+18|16:20|A|UKR|AUT
+18|16:20|B|KAZ|DEN
+18|20:20|A|LAT|SUI
+18|20:20|B|SVK|HUN
+19|16:20|A|GER|FIN
+19|16:20|B|USA|KAZ
+19|20:20|A|SLO|UKR
+19|20:20|B|CZE|HUN
+20|16:20|A|SWE|AUT
+20|16:20|B|CAN|SVK
+20|20:20|A|GER|SLO
+20|20:20|B|DEN|NOR
+21|16:20|A|LAT|UKR
+21|16:20|B|CAN|KAZ
+21|20:20|A|SWE|SUI
+21|20:20|B|USA|HUN
+22|12:20|A|AUT|SLO
+22|12:20|B|NOR|KAZ
+22|16:20|A|LAT|GER
+22|16:20|B|DEN|CZE
+22|20:20|A|FIN|UKR
+22|20:20|B|SVK|USA
+23|16:20|A|SUI|AUT
+23|16:20|B|HUN|NOR
+23|20:20|A|FIN|SWE
+23|20:20|B|DEN|CAN
+24|16:20|A|SLO|LAT
+24|16:20|B|KAZ|HUN
+24|20:20|A|UKR|SUI
+24|20:20|B|CZE|SVK
+25|12:20|A|FIN|SLO
+25|12:20|B|USA|DEN
+25|16:20|A|LAT|AUT
+25|16:20|B|NOR|SVK
+25|20:20|A|GER|SWE
+25|20:20|B|CZE|CAN
+27|16:20|PV|Puolivälierä|
+27|16:20|PV|Puolivälierä|
+27|20:20|PV|Puolivälierä|
+27|20:20|PV|Puolivälierä|
+29|14:20|VV|Välierä|
+29|18:20|VV|Välierä|
+30|15:20|PR|Pronssiottelu|
+30|20:20|FI|Finaali|
+"""
+MM_MAAT = {"SUI": "Sveitsi", "GER": "Saksa", "CZE": "Tšekki", "NOR": "Norja", "UKR": "Ukraina",
+           "SWE": "Ruotsi", "CAN": "Kanada", "USA": "USA", "FIN": "Suomi", "LAT": "Latvia",
+           "SVK": "Slovakia", "DEN": "Tanska", "SLO": "Slovenia", "KAZ": "Kazakstan",
+           "AUT": "Itävalta", "HUN": "Unkari"}
+
+
+def mm_kisat(alku, loppu):
+    tulos = []
+    for r in MM_2027.strip().splitlines():
+        pv, klo, lohko, a, b = r.split("|")
+        h, m = map(int, klo.split(":"))
+        t = datetime(2027, 5, int(pv), h, m, tzinfo=timezone(timedelta(hours=2)))
+        if not (alku <= t < loppu):
+            continue
+        if lohko in ("A", "B"):
+            koti, vieras = MM_MAAT[a], MM_MAAT[b]
+            sarja = f"Lohko {lohko}"
+        else:
+            koti, vieras, sarja = a, "", ""
+        tulos.append({
+            "laji": "MM-kiekko",
+            "alku": iso(t),
+            "koti": koti,
+            "vieras": vieras,
+            "tila": "tulossa",
+            "tulos": None,
+            "lisa": "",
+            "sarja": sarja,
+        })
+    return tulos
+
+
 # ---------------------------------------------------------------- F1
 def f1(alku, loppu):
     tulos = []
@@ -255,7 +356,8 @@ def wrc(alku, loppu):
 
 
 LAHTEET = [("NHL", nhl), ("Liiga", liiga), ("Valioliiga", valioliiga),
-           ("Mestarien liiga", mestarienliiga), ("F1", f1), ("WRC", wrc)]
+           ("Mestarien liiga", mestarienliiga),
+           ("MM-kiekko", mm_kisat), ("F1", f1), ("WRC", wrc)]
 
 
 def main():
