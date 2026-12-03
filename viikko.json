@@ -1,5 +1,5 @@
 {
- "paivitetty": "2026-12-01T22:28:42Z",
+ "paivitetty": "2026-12-03T03:39:58Z",
  "viikko": {
   "alku": "2026-11-30",
   "loppu": "2026-12-06",
@@ -137,8 +137,11 @@
    "vieras": "Calgary Flames",
    "kotiLyh": "DET",
    "vierasLyh": "CGY",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    1,
+    3
+   ],
    "lisa": ""
   },
   {
@@ -148,8 +151,11 @@
    "vieras": "Florida Panthers",
    "kotiLyh": "NYI",
    "vierasLyh": "FLA",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    3,
+    6
+   ],
    "lisa": ""
   },
   {
@@ -159,8 +165,11 @@
    "vieras": "Vancouver Canucks",
    "kotiLyh": "WSH",
    "vierasLyh": "VAN",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    3,
+    0
+   ],
    "lisa": ""
   },
   {
@@ -170,8 +179,11 @@
    "vieras": "San Jose Sharks",
    "kotiLyh": "NJD",
    "vierasLyh": "SJS",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    5,
+    2
+   ],
    "lisa": ""
   },
   {
@@ -181,8 +193,11 @@
    "vieras": "Colorado Avalanche",
    "kotiLyh": "BOS",
    "vierasLyh": "COL",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    3,
+    6
+   ],
    "lisa": ""
   },
   {
@@ -192,9 +207,12 @@
    "vieras": "Buffalo Sabres",
    "kotiLyh": "EDM",
    "vierasLyh": "BUF",
-   "tila": "tulossa",
-   "tulos": null,
-   "lisa": ""
+   "tila": "paattynyt",
+   "tulos": [
+    3,
+    2
+   ],
+   "lisa": "vl"
   },
   {
    "laji": "NHL",
@@ -203,8 +221,11 @@
    "vieras": "Dallas Stars",
    "kotiLyh": "SEA",
    "vierasLyh": "DAL",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    2,
+    4
+   ],
    "lisa": ""
   },
   {
@@ -214,9 +235,12 @@
    "vieras": "Minnesota Wild",
    "kotiLyh": "ANA",
    "vierasLyh": "MIN",
-   "tila": "tulossa",
-   "tulos": null,
-   "lisa": ""
+   "tila": "paattynyt",
+   "tulos": [
+    4,
+    5
+   ],
+   "lisa": "ja"
   },
   {
    "laji": "NHL",
@@ -225,17 +249,23 @@
    "vieras": "Vegas Golden Knights",
    "kotiLyh": "LAK",
    "vierasLyh": "VGK",
-   "tila": "tulossa",
-   "tulos": null,
-   "lisa": ""
+   "tila": "paattynyt",
+   "tulos": [
+    4,
+    3
+   ],
+   "lisa": "vl"
   },
   {
    "laji": "Liiga",
    "alku": "2026-12-02T16:30:00Z",
    "koti": "Ässät",
    "vieras": "JYP",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    1,
+    3
+   ],
    "lisa": "",
    "sarja": ""
   },
@@ -244,8 +274,11 @@
    "alku": "2026-12-02T16:30:00Z",
    "koti": "Ilves",
    "vieras": "Kärpät",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    3,
+    1
+   ],
    "lisa": "",
    "sarja": ""
   },
@@ -254,8 +287,11 @@
    "alku": "2026-12-02T16:30:00Z",
    "koti": "KalPa",
    "vieras": "HPK",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    5,
+    4
+   ],
    "lisa": "",
    "sarja": ""
   },
@@ -264,8 +300,11 @@
    "alku": "2026-12-02T16:30:00Z",
    "koti": "K-Espoo",
    "vieras": "SaiPa",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    3,
+    2
+   ],
    "lisa": "",
    "sarja": ""
   },
@@ -274,8 +313,11 @@
    "alku": "2026-12-02T16:30:00Z",
    "koti": "KooKoo",
    "vieras": "Lukko",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    2,
+    5
+   ],
    "lisa": "",
    "sarja": ""
   },
@@ -284,9 +326,12 @@
    "alku": "2026-12-02T16:30:00Z",
    "koti": "Pelicans",
    "vieras": "TPS",
-   "tila": "tulossa",
-   "tulos": null,
-   "lisa": "",
+   "tila": "paattynyt",
+   "tulos": [
+    1,
+    2
+   ],
+   "lisa": "ja",
    "sarja": ""
   },
   {
@@ -294,8 +339,11 @@
    "alku": "2026-12-02T16:30:00Z",
    "koti": "Jokerit",
    "vieras": "Sport",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    4,
+    1
+   ],
    "lisa": "",
    "sarja": ""
   },
@@ -304,8 +352,11 @@
    "alku": "2026-12-02T19:30:00Z",
    "koti": "Liverpool",
    "vieras": "Sunderland",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    2,
+    1
+   ],
    "lisa": "",
    "aikaAuki": false
   },
@@ -314,8 +365,11 @@
    "alku": "2026-12-02T19:30:00Z",
    "koti": "Man City",
    "vieras": "Leeds",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    2,
+    0
+   ],
    "lisa": "",
    "aikaAuki": false
   },
@@ -324,8 +378,11 @@
    "alku": "2026-12-02T20:15:00Z",
    "koti": "Aston Villa",
    "vieras": "Everton",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    2,
+    1
+   ],
    "lisa": "",
    "aikaAuki": false
   },
@@ -334,8 +391,11 @@
    "alku": "2026-12-02T20:15:00Z",
    "koti": "Brentford",
    "vieras": "Arsenal",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    1,
+    1
+   ],
    "lisa": "",
    "aikaAuki": false
   },
@@ -344,8 +404,11 @@
    "alku": "2026-12-02T20:15:00Z",
    "koti": "Newcastle",
    "vieras": "Man Utd",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    2,
+    1
+   ],
    "lisa": "",
    "aikaAuki": false
   },
@@ -356,8 +419,11 @@
    "vieras": "Tampa Bay Lightning",
    "kotiLyh": "MTL",
    "vierasLyh": "TBL",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    1,
+    2
+   ],
    "lisa": ""
   },
   {
@@ -367,8 +433,11 @@
    "vieras": "Pittsburgh Penguins",
    "kotiLyh": "STL",
    "vierasLyh": "PIT",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    2,
+    3
+   ],
    "lisa": ""
   },
   {
@@ -378,8 +447,11 @@
    "vieras": "Winnipeg Jets",
    "kotiLyh": "UTA",
    "vierasLyh": "WPG",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "kaynnissa",
+   "tulos": [
+    2,
+    2
+   ],
    "lisa": ""
   },
   {
