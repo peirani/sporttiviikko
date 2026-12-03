@@ -15,8 +15,9 @@ TZ = ZoneInfo("Europe/Helsinki")
 UA = {"User-Agent": "Mozilla/5.0 (Sporttiviikko; github.com/peirani/sporttiviikko)",
       "Accept": "application/json"}
 
-# Valioliigan suosikit (FPL:n joukkue-id:t kaudella 2026–27)
-PL_SUOSIKIT = {1, 2, 12, 14, 15, 16}  # Arsenal, Aston Villa, Ipswich, Liverpool, Man City, Man Utd
+# Valioliiga: kaikki ottelut (3.12.2026 alkaen). Jos halutaan taas rajata suosikkeihin,
+# laita tähän FPL:n joukkue-id:t, esim. {1, 2, 12, 14, 15, 16}. Tyhjä = kaikki joukkueet.
+PL_SUOSIKIT = set()
 
 # WRC 2027 -kalenteri (sama kuin Ralli Livessä)
 WRC_KAUSI = [
@@ -155,7 +156,7 @@ def valioliiga(alku, loppu):
     for f in hae("https://fantasy.premierleague.com/api/fixtures/"):
         if not f.get("kickoff_time"):
             continue
-        if f["team_h"] not in PL_SUOSIKIT and f["team_a"] not in PL_SUOSIKIT:
+        if PL_SUOSIKIT and f["team_h"] not in PL_SUOSIKIT and f["team_a"] not in PL_SUOSIKIT:
             continue
         t = utc(f["kickoff_time"])
         if not (alku <= t < loppu):
