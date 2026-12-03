@@ -2,7 +2,8 @@ name: Hae viikon ottelut
 
 on:
   schedule:
-    - cron: "7 4 * * *"   # joka aamu 04.07 UTC = 06.07 talviaikaan, 07.07 kesäaikaan
+      - cron: "7 7 * * *"    # aamu 09.07 Suomen aikaa: yön NHL-pelit päättyneet
+      - cron: "37 21 * * *"  # ilta 23.37 Suomen aikaa: illan Liiga-pelit päättyneet
   workflow_dispatch:       # "Run workflow" -nappi käsiajoa varten
 
 permissions:
