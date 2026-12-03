@@ -91,7 +91,7 @@ def nhl(alku, loppu):
                     "kotiLyh": h.get("abbrev"),
                     "vierasLyh": a.get("abbrev"),
                     "tila": tila,
-                    "tulos": [h["score"], a["score"]] if "score" in h and "score" in a else None,
+                    "tulos": [h["score"], a["score"]] if tila != "tulossa" and "score" in h and "score" in a else None,
                     "lisa": lisa,
                 })
     return tulos
@@ -360,13 +360,11 @@ LAHTEET = [("NHL", nhl), ("Liiga", liiga), ("Valioliiga", valioliiga),
            ("MM-kiekko", mm_kisat), ("F1", f1), ("WRC", wrc)]
 
 
-def main():
-    nyt = datetime.now(TZ)
-    paiva = date.fromisoformat(sys.argv[1]) if len(sys.argv) > 1 else nyt.date()
-    ma = paiva - timedelta(days=paiva.weekday())
+def hae_viikko(ma, otsikko):
+    """Hakee yhden viikon (ma–su) tapahtumat kaikista lähteistä."""
     alku = datetime.combine(ma, time(0), TZ)
     loppu = alku + timedelta(days=7)
-
+    print(f"--- {otsikko}: viikko {ma.isocalendar()[1]} ({ma.isoformat()}) ---")
     tapahtumat, virheet = [], {}
     for nimi, fn in LAHTEET:
         try:
@@ -376,10 +374,8 @@ def main():
         except Exception as e:
             virheet[nimi] = f"{type(e).__name__}: {e}"
             print(f"{nimi}: VIRHE {virheet[nimi]}")
-
     tapahtumat.sort(key=lambda x: (x["alku"], x["laji"]))
-    ulos = {
-        "paivitetty": iso(datetime.now(timezone.utc)),
+    return {
         "viikko": {
             "alku": ma.isoformat(),
             "loppu": (ma + timedelta(days=6)).isoformat(),
@@ -388,9 +384,23 @@ def main():
         "tapahtumat": tapahtumat,
         "virheet": virheet,
     }
+
+
+def main():
+    nyt = datetime.now(TZ)
+    paiva = date.fromisoformat(sys.argv[1]) if len(sys.argv) > 1 else nyt.date()
+    ma = paiva - timedelta(days=paiva.weekday())
+
+    ulos = hae_viikko(ma, "Tämä viikko")
+    ulos["seuraava"] = hae_viikko(ma + timedelta(days=7), "Ensi viikko")
+    ulos["paivitetty"] = iso(datetime.now(timezone.utc))
+
     with open("viikko.json", "w", encoding="utf-8") as f:
         json.dump(ulos, f, ensure_ascii=False, indent=1)
-    print(f"Viikko {ulos['viikko']['numero']}: {len(tapahtumat)} tapahtumaa, virheitä {len(virheet)}")
+    s = ulos["seuraava"]
+    print(f"Valmis: tämä viikko {len(ulos['tapahtumat'])} tapahtumaa, "
+          f"ensi viikko {len(s['tapahtumat'])} tapahtumaa, "
+          f"virheitä {len(ulos['virheet']) + len(s['virheet'])}")
 
 
 if __name__ == "__main__":

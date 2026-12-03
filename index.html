@@ -75,6 +75,12 @@
   .lyh { display: none; }
   .tyhja { padding: 10px 12px; color: #667; }
 
+  .ensiviikko {
+    margin: 22px 0 10px; padding: 0 2px 6px; border-bottom: 2px solid #9aa7b5;
+    font-weight: 800; font-size: 17px; color: #0a1a2f;
+  }
+  .ensiviikko span { font-weight: 400; font-size: 14px; color: #445; }
+
   footer { text-align: center; font-size: 12px; color: #667; padding: 16px; }
   .virhe { color: #b00020; }
 
@@ -136,61 +142,82 @@ function rivi(t) {
   }
   if (t.tulos) {
     tulos = `${t.tulos[0]}–${t.tulos[1]}` + (t.lisa ? ` <small>${t.lisa}</small>` : '');
+    if (t.tila === 'kaynnissa') tulos += ' <small>kesk.</small>';   // peli oli kesken hakuhetkellä
   }
   return `<tr><td class="aika">${aika}</td><td>${ottelu}</td><td class="tulos">${tulos}</td></tr>`;
 }
 
+const auki = new Map();   // käyttäjän avaamat/sulkemat päivät säilyvät uudelleenpiirrossa
+
+function vkTeksti(v) {
+  return `${pvTeksti(v.alku).slice(3)}–${pvTeksti(v.loppu).slice(3)}`;
+}
+
+// Piirtää yhden viikon päivät. ensi=true: päivät oletuksena kiinni, ei TÄNÄÄN-merkintää.
+function viikkoHtml(vk, nayta, ensi) {
+  let html = '';
+  // Monipäiväiset (WRC) bannerina
+  for (const t of vk.tapahtumat.filter(t => t.laji === 'WRC' && nayta(t))) {
+    html += `<div class="banneri">🏁 <b>WRC</b> – <span class="${t.suomi ? 'suomi' : ''}">${esc(t.nimi)}</span>
+             ${pvTeksti(t.alku)}–${pvTeksti(t.loppu).slice(3)}</div>`;
+  }
+  const tanaan = suomiPv(new Date());
+  const [y, m, p] = vk.viikko.alku.split('-').map(Number);
+  let paivia = 0;
+  for (let i = 0; i < 7; i++) {
+    const pv = new Date(Date.UTC(y, m - 1, p + i, 12)).toISOString().slice(0, 10);
+    const paivan = vk.tapahtumat.filter(t => t.laji !== 'WRC' && nayta(t) && suomiPv(new Date(t.alku)) === pv);
+    if (!paivan.length) continue;
+    paivia++;
+    const mennyt = !ensi && pv < tanaan;
+    const luokka = ensi ? 'ensi' : (pv === tanaan ? 'tanaan' : (mennyt ? 'mennyt' : ''));
+    const oletus = !(ensi || mennyt);
+    const avoin = auki.has(pv) ? auki.get(pv) : oletus;
+    html += `<details class="paiva ${luokka}" data-pv="${pv}" ${avoin ? 'open' : ''}>
+      <summary><span class="nimi">${pvTeksti(pv)}</span><span class="maara">${paivan.length} kpl</span></summary>`;
+    // Lajit päivän sisällä sen mukaan, mikä alkaa ensimmäisenä
+    for (const laji of [...new Set(paivan.map(t => t.laji))]) {
+      const rivit = paivan.filter(t => t.laji === laji);
+      html += `<div class="laji">${laji}<small>${rivit.length} kpl</small></div><table class="${laji.toLowerCase()}">${rivit.map(rivi).join('')}</table>`;
+    }
+    html += `</details>`;
+  }
+  if (!paivia && !html) html = `<div class="tyhja">Ei otteluita.</div>`;
+  return html;
+}
+
 function piirra() {
   const v = data.viikko;
-  document.getElementById('otsikko').textContent =
-    `Viikko ${v.numero} · ${pvTeksti(v.alku).slice(3)}–${pvTeksti(v.loppu).slice(3)}`;
+  const ensi = data.seuraava;
+  document.getElementById('otsikko').textContent = `Viikko ${v.numero} · ${vkTeksti(v)}`;
 
-  // Lajivalitsin: vain lajit, joilla on tällä viikolla jotain
-  const loytyy = LAJIT.filter(l => data.tapahtumat.some(t => t.laji === l));
+  // Lajivalitsin: lajit, joilla on tällä tai ensi viikolla jotain
+  const kaikki = data.tapahtumat.concat(ensi ? ensi.tapahtumat : []);
+  const loytyy = LAJIT.filter(l => kaikki.some(t => t.laji === l));
   if (valittuLaji !== 'Kaikki' && !loytyy.includes(valittuLaji)) valittuLaji = 'Kaikki';
   document.getElementById('suodatin').innerHTML = ['Kaikki', ...loytyy].map(l =>
     `<button class="${l === valittuLaji ? 'valittu' : ''}" data-laji="${l}">${l}</button>`).join('');
 
   const nayta = t => valittuLaji === 'Kaikki' || t.laji === valittuLaji;
-  let html = '';
-
-  // Monipäiväiset (WRC) bannerina
-  for (const t of data.tapahtumat.filter(t => t.laji === 'WRC' && nayta(t))) {
-    html += `<div class="banneri">🏁 <b>WRC</b> – <span class="${t.suomi ? 'suomi' : ''}">${esc(t.nimi)}</span>
-             ${pvTeksti(t.alku)}–${pvTeksti(t.loppu).slice(3)}</div>`;
+  let html = viikkoHtml(data, nayta, false);
+  if (ensi) {
+    html += `<div class="ensiviikko">Ensi viikko <span>· viikko ${ensi.viikko.numero} · ${vkTeksti(ensi.viikko)}</span></div>`;
+    html += viikkoHtml(ensi, nayta, true);
   }
-
-  // Päivät ma–su
-  const tanaan = suomiPv(new Date());
-  const [y, m, p] = v.alku.split('-').map(Number);
-  let yhtaan = false;
-  for (let i = 0; i < 7; i++) {
-    const pv = new Date(Date.UTC(y, m - 1, p + i, 12)).toISOString().slice(0, 10);
-    const paivan = data.tapahtumat.filter(t => t.laji !== 'WRC' && nayta(t) && suomiPv(new Date(t.alku)) === pv);
-    if (!paivan.length) continue;
-    yhtaan = true;
-    const mennyt = pv < tanaan;
-    const luokka = pv === tanaan ? 'tanaan' : (mennyt ? 'mennyt' : '');
-    html += `<details class="paiva ${luokka}" ${mennyt ? '' : 'open'}>
-      <summary><span class="nimi">${pvTeksti(pv)}</span><span class="maara">${paivan.length} kpl</span></summary>`;
-    // Lajit päivän sisällä sen mukaan, mikä alkaa ensimmäisenä
-    const jarjestys = [...new Set(paivan.map(t => t.laji))];
-    for (const laji of jarjestys) {
-      const rivit = paivan.filter(t => t.laji === laji);
-      if (!rivit.length) continue;
-      html += `<div class="laji">${laji}<small>${rivit.length} kpl</small></div><table class="${laji.toLowerCase()}">${rivit.map(rivi).join('')}</table>`;
-    }
-    html += `</details>`;
-  }
-  if (!yhtaan && !html) html = `<div class="tyhja">Ei otteluita tällä viikolla.</div>`;
   document.getElementById('sisalto').innerHTML = html;
 
   const p2 = new Date(data.paivitetty);
   let ala = `Päivitetty ${pvTeksti(suomiPv(p2))} klo ${kello(p2)}`;
-  const virheet = Object.keys(data.virheet || {});
+  const virheet = [...new Set(Object.keys(data.virheet || {}).concat(Object.keys((ensi && ensi.virheet) || {})))];
   if (virheet.length) ala += ` · <span class="virhe">ei tietoja: ${virheet.join(', ')}</span>`;
   document.getElementById('alatunniste').innerHTML = ala;
 }
+
+// Muistetaan, mitkä päivät käyttäjä on avannut tai sulkenut
+document.getElementById('sisalto').addEventListener('toggle', e => {
+  const pv = e.target.dataset && e.target.dataset.pv;
+  if (pv) auki.set(pv, e.target.open);
+}, true);
 
 document.getElementById('suodatin').addEventListener('click', e => {
   const l = e.target.dataset.laji;
