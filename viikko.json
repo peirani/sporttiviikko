@@ -349,6 +349,32 @@
   {
    "laji": "Valioliiga",
    "alku": "2026-12-02T19:30:00Z",
+   "koti": "Chelsea",
+   "vieras": "Crystal Palace",
+   "tila": "paattynyt",
+   "tulos": [
+    2,
+    1
+   ],
+   "lisa": "",
+   "aikaAuki": false
+  },
+  {
+   "laji": "Valioliiga",
+   "alku": "2026-12-02T19:30:00Z",
+   "koti": "Hull City",
+   "vieras": "Nott'm Forest",
+   "tila": "paattynyt",
+   "tulos": [
+    1,
+    1
+   ],
+   "lisa": "",
+   "aikaAuki": false
+  },
+  {
+   "laji": "Valioliiga",
+   "alku": "2026-12-02T19:30:00Z",
    "koti": "Liverpool",
    "vieras": "Sunderland",
    "tila": "paattynyt",
@@ -381,6 +407,19 @@
    "tulos": [
     2,
     1
+   ],
+   "lisa": "",
+   "aikaAuki": false
+  },
+  {
+   "laji": "Valioliiga",
+   "alku": "2026-12-02T20:15:00Z",
+   "koti": "Bournemouth",
+   "vieras": "Brighton",
+   "tila": "paattynyt",
+   "tulos": [
+    0,
+    0
    ],
    "lisa": "",
    "aikaAuki": false
@@ -462,6 +501,16 @@
    "tulos": null,
    "lisa": "",
    "sarja": ""
+  },
+  {
+   "laji": "Valioliiga",
+   "alku": "2026-12-03T20:00:00Z",
+   "koti": "Spurs",
+   "vieras": "Fulham",
+   "tila": "tulossa",
+   "tulos": null,
+   "lisa": "",
+   "aikaAuki": false
   },
   {
    "laji": "NHL",
@@ -770,6 +819,16 @@
   {
    "laji": "Valioliiga",
    "alku": "2026-12-05T15:00:00Z",
+   "koti": "Bournemouth",
+   "vieras": "Hull City",
+   "tila": "tulossa",
+   "tulos": null,
+   "lisa": "",
+   "aikaAuki": false
+  },
+  {
+   "laji": "Valioliiga",
+   "alku": "2026-12-05T15:00:00Z",
    "koti": "Leeds",
    "vieras": "Ipswich Town",
    "tila": "tulossa",
@@ -806,6 +865,16 @@
    "tulos": null,
    "lisa": "",
    "sarja": ""
+  },
+  {
+   "laji": "Valioliiga",
+   "alku": "2026-12-05T17:30:00Z",
+   "koti": "Nott'm Forest",
+   "vieras": "Brighton",
+   "tila": "tulossa",
+   "tulos": null,
+   "lisa": "",
+   "aikaAuki": false
   },
   {
    "laji": "NHL",
@@ -956,6 +1025,26 @@
    "osa": "Kilpailu",
    "paikka": "Abu Dhabi",
    "tila": "tulossa"
+  },
+  {
+   "laji": "Valioliiga",
+   "alku": "2026-12-06T14:00:00Z",
+   "koti": "Everton",
+   "vieras": "Fulham",
+   "tila": "tulossa",
+   "tulos": null,
+   "lisa": "",
+   "aikaAuki": false
+  },
+  {
+   "laji": "Valioliiga",
+   "alku": "2026-12-06T14:00:00Z",
+   "koti": "Newcastle",
+   "vieras": "Sunderland",
+   "tila": "tulossa",
+   "tulos": null,
+   "lisa": "",
+   "aikaAuki": false
   },
   {
    "laji": "Valioliiga",
@@ -1769,6 +1858,16 @@
    {
     "laji": "Valioliiga",
     "alku": "2026-12-12T15:00:00Z",
+    "koti": "Fulham",
+    "vieras": "Brentford",
+    "tila": "tulossa",
+    "tulos": null,
+    "lisa": "",
+    "aikaAuki": false
+   },
+   {
+    "laji": "Valioliiga",
+    "alku": "2026-12-12T15:00:00Z",
     "koti": "Ipswich Town",
     "vieras": "Newcastle",
     "tila": "tulossa",
@@ -1961,6 +2060,26 @@
    },
    {
     "laji": "Valioliiga",
+    "alku": "2026-12-13T14:00:00Z",
+    "koti": "Brighton",
+    "vieras": "Everton",
+    "tila": "tulossa",
+    "tulos": null,
+    "lisa": "",
+    "aikaAuki": false
+   },
+   {
+    "laji": "Valioliiga",
+    "alku": "2026-12-13T14:00:00Z",
+    "koti": "Sunderland",
+    "vieras": "Nott'm Forest",
+    "tila": "tulossa",
+    "tulos": null,
+    "lisa": "",
+    "aikaAuki": false
+   },
+   {
+    "laji": "Valioliiga",
     "alku": "2026-12-13T16:30:00Z",
     "koti": "Coventry City",
     "vieras": "Aston Villa",
@@ -1993,5 +2112,5 @@
   ],
   "virheet": {}
  },
- "paivitetty": "2026-12-03T12:38:50Z"
+ "paivitetty": "2026-12-03T12:52:04Z"
 }
