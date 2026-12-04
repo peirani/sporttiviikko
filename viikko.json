@@ -497,8 +497,11 @@
    "alku": "2026-12-03T16:30:00Z",
    "koti": "Tappara",
    "vieras": "JYP",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    3,
+    1
+   ],
    "lisa": "",
    "sarja": ""
   },
@@ -507,8 +510,11 @@
    "alku": "2026-12-03T20:00:00Z",
    "koti": "Spurs",
    "vieras": "Fulham",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    1,
+    1
+   ],
    "lisa": "",
    "aikaAuki": false
   },
@@ -519,8 +525,11 @@
    "vieras": "Florida Panthers",
    "kotiLyh": "TOR",
    "vierasLyh": "FLA",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    1,
+    2
+   ],
    "lisa": ""
   },
   {
@@ -530,8 +539,11 @@
    "vieras": "New Jersey Devils",
    "kotiLyh": "OTT",
    "vierasLyh": "NJD",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    1,
+    5
+   ],
    "lisa": ""
   },
   {
@@ -541,8 +553,11 @@
    "vieras": "Colorado Avalanche",
    "kotiLyh": "DET",
    "vierasLyh": "COL",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    0,
+    4
+   ],
    "lisa": ""
   },
   {
@@ -552,8 +567,11 @@
    "vieras": "San Jose Sharks",
    "kotiLyh": "NYR",
    "vierasLyh": "SJS",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    10,
+    3
+   ],
    "lisa": ""
   },
   {
@@ -563,8 +581,11 @@
    "vieras": "Columbus Blue Jackets",
    "kotiLyh": "CAR",
    "vierasLyh": "CBJ",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    2,
+    3
+   ],
    "lisa": ""
   },
   {
@@ -574,8 +595,11 @@
    "vieras": "New York Islanders",
    "kotiLyh": "PHI",
    "vierasLyh": "NYI",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    2,
+    3
+   ],
    "lisa": ""
   },
   {
@@ -585,8 +609,11 @@
    "vieras": "Chicago Blackhawks",
    "kotiLyh": "NSH",
    "vierasLyh": "CHI",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    6,
+    0
+   ],
    "lisa": ""
   },
   {
@@ -596,8 +623,11 @@
    "vieras": "Buffalo Sabres",
    "kotiLyh": "CGY",
    "vierasLyh": "BUF",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    0,
+    4
+   ],
    "lisa": ""
   },
   {
@@ -607,8 +637,11 @@
    "vieras": "Washington Capitals",
    "kotiLyh": "EDM",
    "vierasLyh": "WSH",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    4,
+    2
+   ],
    "lisa": ""
   },
   {
@@ -618,8 +651,11 @@
    "vieras": "Dallas Stars",
    "kotiLyh": "SEA",
    "vierasLyh": "DAL",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    4,
+    3
+   ],
    "lisa": ""
   },
   {
@@ -629,8 +665,11 @@
    "vieras": "Utah Mammoth",
    "kotiLyh": "VGK",
    "vierasLyh": "UTA",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    6,
+    1
+   ],
    "lisa": ""
   },
   {
@@ -640,8 +679,11 @@
    "vieras": "Minnesota Wild",
    "kotiLyh": "LAK",
    "vierasLyh": "MIN",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    3,
+    5
+   ],
    "lisa": ""
   },
   {
@@ -2112,5 +2154,5 @@
   ],
   "virheet": {}
  },
- "paivitetty": "2026-12-03T12:52:04Z"
+ "paivitetty": "2026-12-04T10:46:52Z"
 }
