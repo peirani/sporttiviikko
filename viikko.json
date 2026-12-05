@@ -691,8 +691,11 @@
    "alku": "2026-12-04T16:30:00Z",
    "koti": "Jukurit",
    "vieras": "SaiPa",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    2,
+    5
+   ],
    "lisa": "",
    "sarja": ""
   },
@@ -701,9 +704,12 @@
    "alku": "2026-12-04T16:30:00Z",
    "koti": "Sport",
    "vieras": "KalPa",
-   "tila": "tulossa",
-   "tulos": null,
-   "lisa": "",
+   "tila": "paattynyt",
+   "tulos": [
+    3,
+    2
+   ],
+   "lisa": "vl",
    "sarja": ""
   },
   {
@@ -711,8 +717,11 @@
    "alku": "2026-12-04T16:30:00Z",
    "koti": "TPS",
    "vieras": "Ässät",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    2,
+    0
+   ],
    "lisa": "",
    "sarja": ""
   },
@@ -721,8 +730,11 @@
    "alku": "2026-12-04T17:30:00Z",
    "koti": "Lukko",
    "vieras": "Kärpät",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    6,
+    0
+   ],
    "lisa": "",
    "sarja": ""
   },
@@ -731,8 +743,11 @@
    "alku": "2026-12-04T17:30:00Z",
    "koti": "HIFK",
    "vieras": "KooKoo",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    4,
+    0
+   ],
    "lisa": "",
    "sarja": ""
   },
@@ -743,8 +758,11 @@
    "vieras": "San Jose Sharks",
    "kotiLyh": "NYI",
    "vierasLyh": "SJS",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    2,
+    3
+   ],
    "lisa": ""
   },
   {
@@ -754,8 +772,11 @@
    "vieras": "Chicago Blackhawks",
    "kotiLyh": "STL",
    "vierasLyh": "CHI",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "kaynnissa",
+   "tulos": [
+    2,
+    0
+   ],
    "lisa": ""
   },
   {
@@ -765,8 +786,11 @@
    "vieras": "Buffalo Sabres",
    "kotiLyh": "VAN",
    "vierasLyh": "BUF",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "kaynnissa",
+   "tulos": [
+    3,
+    1
+   ],
    "lisa": ""
   },
   {
@@ -2154,5 +2178,5 @@
   ],
   "virheet": {}
  },
- "paivitetty": "2026-12-04T15:51:23Z"
+ "paivitetty": "2026-12-05T03:02:01Z"
 }
