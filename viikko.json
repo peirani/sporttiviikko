@@ -821,22 +821,14 @@
    "aikaAuki": false
   },
   {
-   "laji": "F1",
-   "alku": "2026-12-05T14:00:00Z",
-   "nimi": "Abu Dhabi Grand Prix",
-   "osa": "Aika-ajot",
-   "paikka": "Abu Dhabi",
-   "tila": "paattynyt"
-  },
-  {
    "laji": "Liiga",
    "alku": "2026-12-05T15:00:00Z",
    "koti": "HPK",
    "vieras": "Tappara",
-   "tila": "kaynnissa",
+   "tila": "paattynyt",
    "tulos": [
     3,
-    0
+    1
    ],
    "lisa": "",
    "sarja": ""
@@ -846,12 +838,12 @@
    "alku": "2026-12-05T15:00:00Z",
    "koti": "JYP",
    "vieras": "Ilves",
-   "tila": "kaynnissa",
+   "tila": "paattynyt",
    "tulos": [
-    2,
-    0
+    3,
+    2
    ],
-   "lisa": "",
+   "lisa": "ja",
    "sarja": ""
   },
   {
@@ -859,10 +851,10 @@
    "alku": "2026-12-05T15:00:00Z",
    "koti": "KooKoo",
    "vieras": "K-Espoo",
-   "tila": "kaynnissa",
+   "tila": "paattynyt",
    "tulos": [
     1,
-    3
+    4
    ],
    "lisa": "",
    "sarja": ""
@@ -872,10 +864,10 @@
    "alku": "2026-12-05T15:00:00Z",
    "koti": "Lukko",
    "vieras": "Kärpät",
-   "tila": "kaynnissa",
+   "tila": "paattynyt",
    "tulos": [
-    0,
-    1
+    2,
+    4
    ],
    "lisa": "",
    "sarja": ""
@@ -885,12 +877,12 @@
    "alku": "2026-12-05T15:00:00Z",
    "koti": "SaiPa",
    "vieras": "Jukurit",
-   "tila": "kaynnissa",
+   "tila": "paattynyt",
    "tulos": [
-    1,
-    2
+    2,
+    3
    ],
-   "lisa": "",
+   "lisa": "ja",
    "sarja": ""
   },
   {
@@ -898,9 +890,9 @@
    "alku": "2026-12-05T15:00:00Z",
    "koti": "Aston Villa",
    "vieras": "Crystal Palace",
-   "tila": "kaynnissa",
+   "tila": "paattynyt",
    "tulos": [
-    0,
+    3,
     3
    ],
    "lisa": "",
@@ -911,10 +903,10 @@
    "alku": "2026-12-05T15:00:00Z",
    "koti": "Bournemouth",
    "vieras": "Hull City",
-   "tila": "kaynnissa",
+   "tila": "paattynyt",
    "tulos": [
     0,
-    1
+    2
    ],
    "lisa": "",
    "aikaAuki": false
@@ -924,10 +916,10 @@
    "alku": "2026-12-05T15:00:00Z",
    "koti": "Leeds",
    "vieras": "Ipswich Town",
-   "tila": "kaynnissa",
+   "tila": "paattynyt",
    "tulos": [
-    1,
-    0
+    2,
+    1
    ],
    "lisa": "",
    "aikaAuki": false
@@ -937,8 +929,11 @@
    "alku": "2026-12-05T16:30:00Z",
    "koti": "Pelicans",
    "vieras": "Jokerit",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    5,
+    2
+   ],
    "lisa": "",
    "sarja": ""
   },
@@ -947,8 +942,11 @@
    "alku": "2026-12-05T16:30:00Z",
    "koti": "Ässät",
    "vieras": "KalPa",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    3,
+    4
+   ],
    "lisa": "",
    "sarja": ""
   },
@@ -957,8 +955,11 @@
    "alku": "2026-12-05T16:35:00Z",
    "koti": "Man Utd",
    "vieras": "Coventry City",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    3,
+    1
+   ],
    "lisa": "",
    "aikaAuki": false
   },
@@ -967,8 +968,11 @@
    "alku": "2026-12-05T17:30:00Z",
    "koti": "Nott'm Forest",
    "vieras": "Brighton",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    0,
+    0
+   ],
    "lisa": "",
    "aikaAuki": false
   },
@@ -979,8 +983,11 @@
    "vieras": "Detroit Red Wings",
    "kotiLyh": "BOS",
    "vierasLyh": "DET",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    6,
+    3
+   ],
    "lisa": ""
   },
   {
@@ -990,8 +997,11 @@
    "vieras": "Florida Panthers",
    "kotiLyh": "MTL",
    "vierasLyh": "FLA",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    4,
+    2
+   ],
    "lisa": ""
   },
   {
@@ -1001,8 +1011,11 @@
    "vieras": "Columbus Blue Jackets",
    "kotiLyh": "NSH",
    "vierasLyh": "CBJ",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    1,
+    2
+   ],
    "lisa": ""
   },
   {
@@ -1012,8 +1025,11 @@
    "vieras": "New Jersey Devils",
    "kotiLyh": "PIT",
    "vierasLyh": "NJD",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    4,
+    7
+   ],
    "lisa": ""
   },
   {
@@ -1021,8 +1037,11 @@
    "alku": "2026-12-05T20:00:00Z",
    "koti": "Brentford",
    "vieras": "Man City",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    1,
+    1
+   ],
    "lisa": "",
    "aikaAuki": false
   },
@@ -1033,8 +1052,11 @@
    "vieras": "Washington Capitals",
    "kotiLyh": "CGY",
    "vierasLyh": "WSH",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    3,
+    10
+   ],
    "lisa": ""
   },
   {
@@ -1044,8 +1066,11 @@
    "vieras": "Tampa Bay Lightning",
    "kotiLyh": "OTT",
    "vierasLyh": "TBL",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "kaynnissa",
+   "tulos": [
+    4,
+    0
+   ],
    "lisa": ""
   },
   {
@@ -1055,8 +1080,11 @@
    "vieras": "Colorado Avalanche",
    "kotiLyh": "NYR",
    "vierasLyh": "COL",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "kaynnissa",
+   "tulos": [
+    3,
+    3
+   ],
    "lisa": ""
   },
   {
@@ -1066,8 +1094,11 @@
    "vieras": "Toronto Maple Leafs",
    "kotiLyh": "CAR",
    "vierasLyh": "TOR",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "kaynnissa",
+   "tulos": [
+    3,
+    3
+   ],
    "lisa": ""
   },
   {
@@ -1077,8 +1108,11 @@
    "vieras": "Winnipeg Jets",
    "kotiLyh": "VGK",
    "vierasLyh": "WPG",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "kaynnissa",
+   "tulos": [
+    3,
+    2
+   ],
    "lisa": ""
   },
   {
@@ -1088,8 +1122,11 @@
    "vieras": "Philadelphia Flyers",
    "kotiLyh": "MIN",
    "vierasLyh": "PHI",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "kaynnissa",
+   "tulos": [
+    1,
+    1
+   ],
    "lisa": ""
   },
   {
@@ -1113,14 +1150,6 @@
    "tila": "tulossa",
    "tulos": null,
    "lisa": ""
-  },
-  {
-   "laji": "F1",
-   "alku": "2026-12-06T13:00:00Z",
-   "nimi": "Abu Dhabi Grand Prix",
-   "osa": "Kilpailu",
-   "paikka": "Abu Dhabi",
-   "tila": "tulossa"
   },
   {
    "laji": "Valioliiga",
@@ -1164,7 +1193,9 @@
    "lisa": ""
   }
  ],
- "virheet": {},
+ "virheet": {
+  "F1": "HTTPError: HTTP Error 403: Forbidden"
+ },
  "seuraava": {
   "viikko": {
    "alku": "2026-12-07",
@@ -2206,7 +2237,9 @@
     "aikaAuki": false
    }
   ],
-  "virheet": {}
+  "virheet": {
+   "F1": "HTTPError: HTTP Error 403: Forbidden"
+  }
  },
- "paivitetty": "2026-12-05T16:19:04Z"
+ "paivitetty": "2026-12-06T02:41:02Z"
 }
