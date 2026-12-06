@@ -1066,7 +1066,7 @@
    "vieras": "Tampa Bay Lightning",
    "kotiLyh": "OTT",
    "vierasLyh": "TBL",
-   "tila": "kaynnissa",
+   "tila": "paattynyt",
    "tulos": [
     4,
     0
@@ -1080,12 +1080,12 @@
    "vieras": "Colorado Avalanche",
    "kotiLyh": "NYR",
    "vierasLyh": "COL",
-   "tila": "kaynnissa",
+   "tila": "paattynyt",
    "tulos": [
     3,
-    3
+    4
    ],
-   "lisa": ""
+   "lisa": "ja"
   },
   {
    "laji": "NHL",
@@ -1094,12 +1094,12 @@
    "vieras": "Toronto Maple Leafs",
    "kotiLyh": "CAR",
    "vierasLyh": "TOR",
-   "tila": "kaynnissa",
+   "tila": "paattynyt",
    "tulos": [
-    3,
+    4,
     3
    ],
-   "lisa": ""
+   "lisa": "ja"
   },
   {
    "laji": "NHL",
@@ -1108,7 +1108,7 @@
    "vieras": "Winnipeg Jets",
    "kotiLyh": "VGK",
    "vierasLyh": "WPG",
-   "tila": "kaynnissa",
+   "tila": "paattynyt",
    "tulos": [
     3,
     2
@@ -1122,9 +1122,9 @@
    "vieras": "Philadelphia Flyers",
    "kotiLyh": "MIN",
    "vierasLyh": "PHI",
-   "tila": "kaynnissa",
+   "tila": "paattynyt",
    "tulos": [
-    1,
+    2,
     1
    ],
    "lisa": ""
@@ -1136,8 +1136,11 @@
    "vieras": "Utah Mammoth",
    "kotiLyh": "LAK",
    "vierasLyh": "UTA",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    4,
+    1
+   ],
    "lisa": ""
   },
   {
@@ -1147,8 +1150,11 @@
    "vieras": "Dallas Stars",
    "kotiLyh": "VAN",
    "vierasLyh": "DAL",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    2,
+    5
+   ],
    "lisa": ""
   },
   {
@@ -1156,8 +1162,11 @@
    "alku": "2026-12-06T14:00:00Z",
    "koti": "Everton",
    "vieras": "Fulham",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    2,
+    2
+   ],
    "lisa": "",
    "aikaAuki": false
   },
@@ -1166,8 +1175,11 @@
    "alku": "2026-12-06T14:00:00Z",
    "koti": "Newcastle",
    "vieras": "Sunderland",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    0,
+    1
+   ],
    "lisa": "",
    "aikaAuki": false
   },
@@ -2241,5 +2253,5 @@
    "F1": "HTTPError: HTTP Error 403: Forbidden"
   }
  },
- "paivitetty": "2026-12-06T02:41:02Z"
+ "paivitetty": "2026-12-06T16:19:40Z"
 }
