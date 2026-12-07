@@ -54,9 +54,9 @@
    "vieras": "Winnipeg Jets",
    "kotiLyh": "ANA",
    "vierasLyh": "WPG",
-   "tila": "kaynnissa",
+   "tila": "paattynyt",
    "tulos": [
-    1,
+    4,
     3
    ],
    "lisa": ""
@@ -68,10 +68,10 @@
    "vieras": "Buffalo Sabres",
    "kotiLyh": "SEA",
    "vierasLyh": "BUF",
-   "tila": "kaynnissa",
+   "tila": "paattynyt",
    "tulos": [
-    3,
-    0
+    5,
+    3
    ],
    "lisa": ""
   },
@@ -82,8 +82,11 @@
    "vieras": "Colorado Avalanche",
    "kotiLyh": "NYI",
    "vierasLyh": "COL",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "kaynnissa",
+   "tulos": [
+    1,
+    1
+   ],
    "lisa": ""
   },
   {
@@ -1929,5 +1932,5 @@
    "F1": "HTTPError: HTTP Error 403: Forbidden"
   }
  },
- "paivitetty": "2026-12-07T02:51:05Z"
+ "paivitetty": "2026-12-07T20:42:35Z"
 }
