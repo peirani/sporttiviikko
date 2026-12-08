@@ -82,12 +82,12 @@
    "vieras": "Colorado Avalanche",
    "kotiLyh": "NYI",
    "vierasLyh": "COL",
-   "tila": "kaynnissa",
+   "tila": "paattynyt",
    "tulos": [
     1,
-    1
+    2
    ],
-   "lisa": ""
+   "lisa": "vl"
   },
   {
    "laji": "NHL",
@@ -96,9 +96,12 @@
    "vieras": "Columbus Blue Jackets",
    "kotiLyh": "TBL",
    "vierasLyh": "CBJ",
-   "tila": "tulossa",
-   "tulos": null,
-   "lisa": ""
+   "tila": "paattynyt",
+   "tulos": [
+    2,
+    3
+   ],
+   "lisa": "vl"
   },
   {
    "laji": "NHL",
@@ -107,8 +110,11 @@
    "vieras": "New Jersey Devils",
    "kotiLyh": "NYR",
    "vierasLyh": "NJD",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    2,
+    9
+   ],
    "lisa": ""
   },
   {
@@ -118,8 +124,11 @@
    "vieras": "Washington Capitals",
    "kotiLyh": "VAN",
    "vierasLyh": "WSH",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    2,
+    4
+   ],
    "lisa": ""
   },
   {
@@ -1932,5 +1941,5 @@
    "F1": "HTTPError: HTTP Error 403: Forbidden"
   }
  },
- "paivitetty": "2026-12-07T20:42:35Z"
+ "paivitetty": "2026-12-08T07:15:30Z"
 }
