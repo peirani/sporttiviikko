@@ -436,8 +436,11 @@
    "alku": "2026-12-09T16:30:00Z",
    "koti": "Pelicans",
    "vieras": "Ilves",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    0,
+    2
+   ],
    "lisa": "",
    "sarja": ""
   },
@@ -446,8 +449,11 @@
    "alku": "2026-12-09T16:30:00Z",
    "koti": "Jukurit",
    "vieras": "HIFK",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    4,
+    3
+   ],
    "lisa": "",
    "sarja": ""
   },
@@ -456,8 +462,11 @@
    "alku": "2026-12-09T16:30:00Z",
    "koti": "KalPa",
    "vieras": "TPS",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    6,
+    2
+   ],
    "lisa": "",
    "sarja": ""
   },
@@ -466,8 +475,11 @@
    "alku": "2026-12-09T16:30:00Z",
    "koti": "K-Espoo",
    "vieras": "HPK",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    0,
+    3
+   ],
    "lisa": "",
    "sarja": ""
   },
@@ -476,8 +488,11 @@
    "alku": "2026-12-09T16:30:00Z",
    "koti": "Ässät",
    "vieras": "KooKoo",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    3,
+    2
+   ],
    "lisa": "",
    "sarja": ""
   },
@@ -486,9 +501,12 @@
    "alku": "2026-12-09T16:30:00Z",
    "koti": "Jokerit",
    "vieras": "Kärpät",
-   "tila": "tulossa",
-   "tulos": null,
-   "lisa": "",
+   "tila": "paattynyt",
+   "tulos": [
+    4,
+    3
+   ],
+   "lisa": "ja",
    "sarja": ""
   },
   {
@@ -496,8 +514,11 @@
    "alku": "2026-12-09T17:45:00Z",
    "koti": "Real Betis",
    "vieras": "Como",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    0,
+    0
+   ],
    "lisa": ""
   },
   {
@@ -505,8 +526,11 @@
    "alku": "2026-12-09T17:45:00Z",
    "koti": "Slovan Bratislava",
    "vieras": "Shakhtar",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    0,
+    3
+   ],
    "lisa": ""
   },
   {
@@ -514,8 +538,11 @@
    "alku": "2026-12-09T20:00:00Z",
    "koti": "Liverpool",
    "vieras": "Porto",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    1,
+    2
+   ],
    "lisa": ""
   },
   {
@@ -523,8 +550,11 @@
    "alku": "2026-12-09T20:00:00Z",
    "koti": "Arsenal",
    "vieras": "Real Madrid",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    2,
+    4
+   ],
    "lisa": ""
   },
   {
@@ -532,8 +562,11 @@
    "alku": "2026-12-09T20:00:00Z",
    "koti": "B. Dortmund",
    "vieras": "Inter",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    2,
+    1
+   ],
    "lisa": ""
   },
   {
@@ -541,8 +574,11 @@
    "alku": "2026-12-09T20:00:00Z",
    "koti": "PSV",
    "vieras": "Atlético",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    1,
+    1
+   ],
    "lisa": ""
   },
   {
@@ -550,8 +586,11 @@
    "alku": "2026-12-09T20:00:00Z",
    "koti": "Stuttgart",
    "vieras": "Lille",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    0,
+    1
+   ],
    "lisa": ""
   },
   {
@@ -559,8 +598,11 @@
    "alku": "2026-12-09T20:00:00Z",
    "koti": "LASK",
    "vieras": "Fenerbahçe",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    2,
+    2
+   ],
    "lisa": ""
   },
   {
@@ -568,8 +610,11 @@
    "alku": "2026-12-09T20:00:00Z",
    "koti": "Lens",
    "vieras": "Bodø/Glimt",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    4,
+    0
+   ],
    "lisa": ""
   },
   {
@@ -2010,5 +2055,5 @@
    "F1": "HTTPError: HTTP Error 403: Forbidden"
   }
  },
- "paivitetty": "2026-12-09T06:04:35Z"
+ "paivitetty": "2026-12-09T22:20:45Z"
 }
