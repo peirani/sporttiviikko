@@ -188,9 +188,9 @@
    "alku": "2026-12-08T17:45:00Z",
    "koti": "Villarreal",
    "vieras": "Sabah",
-   "tila": "kaynnissa",
+   "tila": "paattynyt",
    "tulos": [
-    3,
+    4,
     2
    ],
    "lisa": ""
@@ -200,10 +200,10 @@
    "alku": "2026-12-08T17:45:00Z",
    "koti": "Viking",
    "vieras": "Feyenoord",
-   "tila": "kaynnissa",
+   "tila": "paattynyt",
    "tulos": [
     3,
-    1
+    2
    ],
    "lisa": ""
   },
@@ -212,8 +212,11 @@
    "alku": "2026-12-08T20:00:00Z",
    "koti": "Bayern München",
    "vieras": "Slavia Praha",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    3,
+    5
+   ],
    "lisa": ""
   },
   {
@@ -221,8 +224,11 @@
    "alku": "2026-12-08T20:00:00Z",
    "koti": "Barcelona",
    "vieras": "Man City",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    2,
+    1
+   ],
    "lisa": ""
   },
   {
@@ -230,8 +236,11 @@
    "alku": "2026-12-08T20:00:00Z",
    "koti": "Roma",
    "vieras": "Sporting CP",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    0,
+    0
+   ],
    "lisa": ""
   },
   {
@@ -239,8 +248,11 @@
    "alku": "2026-12-08T20:00:00Z",
    "koti": "Aston Villa",
    "vieras": "PSG",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    1,
+    1
+   ],
    "lisa": ""
   },
   {
@@ -248,8 +260,11 @@
    "alku": "2026-12-08T20:00:00Z",
    "koti": "Man Utd",
    "vieras": "Leipzig",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    1,
+    1
+   ],
    "lisa": ""
   },
   {
@@ -257,8 +272,11 @@
    "alku": "2026-12-08T20:00:00Z",
    "koti": "Napoli",
    "vieras": "Club Brugge",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    2,
+    1
+   ],
    "lisa": ""
   },
   {
@@ -266,8 +284,11 @@
    "alku": "2026-12-08T20:00:00Z",
    "koti": "AEK Athens",
    "vieras": "Galatasaray",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    3,
+    3
+   ],
    "lisa": ""
   },
   {
@@ -277,8 +298,11 @@
    "vieras": "Vegas Golden Knights",
    "kotiLyh": "MTL",
    "vierasLyh": "VGK",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    3,
+    5
+   ],
    "lisa": ""
   },
   {
@@ -288,8 +312,11 @@
    "vieras": "Anaheim Ducks",
    "kotiLyh": "OTT",
    "vierasLyh": "ANA",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    6,
+    1
+   ],
    "lisa": ""
   },
   {
@@ -299,8 +326,11 @@
    "vieras": "Boston Bruins",
    "kotiLyh": "FLA",
    "vierasLyh": "BOS",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    7,
+    3
+   ],
    "lisa": ""
   },
   {
@@ -310,8 +340,11 @@
    "vieras": "New York Rangers",
    "kotiLyh": "CAR",
    "vierasLyh": "NYR",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    6,
+    0
+   ],
    "lisa": ""
   },
   {
@@ -321,8 +354,11 @@
    "vieras": "Philadelphia Flyers",
    "kotiLyh": "WPG",
    "vierasLyh": "PHI",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    4,
+    3
+   ],
    "lisa": ""
   },
   {
@@ -332,8 +368,11 @@
    "vieras": "Chicago Blackhawks",
    "kotiLyh": "PIT",
    "vierasLyh": "CHI",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    5,
+    3
+   ],
    "lisa": ""
   },
   {
@@ -343,8 +382,11 @@
    "vieras": "Colorado Avalanche",
    "kotiLyh": "STL",
    "vierasLyh": "COL",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    5,
+    2
+   ],
    "lisa": ""
   },
   {
@@ -354,8 +396,11 @@
    "vieras": "Nashville Predators",
    "kotiLyh": "CGY",
    "vierasLyh": "NSH",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    6,
+    5
+   ],
    "lisa": ""
   },
   {
@@ -365,8 +410,11 @@
    "vieras": "Edmonton Oilers",
    "kotiLyh": "MIN",
    "vierasLyh": "EDM",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    1,
+    5
+   ],
    "lisa": ""
   },
   {
@@ -376,9 +424,12 @@
    "vieras": "Seattle Kraken",
    "kotiLyh": "SJS",
    "vierasLyh": "SEA",
-   "tila": "tulossa",
-   "tulos": null,
-   "lisa": ""
+   "tila": "paattynyt",
+   "tulos": [
+    5,
+    4
+   ],
+   "lisa": "ja"
   },
   {
    "laji": "Liiga",
@@ -1959,5 +2010,5 @@
    "F1": "HTTPError: HTTP Error 403: Forbidden"
   }
  },
- "paivitetty": "2026-12-08T19:28:23Z"
+ "paivitetty": "2026-12-09T06:04:35Z"
 }
