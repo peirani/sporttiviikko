@@ -624,8 +624,11 @@
    "vieras": "Detroit Red Wings",
    "kotiLyh": "NJD",
    "vierasLyh": "DET",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    7,
+    1
+   ],
    "lisa": ""
   },
   {
@@ -635,8 +638,11 @@
    "vieras": "Toronto Maple Leafs",
    "kotiLyh": "DAL",
    "vierasLyh": "TOR",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    3,
+    0
+   ],
    "lisa": ""
   },
   {
@@ -646,8 +652,11 @@
    "vieras": "San Jose Sharks",
    "kotiLyh": "LAK",
    "vierasLyh": "SJS",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    6,
+    3
+   ],
    "lisa": ""
   },
   {
@@ -1180,9 +1189,7 @@
    "aikaAuki": false
   }
  ],
- "virheet": {
-  "F1": "HTTPError: HTTP Error 403: Forbidden"
- },
+ "virheet": {},
  "seuraava": {
   "viikko": {
    "alku": "2026-12-14",
@@ -2051,9 +2058,7 @@
     "lisa": ""
    }
   ],
-  "virheet": {
-   "F1": "HTTPError: HTTP Error 403: Forbidden"
-  }
+  "virheet": {}
  },
- "paivitetty": "2026-12-09T22:20:45Z"
+ "paivitetty": "2026-12-10T09:55:58Z"
 }
