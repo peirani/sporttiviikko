@@ -898,12 +898,12 @@
    "vieras": "New York Rangers",
    "kotiLyh": "DET",
    "vierasLyh": "NYR",
-   "tila": "kaynnissa",
+   "tila": "paattynyt",
    "tulos": [
-    0,
-    1
+    4,
+    5
    ],
-   "lisa": ""
+   "lisa": "ja"
   },
   {
    "laji": "NHL",
@@ -912,9 +912,9 @@
    "vieras": "Calgary Flames",
    "kotiLyh": "PHI",
    "vierasLyh": "CGY",
-   "tila": "kaynnissa",
+   "tila": "paattynyt",
    "tulos": [
-    2,
+    4,
     0
    ],
    "lisa": ""
@@ -926,12 +926,12 @@
    "vieras": "New York Islanders",
    "kotiLyh": "CAR",
    "vierasLyh": "NYI",
-   "tila": "kaynnissa",
+   "tila": "paattynyt",
    "tulos": [
-    1,
-    0
+    3,
+    2
    ],
-   "lisa": ""
+   "lisa": "ja"
   },
   {
    "laji": "NHL",
@@ -940,8 +940,11 @@
    "vieras": "Los Angeles Kings",
    "kotiLyh": "SJS",
    "vierasLyh": "LAK",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    5,
+    2
+   ],
    "lisa": ""
   },
   {
@@ -2120,5 +2123,5 @@
   ],
   "virheet": {}
  },
- "paivitetty": "2026-12-12T00:25:07Z"
+ "paivitetty": "2026-12-12T11:27:15Z"
 }
