@@ -12,8 +12,11 @@
    "vieras": "Columbus Blue Jackets",
    "kotiLyh": "NYR",
    "vierasLyh": "CBJ",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    2,
+    1
+   ],
    "lisa": ""
   },
   {
@@ -23,8 +26,11 @@
    "vieras": "Anaheim Ducks",
    "kotiLyh": "TOR",
    "vierasLyh": "ANA",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    3,
+    4
+   ],
    "lisa": ""
   },
   {
@@ -34,8 +40,11 @@
    "vieras": "Tampa Bay Lightning",
    "kotiLyh": "STL",
    "vierasLyh": "TBL",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    2,
+    7
+   ],
    "lisa": ""
   },
   {
@@ -1472,5 +1481,5 @@
   ],
   "virheet": {}
  },
- "paivitetty": "2026-12-13T22:46:00Z"
+ "paivitetty": "2026-12-14T09:40:12Z"
 }
