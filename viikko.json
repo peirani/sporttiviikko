@@ -52,8 +52,11 @@
    "alku": "2026-12-14T16:30:00Z",
    "koti": "K-Espoo",
    "vieras": "Jukurit",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    3,
+    0
+   ],
    "lisa": "",
    "sarja": ""
   },
@@ -64,17 +67,23 @@
    "vieras": "Buffalo Sabres",
    "kotiLyh": "OTT",
    "vierasLyh": "BUF",
-   "tila": "tulossa",
-   "tulos": null,
-   "lisa": ""
+   "tila": "paattynyt",
+   "tulos": [
+    3,
+    4
+   ],
+   "lisa": "ja"
   },
   {
    "laji": "Valioliiga",
    "alku": "2026-12-14T20:00:00Z",
    "koti": "Hull City",
    "vieras": "Spurs",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    2,
+    0
+   ],
    "lisa": "",
    "aikaAuki": false
   },
@@ -85,9 +94,12 @@
    "vieras": "Florida Panthers",
    "kotiLyh": "PHI",
    "vierasLyh": "FLA",
-   "tila": "tulossa",
-   "tulos": null,
-   "lisa": ""
+   "tila": "paattynyt",
+   "tulos": [
+    4,
+    3
+   ],
+   "lisa": "vl"
   },
   {
    "laji": "NHL",
@@ -96,8 +108,11 @@
    "vieras": "Edmonton Oilers",
    "kotiLyh": "MTL",
    "vierasLyh": "EDM",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    4,
+    1
+   ],
    "lisa": ""
   },
   {
@@ -107,8 +122,11 @@
    "vieras": "Utah Mammoth",
    "kotiLyh": "COL",
    "vierasLyh": "UTA",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "kaynnissa",
+   "tulos": [
+    0,
+    2
+   ],
    "lisa": ""
   },
   {
@@ -118,8 +136,11 @@
    "vieras": "Vancouver Canucks",
    "kotiLyh": "SJS",
    "vierasLyh": "VAN",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "kaynnissa",
+   "tulos": [
+    1,
+    0
+   ],
    "lisa": ""
   },
   {
@@ -1481,5 +1502,5 @@
   ],
   "virheet": {}
  },
- "paivitetty": "2026-12-14T09:40:12Z"
+ "paivitetty": "2026-12-15T03:30:29Z"
 }
