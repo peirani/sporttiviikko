@@ -122,12 +122,12 @@
    "vieras": "Utah Mammoth",
    "kotiLyh": "COL",
    "vierasLyh": "UTA",
-   "tila": "kaynnissa",
+   "tila": "paattynyt",
    "tulos": [
-    0,
-    2
+    2,
+    3
    ],
-   "lisa": ""
+   "lisa": "ja"
   },
   {
    "laji": "NHL",
@@ -136,10 +136,10 @@
    "vieras": "Vancouver Canucks",
    "kotiLyh": "SJS",
    "vierasLyh": "VAN",
-   "tila": "kaynnissa",
+   "tila": "paattynyt",
    "tulos": [
-    1,
-    0
+    5,
+    2
    ],
    "lisa": ""
   },
@@ -1502,5 +1502,5 @@
   ],
   "virheet": {}
  },
- "paivitetty": "2026-12-15T03:30:29Z"
+ "paivitetty": "2026-12-15T15:39:27Z"
 }
