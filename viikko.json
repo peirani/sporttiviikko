@@ -48,19 +48,6 @@
    "lisa": ""
   },
   {
-   "laji": "Liiga",
-   "alku": "2026-12-14T16:30:00Z",
-   "koti": "K-Espoo",
-   "vieras": "Jukurit",
-   "tila": "paattynyt",
-   "tulos": [
-    3,
-    0
-   ],
-   "lisa": "",
-   "sarja": ""
-  },
-  {
    "laji": "NHL",
    "alku": "2026-12-14T19:00:00Z",
    "koti": "Ottawa Senators",
@@ -142,32 +129,6 @@
     2
    ],
    "lisa": ""
-  },
-  {
-   "laji": "Liiga",
-   "alku": "2026-12-15T16:30:00Z",
-   "koti": "Ilves",
-   "vieras": "HPK",
-   "tila": "paattynyt",
-   "tulos": [
-    2,
-    4
-   ],
-   "lisa": "",
-   "sarja": ""
-  },
-  {
-   "laji": "Liiga",
-   "alku": "2026-12-15T16:30:00Z",
-   "koti": "KooKoo",
-   "vieras": "KalPa",
-   "tila": "paattynyt",
-   "tulos": [
-    3,
-    1
-   ],
-   "lisa": "",
-   "sarja": ""
   },
   {
    "laji": "NHL",
@@ -324,36 +285,6 @@
    "lisa": ""
   },
   {
-   "laji": "Liiga",
-   "alku": "2026-12-16T16:30:00Z",
-   "koti": "Sport",
-   "vieras": "JYP",
-   "tila": "tulossa",
-   "tulos": null,
-   "lisa": "",
-   "sarja": ""
-  },
-  {
-   "laji": "Liiga",
-   "alku": "2026-12-16T16:30:00Z",
-   "koti": "HIFK",
-   "vieras": "Pelicans",
-   "tila": "tulossa",
-   "tulos": null,
-   "lisa": "",
-   "sarja": ""
-  },
-  {
-   "laji": "Liiga",
-   "alku": "2026-12-16T16:30:00Z",
-   "koti": "Jokerit",
-   "vieras": "Lukko",
-   "tila": "tulossa",
-   "tulos": null,
-   "lisa": "",
-   "sarja": ""
-  },
-  {
    "laji": "NHL",
    "alku": "2026-12-17T00:30:00Z",
    "koti": "Philadelphia Flyers",
@@ -396,26 +327,6 @@
    "tila": "tulossa",
    "tulos": null,
    "lisa": ""
-  },
-  {
-   "laji": "Liiga",
-   "alku": "2026-12-17T16:30:00Z",
-   "koti": "Ilves",
-   "vieras": "KooKoo",
-   "tila": "tulossa",
-   "tulos": null,
-   "lisa": "",
-   "sarja": ""
-  },
-  {
-   "laji": "Liiga",
-   "alku": "2026-12-17T16:30:00Z",
-   "koti": "Kärpät",
-   "vieras": "K-Espoo",
-   "tila": "tulossa",
-   "tulos": null,
-   "lisa": "",
-   "sarja": ""
   },
   {
    "laji": "NHL",
@@ -504,66 +415,6 @@
    "tila": "tulossa",
    "tulos": null,
    "lisa": ""
-  },
-  {
-   "laji": "Liiga",
-   "alku": "2026-12-18T16:30:00Z",
-   "koti": "Jukurit",
-   "vieras": "Jokerit",
-   "tila": "tulossa",
-   "tulos": null,
-   "lisa": "",
-   "sarja": ""
-  },
-  {
-   "laji": "Liiga",
-   "alku": "2026-12-18T16:30:00Z",
-   "koti": "JYP",
-   "vieras": "Ässät",
-   "tila": "tulossa",
-   "tulos": null,
-   "lisa": "",
-   "sarja": ""
-  },
-  {
-   "laji": "Liiga",
-   "alku": "2026-12-18T16:30:00Z",
-   "koti": "Pelicans",
-   "vieras": "TPS",
-   "tila": "tulossa",
-   "tulos": null,
-   "lisa": "",
-   "sarja": ""
-  },
-  {
-   "laji": "Liiga",
-   "alku": "2026-12-18T16:30:00Z",
-   "koti": "SaiPa",
-   "vieras": "HPK",
-   "tila": "tulossa",
-   "tulos": null,
-   "lisa": "",
-   "sarja": ""
-  },
-  {
-   "laji": "Liiga",
-   "alku": "2026-12-18T16:30:00Z",
-   "koti": "HIFK",
-   "vieras": "Lukko",
-   "tila": "tulossa",
-   "tulos": null,
-   "lisa": "",
-   "sarja": ""
-  },
-  {
-   "laji": "Liiga",
-   "alku": "2026-12-18T17:30:00Z",
-   "koti": "Tappara",
-   "vieras": "KalPa",
-   "tila": "tulossa",
-   "tulos": null,
-   "lisa": "",
-   "sarja": ""
   },
   {
    "laji": "NHL",
@@ -662,66 +513,6 @@
    "tulos": null,
    "lisa": "",
    "aikaAuki": false
-  },
-  {
-   "laji": "Liiga",
-   "alku": "2026-12-19T15:00:00Z",
-   "koti": "HPK",
-   "vieras": "HIFK",
-   "tila": "tulossa",
-   "tulos": null,
-   "lisa": "",
-   "sarja": ""
-  },
-  {
-   "laji": "Liiga",
-   "alku": "2026-12-19T15:00:00Z",
-   "koti": "KalPa",
-   "vieras": "Tappara",
-   "tila": "tulossa",
-   "tulos": null,
-   "lisa": "",
-   "sarja": ""
-  },
-  {
-   "laji": "Liiga",
-   "alku": "2026-12-19T15:00:00Z",
-   "koti": "KooKoo",
-   "vieras": "Pelicans",
-   "tila": "tulossa",
-   "tulos": null,
-   "lisa": "",
-   "sarja": ""
-  },
-  {
-   "laji": "Liiga",
-   "alku": "2026-12-19T15:00:00Z",
-   "koti": "Lukko",
-   "vieras": "Ilves",
-   "tila": "tulossa",
-   "tulos": null,
-   "lisa": "",
-   "sarja": ""
-  },
-  {
-   "laji": "Liiga",
-   "alku": "2026-12-19T15:00:00Z",
-   "koti": "Sport",
-   "vieras": "Kärpät",
-   "tila": "tulossa",
-   "tulos": null,
-   "lisa": "",
-   "sarja": ""
-  },
-  {
-   "laji": "Liiga",
-   "alku": "2026-12-19T15:00:00Z",
-   "koti": "Ässät",
-   "vieras": "K-Espoo",
-   "tila": "tulossa",
-   "tulos": null,
-   "lisa": "",
-   "sarja": ""
   },
   {
    "laji": "Valioliiga",
@@ -863,16 +654,6 @@
    "lisa": ""
   },
   {
-   "laji": "Liiga",
-   "alku": "2026-12-20T13:00:00Z",
-   "koti": "Jokerit",
-   "vieras": "SaiPa",
-   "tila": "tulossa",
-   "tulos": null,
-   "lisa": "",
-   "sarja": ""
-  },
-  {
    "laji": "NHL",
    "alku": "2026-12-20T13:00:00Z",
    "koti": "Chicago Blackhawks",
@@ -935,7 +716,9 @@
    "lisa": ""
   }
  ],
- "virheet": {},
+ "virheet": {
+  "Liiga": "HTTPError: HTTP Error 502: Bad Gateway"
+ },
  "seuraava": {
   "viikko": {
    "alku": "2026-12-21",
@@ -1019,26 +802,6 @@
     "tila": "tulossa",
     "tulos": null,
     "lisa": ""
-   },
-   {
-    "laji": "Liiga",
-    "alku": "2026-12-21T16:00:00Z",
-    "koti": "TPS",
-    "vieras": "Kärpät",
-    "tila": "tulossa",
-    "tulos": null,
-    "lisa": "",
-    "sarja": ""
-   },
-   {
-    "laji": "Liiga",
-    "alku": "2026-12-21T16:30:00Z",
-    "koti": "Sport",
-    "vieras": "Tappara",
-    "tila": "tulossa",
-    "tulos": null,
-    "lisa": "",
-    "sarja": ""
    },
    {
     "laji": "NHL",
@@ -1235,86 +998,6 @@
     "tulos": null,
     "lisa": "",
     "aikaAuki": false
-   },
-   {
-    "laji": "Liiga",
-    "alku": "2026-12-26T15:00:00Z",
-    "koti": "Jukurit",
-    "vieras": "SaiPa",
-    "tila": "tulossa",
-    "tulos": null,
-    "lisa": "",
-    "sarja": ""
-   },
-   {
-    "laji": "Liiga",
-    "alku": "2026-12-26T15:00:00Z",
-    "koti": "KalPa",
-    "vieras": "HIFK",
-    "tila": "tulossa",
-    "tulos": null,
-    "lisa": "",
-    "sarja": ""
-   },
-   {
-    "laji": "Liiga",
-    "alku": "2026-12-26T15:00:00Z",
-    "koti": "K-Espoo",
-    "vieras": "Pelicans",
-    "tila": "tulossa",
-    "tulos": null,
-    "lisa": "",
-    "sarja": ""
-   },
-   {
-    "laji": "Liiga",
-    "alku": "2026-12-26T15:00:00Z",
-    "koti": "Kärpät",
-    "vieras": "JYP",
-    "tila": "tulossa",
-    "tulos": null,
-    "lisa": "",
-    "sarja": ""
-   },
-   {
-    "laji": "Liiga",
-    "alku": "2026-12-26T15:00:00Z",
-    "koti": "TPS",
-    "vieras": "Ässät",
-    "tila": "tulossa",
-    "tulos": null,
-    "lisa": "",
-    "sarja": ""
-   },
-   {
-    "laji": "Liiga",
-    "alku": "2026-12-26T15:00:00Z",
-    "koti": "Sport",
-    "vieras": "Lukko",
-    "tila": "tulossa",
-    "tulos": null,
-    "lisa": "",
-    "sarja": ""
-   },
-   {
-    "laji": "Liiga",
-    "alku": "2026-12-26T15:00:00Z",
-    "koti": "Tappara",
-    "vieras": "KooKoo",
-    "tila": "tulossa",
-    "tulos": null,
-    "lisa": "",
-    "sarja": ""
-   },
-   {
-    "laji": "Liiga",
-    "alku": "2026-12-26T15:00:00Z",
-    "koti": "Jokerit",
-    "vieras": "HPK",
-    "tila": "tulossa",
-    "tulos": null,
-    "lisa": "",
-    "sarja": ""
    },
    {
     "laji": "Valioliiga",
@@ -1539,7 +1222,9 @@
     "lisa": ""
    }
   ],
-  "virheet": {}
+  "virheet": {
+   "Liiga": "HTTPError: HTTP Error 502: Bad Gateway"
+  }
  },
- "paivitetty": "2026-12-16T09:36:35Z"
+ "paivitetty": "2026-12-16T17:55:51Z"
 }
