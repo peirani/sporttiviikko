@@ -423,8 +423,11 @@
    "alku": "2026-12-17T16:30:00Z",
    "koti": "Ilves",
    "vieras": "KooKoo",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    0,
+    3
+   ],
    "lisa": "",
    "sarja": ""
   },
@@ -433,9 +436,12 @@
    "alku": "2026-12-17T16:30:00Z",
    "koti": "Kärpät",
    "vieras": "K-Espoo",
-   "tila": "tulossa",
-   "tulos": null,
-   "lisa": "",
+   "tila": "paattynyt",
+   "tulos": [
+    2,
+    3
+   ],
+   "lisa": "ja",
    "sarja": ""
   },
   {
@@ -445,8 +451,11 @@
    "vieras": "St. Louis Blues",
    "kotiLyh": "BOS",
    "vierasLyh": "STL",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "kaynnissa",
+   "tulos": [
+    0,
+    3
+   ],
    "lisa": ""
   },
   {
@@ -456,8 +465,11 @@
    "vieras": "Calgary Flames",
    "kotiLyh": "TBL",
    "vierasLyh": "CGY",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "kaynnissa",
+   "tulos": [
+    1,
+    0
+   ],
    "lisa": ""
   },
   {
@@ -467,8 +479,11 @@
    "vieras": "Los Angeles Kings",
    "kotiLyh": "PIT",
    "vierasLyh": "LAK",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "kaynnissa",
+   "tulos": [
+    2,
+    1
+   ],
    "lisa": ""
   },
   {
@@ -478,8 +493,11 @@
    "vieras": "Detroit Red Wings",
    "kotiLyh": "WSH",
    "vierasLyh": "DET",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "kaynnissa",
+   "tulos": [
+    0,
+    2
+   ],
    "lisa": ""
   },
   {
@@ -489,8 +507,11 @@
    "vieras": "Seattle Kraken",
    "kotiLyh": "CBJ",
    "vierasLyh": "SEA",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "kaynnissa",
+   "tulos": [
+    1,
+    1
+   ],
    "lisa": ""
   },
   {
@@ -500,8 +521,11 @@
    "vieras": "Toronto Maple Leafs",
    "kotiLyh": "NJD",
    "vierasLyh": "TOR",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "kaynnissa",
+   "tulos": [
+    1,
+    0
+   ],
    "lisa": ""
   },
   {
@@ -1562,5 +1586,5 @@
   ],
   "virheet": {}
  },
- "paivitetty": "2026-12-17T14:14:06Z"
+ "paivitetty": "2026-12-18T00:57:13Z"
 }
