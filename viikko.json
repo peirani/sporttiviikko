@@ -451,10 +451,10 @@
    "vieras": "St. Louis Blues",
    "kotiLyh": "BOS",
    "vierasLyh": "STL",
-   "tila": "kaynnissa",
+   "tila": "paattynyt",
    "tulos": [
-    0,
-    3
+    3,
+    5
    ],
    "lisa": ""
   },
@@ -465,12 +465,12 @@
    "vieras": "Calgary Flames",
    "kotiLyh": "TBL",
    "vierasLyh": "CGY",
-   "tila": "kaynnissa",
+   "tila": "paattynyt",
    "tulos": [
-    1,
-    0
+    4,
+    3
    ],
-   "lisa": ""
+   "lisa": "ja"
   },
   {
    "laji": "NHL",
@@ -479,12 +479,12 @@
    "vieras": "Los Angeles Kings",
    "kotiLyh": "PIT",
    "vierasLyh": "LAK",
-   "tila": "kaynnissa",
+   "tila": "paattynyt",
    "tulos": [
     2,
-    1
+    3
    ],
-   "lisa": ""
+   "lisa": "ja"
   },
   {
    "laji": "NHL",
@@ -493,10 +493,10 @@
    "vieras": "Detroit Red Wings",
    "kotiLyh": "WSH",
    "vierasLyh": "DET",
-   "tila": "kaynnissa",
+   "tila": "paattynyt",
    "tulos": [
-    0,
-    2
+    1,
+    4
    ],
    "lisa": ""
   },
@@ -507,12 +507,12 @@
    "vieras": "Seattle Kraken",
    "kotiLyh": "CBJ",
    "vierasLyh": "SEA",
-   "tila": "kaynnissa",
+   "tila": "paattynyt",
    "tulos": [
-    1,
-    1
+    4,
+    3
    ],
-   "lisa": ""
+   "lisa": "ja"
   },
   {
    "laji": "NHL",
@@ -521,10 +521,10 @@
    "vieras": "Toronto Maple Leafs",
    "kotiLyh": "NJD",
    "vierasLyh": "TOR",
-   "tila": "kaynnissa",
+   "tila": "paattynyt",
    "tulos": [
-    1,
-    0
+    2,
+    1
    ],
    "lisa": ""
   },
@@ -535,8 +535,11 @@
    "vieras": "Dallas Stars",
    "kotiLyh": "EDM",
    "vierasLyh": "DAL",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    5,
+    1
+   ],
    "lisa": ""
   },
   {
@@ -546,8 +549,11 @@
    "vieras": "Carolina Hurricanes",
    "kotiLyh": "UTA",
    "vierasLyh": "CAR",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    1,
+    0
+   ],
    "lisa": ""
   },
   {
@@ -1586,5 +1592,5 @@
   ],
   "virheet": {}
  },
- "paivitetty": "2026-12-18T00:57:13Z"
+ "paivitetty": "2026-12-18T13:46:24Z"
 }
