@@ -561,8 +561,11 @@
    "alku": "2026-12-18T16:30:00Z",
    "koti": "Jukurit",
    "vieras": "Jokerit",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    4,
+    5
+   ],
    "lisa": "",
    "sarja": ""
   },
@@ -571,8 +574,11 @@
    "alku": "2026-12-18T16:30:00Z",
    "koti": "JYP",
    "vieras": "Ässät",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    3,
+    0
+   ],
    "lisa": "",
    "sarja": ""
   },
@@ -581,8 +587,11 @@
    "alku": "2026-12-18T16:30:00Z",
    "koti": "Pelicans",
    "vieras": "TPS",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    2,
+    1
+   ],
    "lisa": "",
    "sarja": ""
   },
@@ -591,8 +600,11 @@
    "alku": "2026-12-18T16:30:00Z",
    "koti": "SaiPa",
    "vieras": "HPK",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    4,
+    0
+   ],
    "lisa": "",
    "sarja": ""
   },
@@ -601,8 +613,11 @@
    "alku": "2026-12-18T16:30:00Z",
    "koti": "HIFK",
    "vieras": "Lukko",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    5,
+    4
+   ],
    "lisa": "",
    "sarja": ""
   },
@@ -611,9 +626,12 @@
    "alku": "2026-12-18T17:30:00Z",
    "koti": "Tappara",
    "vieras": "KalPa",
-   "tila": "tulossa",
-   "tulos": null,
-   "lisa": "",
+   "tila": "paattynyt",
+   "tulos": [
+    1,
+    2
+   ],
+   "lisa": "ja",
    "sarja": ""
   },
   {
@@ -623,8 +641,11 @@
    "vieras": "Chicago Blackhawks",
    "kotiLyh": "OTT",
    "vierasLyh": "CHI",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    1,
+    5
+   ],
    "lisa": ""
   },
   {
@@ -634,8 +655,11 @@
    "vieras": "Nashville Predators",
    "kotiLyh": "NYR",
    "vierasLyh": "NSH",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "kaynnissa",
+   "tulos": [
+    0,
+    0
+   ],
    "lisa": ""
   },
   {
@@ -645,8 +669,11 @@
    "vieras": "Detroit Red Wings",
    "kotiLyh": "PHI",
    "vierasLyh": "DET",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "kaynnissa",
+   "tulos": [
+    1,
+    1
+   ],
    "lisa": ""
   },
   {
@@ -656,8 +683,11 @@
    "vieras": "Seattle Kraken",
    "kotiLyh": "PIT",
    "vierasLyh": "SEA",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "kaynnissa",
+   "tulos": [
+    2,
+    1
+   ],
    "lisa": ""
   },
   {
@@ -667,8 +697,11 @@
    "vieras": "Montréal Canadiens",
    "kotiLyh": "BUF",
    "vierasLyh": "MTL",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "kaynnissa",
+   "tulos": [
+    0,
+    0
+   ],
    "lisa": ""
   },
   {
@@ -1592,5 +1625,5 @@
   ],
   "virheet": {}
  },
- "paivitetty": "2026-12-18T13:46:24Z"
+ "paivitetty": "2026-12-19T00:51:50Z"
 }
