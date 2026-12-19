@@ -655,10 +655,10 @@
    "vieras": "Nashville Predators",
    "kotiLyh": "NYR",
    "vierasLyh": "NSH",
-   "tila": "kaynnissa",
+   "tila": "paattynyt",
    "tulos": [
-    0,
-    0
+    1,
+    5
    ],
    "lisa": ""
   },
@@ -669,10 +669,10 @@
    "vieras": "Detroit Red Wings",
    "kotiLyh": "PHI",
    "vierasLyh": "DET",
-   "tila": "kaynnissa",
+   "tila": "paattynyt",
    "tulos": [
-    1,
-    1
+    5,
+    2
    ],
    "lisa": ""
   },
@@ -683,12 +683,12 @@
    "vieras": "Seattle Kraken",
    "kotiLyh": "PIT",
    "vierasLyh": "SEA",
-   "tila": "kaynnissa",
+   "tila": "paattynyt",
    "tulos": [
-    2,
-    1
+    5,
+    4
    ],
-   "lisa": ""
+   "lisa": "ja"
   },
   {
    "laji": "NHL",
@@ -697,12 +697,12 @@
    "vieras": "Montréal Canadiens",
    "kotiLyh": "BUF",
    "vierasLyh": "MTL",
-   "tila": "kaynnissa",
+   "tila": "paattynyt",
    "tulos": [
-    0,
-    0
+    4,
+    3
    ],
-   "lisa": ""
+   "lisa": "ja"
   },
   {
    "laji": "NHL",
@@ -711,8 +711,11 @@
    "vieras": "Anaheim Ducks",
    "kotiLyh": "MIN",
    "vierasLyh": "ANA",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    3,
+    2
+   ],
    "lisa": ""
   },
   {
@@ -722,9 +725,12 @@
    "vieras": "Carolina Hurricanes",
    "kotiLyh": "COL",
    "vierasLyh": "CAR",
-   "tila": "tulossa",
-   "tulos": null,
-   "lisa": ""
+   "tila": "paattynyt",
+   "tulos": [
+    3,
+    4
+   ],
+   "lisa": "ja"
   },
   {
    "laji": "NHL",
@@ -733,17 +739,23 @@
    "vieras": "New York Islanders",
    "kotiLyh": "VGK",
    "vierasLyh": "NYI",
-   "tila": "tulossa",
-   "tulos": null,
-   "lisa": ""
+   "tila": "paattynyt",
+   "tulos": [
+    2,
+    3
+   ],
+   "lisa": "ja"
   },
   {
    "laji": "Valioliiga",
    "alku": "2026-12-19T12:30:00Z",
    "koti": "Brentford",
    "vieras": "Newcastle",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "kaynnissa",
+   "tulos": [
+    1,
+    0
+   ],
    "lisa": "",
    "aikaAuki": false
   },
@@ -1625,5 +1637,5 @@
   ],
   "virheet": {}
  },
- "paivitetty": "2026-12-19T00:51:50Z"
+ "paivitetty": "2026-12-19T13:07:12Z"
 }
