@@ -938,8 +938,11 @@
    "vieras": "Tampa Bay Lightning",
    "kotiLyh": "TOR",
    "vierasLyh": "TBL",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    1,
+    5
+   ],
    "lisa": ""
   },
   {
@@ -949,8 +952,11 @@
    "vieras": "St. Louis Blues",
    "kotiLyh": "WSH",
    "vierasLyh": "STL",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    2,
+    5
+   ],
    "lisa": ""
   },
   {
@@ -960,9 +966,12 @@
    "vieras": "Los Angeles Kings",
    "kotiLyh": "CBJ",
    "vierasLyh": "LAK",
-   "tila": "tulossa",
-   "tulos": null,
-   "lisa": ""
+   "tila": "paattynyt",
+   "tulos": [
+    6,
+    5
+   ],
+   "lisa": "vl"
   },
   {
    "laji": "NHL",
@@ -971,9 +980,12 @@
    "vieras": "Montréal Canadiens",
    "kotiLyh": "MIN",
    "vierasLyh": "MTL",
-   "tila": "tulossa",
-   "tulos": null,
-   "lisa": ""
+   "tila": "paattynyt",
+   "tulos": [
+    3,
+    4
+   ],
+   "lisa": "ja"
   },
   {
    "laji": "NHL",
@@ -982,8 +994,11 @@
    "vieras": "Dallas Stars",
    "kotiLyh": "WPG",
    "vierasLyh": "DAL",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    4,
+    2
+   ],
    "lisa": ""
   },
   {
@@ -993,8 +1008,11 @@
    "vieras": "San Jose Sharks",
    "kotiLyh": "VAN",
    "vierasLyh": "SJS",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    1,
+    2
+   ],
    "lisa": ""
   },
   {
@@ -1002,8 +1020,11 @@
    "alku": "2026-12-20T13:00:00Z",
    "koti": "Jokerit",
    "vieras": "SaiPa",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "kaynnissa",
+   "tulos": [
+    0,
+    1
+   ],
    "lisa": "",
    "sarja": ""
   },
@@ -1676,5 +1697,5 @@
   ],
   "virheet": {}
  },
- "paivitetty": "2026-12-19T23:58:49Z"
+ "paivitetty": "2026-12-20T13:12:20Z"
 }
