@@ -12,7 +12,7 @@
    "vieras": "Tampa Bay Lightning",
    "kotiLyh": "DET",
    "vierasLyh": "TBL",
-   "tila": "kaynnissa",
+   "tila": "paattynyt",
    "tulos": [
     4,
     1
@@ -26,8 +26,11 @@
    "vieras": "Dallas Stars",
    "kotiLyh": "WPG",
    "vierasLyh": "DAL",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    3,
+    5
+   ],
    "lisa": ""
   },
   {
@@ -37,10 +40,10 @@
    "vieras": "Los Angeles Kings",
    "kotiLyh": "BUF",
    "vierasLyh": "LAK",
-   "tila": "kaynnissa",
+   "tila": "paattynyt",
    "tulos": [
-    2,
-    1
+    5,
+    2
    ],
    "lisa": ""
   },
@@ -51,10 +54,10 @@
    "vieras": "Nashville Predators",
    "kotiLyh": "NJD",
    "vierasLyh": "NSH",
-   "tila": "kaynnissa",
+   "tila": "paattynyt",
    "tulos": [
-    1,
-    0
+    2,
+    3
    ],
    "lisa": ""
   },
@@ -65,12 +68,12 @@
    "vieras": "New York Rangers",
    "kotiLyh": "NYI",
    "vierasLyh": "NYR",
-   "tila": "kaynnissa",
+   "tila": "paattynyt",
    "tulos": [
-    0,
-    1
+    4,
+    3
    ],
-   "lisa": ""
+   "lisa": "ja"
   },
   {
    "laji": "NHL",
@@ -79,10 +82,10 @@
    "vieras": "Anaheim Ducks",
    "kotiLyh": "EDM",
    "vierasLyh": "ANA",
-   "tila": "kaynnissa",
+   "tila": "paattynyt",
    "tulos": [
-    0,
-    0
+    3,
+    2
    ],
    "lisa": ""
   },
@@ -93,17 +96,23 @@
    "vieras": "Seattle Kraken",
    "kotiLyh": "COL",
    "vierasLyh": "SEA",
-   "tila": "tulossa",
-   "tulos": null,
-   "lisa": ""
+   "tila": "paattynyt",
+   "tulos": [
+    5,
+    4
+   ],
+   "lisa": "ja"
   },
   {
    "laji": "Liiga",
    "alku": "2026-12-21T16:00:00Z",
    "koti": "TPS",
    "vieras": "Kärpät",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "kaynnissa",
+   "tulos": [
+    0,
+    0
+   ],
    "lisa": "",
    "sarja": ""
   },
@@ -112,8 +121,11 @@
    "alku": "2026-12-21T16:30:00Z",
    "koti": "Sport",
    "vieras": "Tappara",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "kaynnissa",
+   "tulos": [
+    2,
+    0
+   ],
    "lisa": "",
    "sarja": ""
   },
@@ -1674,5 +1686,5 @@
   ],
   "virheet": {}
  },
- "paivitetty": "2026-12-21T00:40:31Z"
+ "paivitetty": "2026-12-21T16:48:44Z"
 }
