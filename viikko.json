@@ -1,1079 +1,138 @@
 {
  "viikko": {
-  "alku": "2026-12-14",
-  "loppu": "2026-12-20",
-  "numero": 51
+  "alku": "2026-12-21",
+  "loppu": "2026-12-27",
+  "numero": 52
  },
  "tapahtumat": [
   {
    "laji": "NHL",
-   "alku": "2026-12-13T23:00:00Z",
-   "koti": "New York Rangers",
-   "vieras": "Columbus Blue Jackets",
-   "kotiLyh": "NYR",
-   "vierasLyh": "CBJ",
-   "tila": "paattynyt",
-   "tulos": [
-    2,
-    1
-   ],
-   "lisa": ""
-  },
-  {
-   "laji": "NHL",
-   "alku": "2026-12-14T00:00:00Z",
-   "koti": "Toronto Maple Leafs",
-   "vieras": "Anaheim Ducks",
-   "kotiLyh": "TOR",
-   "vierasLyh": "ANA",
-   "tila": "paattynyt",
-   "tulos": [
-    3,
-    4
-   ],
-   "lisa": ""
-  },
-  {
-   "laji": "NHL",
-   "alku": "2026-12-14T01:00:00Z",
-   "koti": "St. Louis Blues",
-   "vieras": "Tampa Bay Lightning",
-   "kotiLyh": "STL",
-   "vierasLyh": "TBL",
-   "tila": "paattynyt",
-   "tulos": [
-    2,
-    7
-   ],
-   "lisa": ""
-  },
-  {
-   "laji": "Liiga",
-   "alku": "2026-12-14T16:30:00Z",
-   "koti": "K-Espoo",
-   "vieras": "Jukurit",
-   "tila": "paattynyt",
-   "tulos": [
-    3,
-    0
-   ],
-   "lisa": "",
-   "sarja": ""
-  },
-  {
-   "laji": "NHL",
-   "alku": "2026-12-14T19:00:00Z",
-   "koti": "Ottawa Senators",
-   "vieras": "Buffalo Sabres",
-   "kotiLyh": "OTT",
-   "vierasLyh": "BUF",
-   "tila": "paattynyt",
-   "tulos": [
-    3,
-    4
-   ],
-   "lisa": "ja"
-  },
-  {
-   "laji": "Valioliiga",
-   "alku": "2026-12-14T20:00:00Z",
-   "koti": "Hull City",
-   "vieras": "Spurs",
-   "tila": "paattynyt",
-   "tulos": [
-    2,
-    0
-   ],
-   "lisa": "",
-   "aikaAuki": false
-  },
-  {
-   "laji": "NHL",
-   "alku": "2026-12-15T00:00:00Z",
-   "koti": "Philadelphia Flyers",
-   "vieras": "Florida Panthers",
-   "kotiLyh": "PHI",
-   "vierasLyh": "FLA",
-   "tila": "paattynyt",
-   "tulos": [
-    4,
-    3
-   ],
-   "lisa": "vl"
-  },
-  {
-   "laji": "NHL",
-   "alku": "2026-12-15T00:30:00Z",
-   "koti": "Montréal Canadiens",
-   "vieras": "Edmonton Oilers",
-   "kotiLyh": "MTL",
-   "vierasLyh": "EDM",
-   "tila": "paattynyt",
-   "tulos": [
-    4,
-    1
-   ],
-   "lisa": ""
-  },
-  {
-   "laji": "NHL",
-   "alku": "2026-12-15T02:00:00Z",
-   "koti": "Colorado Avalanche",
-   "vieras": "Utah Mammoth",
-   "kotiLyh": "COL",
-   "vierasLyh": "UTA",
-   "tila": "paattynyt",
-   "tulos": [
-    2,
-    3
-   ],
-   "lisa": "ja"
-  },
-  {
-   "laji": "NHL",
-   "alku": "2026-12-15T03:00:00Z",
-   "koti": "San Jose Sharks",
-   "vieras": "Vancouver Canucks",
-   "kotiLyh": "SJS",
-   "vierasLyh": "VAN",
-   "tila": "paattynyt",
-   "tulos": [
-    5,
-    2
-   ],
-   "lisa": ""
-  },
-  {
-   "laji": "Liiga",
-   "alku": "2026-12-15T16:30:00Z",
-   "koti": "Ilves",
-   "vieras": "HPK",
-   "tila": "paattynyt",
-   "tulos": [
-    2,
-    4
-   ],
-   "lisa": "",
-   "sarja": ""
-  },
-  {
-   "laji": "Liiga",
-   "alku": "2026-12-15T16:30:00Z",
-   "koti": "KooKoo",
-   "vieras": "KalPa",
-   "tila": "paattynyt",
-   "tulos": [
-    3,
-    1
-   ],
-   "lisa": "",
-   "sarja": ""
-  },
-  {
-   "laji": "NHL",
-   "alku": "2026-12-16T00:00:00Z",
-   "koti": "Boston Bruins",
-   "vieras": "Florida Panthers",
-   "kotiLyh": "BOS",
-   "vierasLyh": "FLA",
-   "tila": "paattynyt",
-   "tulos": [
-    4,
-    3
-   ],
-   "lisa": "ja"
-  },
-  {
-   "laji": "NHL",
-   "alku": "2026-12-16T00:00:00Z",
-   "koti": "Buffalo Sabres",
-   "vieras": "Calgary Flames",
-   "kotiLyh": "BUF",
-   "vierasLyh": "CGY",
-   "tila": "paattynyt",
-   "tulos": [
-    4,
-    3
-   ],
-   "lisa": "ja"
-  },
-  {
-   "laji": "NHL",
-   "alku": "2026-12-16T00:00:00Z",
-   "koti": "New Jersey Devils",
-   "vieras": "New York Rangers",
-   "kotiLyh": "NJD",
-   "vierasLyh": "NYR",
-   "tila": "paattynyt",
-   "tulos": [
-    2,
-    3
-   ],
-   "lisa": ""
-  },
-  {
-   "laji": "NHL",
-   "alku": "2026-12-16T00:00:00Z",
-   "koti": "Pittsburgh Penguins",
-   "vieras": "Tampa Bay Lightning",
-   "kotiLyh": "PIT",
-   "vierasLyh": "TBL",
-   "tila": "paattynyt",
-   "tulos": [
-    6,
-    2
-   ],
-   "lisa": ""
-  },
-  {
-   "laji": "NHL",
-   "alku": "2026-12-16T00:00:00Z",
-   "koti": "Columbus Blue Jackets",
-   "vieras": "Carolina Hurricanes",
-   "kotiLyh": "CBJ",
-   "vierasLyh": "CAR",
-   "tila": "paattynyt",
-   "tulos": [
-    2,
-    8
-   ],
-   "lisa": ""
-  },
-  {
-   "laji": "NHL",
-   "alku": "2026-12-16T00:30:00Z",
+   "alku": "2026-12-20T22:00:00Z",
    "koti": "Detroit Red Wings",
-   "vieras": "Los Angeles Kings",
-   "kotiLyh": "DET",
-   "vierasLyh": "LAK",
-   "tila": "paattynyt",
-   "tulos": [
-    3,
-    0
-   ],
-   "lisa": ""
-  },
-  {
-   "laji": "NHL",
-   "alku": "2026-12-16T01:00:00Z",
-   "koti": "St. Louis Blues",
-   "vieras": "Winnipeg Jets",
-   "kotiLyh": "STL",
-   "vierasLyh": "WPG",
-   "tila": "paattynyt",
-   "tulos": [
-    1,
-    2
-   ],
-   "lisa": "vl"
-  },
-  {
-   "laji": "NHL",
-   "alku": "2026-12-16T01:00:00Z",
-   "koti": "Nashville Predators",
-   "vieras": "Seattle Kraken",
-   "kotiLyh": "NSH",
-   "vierasLyh": "SEA",
-   "tila": "paattynyt",
-   "tulos": [
-    2,
-    8
-   ],
-   "lisa": ""
-  },
-  {
-   "laji": "NHL",
-   "alku": "2026-12-16T01:00:00Z",
-   "koti": "Minnesota Wild",
-   "vieras": "Toronto Maple Leafs",
-   "kotiLyh": "MIN",
-   "vierasLyh": "TOR",
-   "tila": "paattynyt",
-   "tulos": [
-    3,
-    2
-   ],
-   "lisa": "ja"
-  },
-  {
-   "laji": "NHL",
-   "alku": "2026-12-16T02:00:00Z",
-   "koti": "Utah Mammoth",
-   "vieras": "New York Islanders",
-   "kotiLyh": "UTA",
-   "vierasLyh": "NYI",
-   "tila": "paattynyt",
-   "tulos": [
-    2,
-    3
-   ],
-   "lisa": "ja"
-  },
-  {
-   "laji": "NHL",
-   "alku": "2026-12-16T02:30:00Z",
-   "koti": "Dallas Stars",
-   "vieras": "Washington Capitals",
-   "kotiLyh": "DAL",
-   "vierasLyh": "WSH",
-   "tila": "paattynyt",
-   "tulos": [
-    1,
-    3
-   ],
-   "lisa": ""
-  },
-  {
-   "laji": "Liiga",
-   "alku": "2026-12-16T16:30:00Z",
-   "koti": "Sport",
-   "vieras": "JYP",
-   "tila": "paattynyt",
-   "tulos": [
-    2,
-    1
-   ],
-   "lisa": "",
-   "sarja": ""
-  },
-  {
-   "laji": "Liiga",
-   "alku": "2026-12-16T16:30:00Z",
-   "koti": "HIFK",
-   "vieras": "Pelicans",
-   "tila": "paattynyt",
-   "tulos": [
-    3,
-    4
-   ],
-   "lisa": "",
-   "sarja": ""
-  },
-  {
-   "laji": "Liiga",
-   "alku": "2026-12-16T16:30:00Z",
-   "koti": "Jokerit",
-   "vieras": "Lukko",
-   "tila": "paattynyt",
-   "tulos": [
-    1,
-    3
-   ],
-   "lisa": "",
-   "sarja": ""
-  },
-  {
-   "laji": "NHL",
-   "alku": "2026-12-17T00:30:00Z",
-   "koti": "Philadelphia Flyers",
-   "vieras": "New York Rangers",
-   "kotiLyh": "PHI",
-   "vierasLyh": "NYR",
-   "tila": "paattynyt",
-   "tulos": [
-    4,
-    2
-   ],
-   "lisa": ""
-  },
-  {
-   "laji": "NHL",
-   "alku": "2026-12-17T02:00:00Z",
-   "koti": "Colorado Avalanche",
-   "vieras": "New York Islanders",
-   "kotiLyh": "COL",
-   "vierasLyh": "NYI",
-   "tila": "paattynyt",
-   "tulos": [
-    5,
-    3
-   ],
-   "lisa": ""
-  },
-  {
-   "laji": "NHL",
-   "alku": "2026-12-17T02:00:00Z",
-   "koti": "Anaheim Ducks",
-   "vieras": "Vancouver Canucks",
-   "kotiLyh": "ANA",
-   "vierasLyh": "VAN",
-   "tila": "paattynyt",
-   "tulos": [
-    4,
-    2
-   ],
-   "lisa": ""
-  },
-  {
-   "laji": "NHL",
-   "alku": "2026-12-17T03:00:00Z",
-   "koti": "Vegas Golden Knights",
-   "vieras": "San Jose Sharks",
-   "kotiLyh": "VGK",
-   "vierasLyh": "SJS",
-   "tila": "paattynyt",
-   "tulos": [
-    3,
-    4
-   ],
-   "lisa": "vl"
-  },
-  {
-   "laji": "Liiga",
-   "alku": "2026-12-17T16:30:00Z",
-   "koti": "Ilves",
-   "vieras": "KooKoo",
-   "tila": "paattynyt",
-   "tulos": [
-    0,
-    3
-   ],
-   "lisa": "",
-   "sarja": ""
-  },
-  {
-   "laji": "Liiga",
-   "alku": "2026-12-17T16:30:00Z",
-   "koti": "Kärpät",
-   "vieras": "K-Espoo",
-   "tila": "paattynyt",
-   "tulos": [
-    2,
-    3
-   ],
-   "lisa": "ja",
-   "sarja": ""
-  },
-  {
-   "laji": "NHL",
-   "alku": "2026-12-18T00:00:00Z",
-   "koti": "Boston Bruins",
-   "vieras": "St. Louis Blues",
-   "kotiLyh": "BOS",
-   "vierasLyh": "STL",
-   "tila": "paattynyt",
-   "tulos": [
-    3,
-    5
-   ],
-   "lisa": ""
-  },
-  {
-   "laji": "NHL",
-   "alku": "2026-12-18T00:00:00Z",
-   "koti": "Tampa Bay Lightning",
-   "vieras": "Calgary Flames",
-   "kotiLyh": "TBL",
-   "vierasLyh": "CGY",
-   "tila": "paattynyt",
-   "tulos": [
-    4,
-    3
-   ],
-   "lisa": "ja"
-  },
-  {
-   "laji": "NHL",
-   "alku": "2026-12-18T00:00:00Z",
-   "koti": "Pittsburgh Penguins",
-   "vieras": "Los Angeles Kings",
-   "kotiLyh": "PIT",
-   "vierasLyh": "LAK",
-   "tila": "paattynyt",
-   "tulos": [
-    2,
-    3
-   ],
-   "lisa": "ja"
-  },
-  {
-   "laji": "NHL",
-   "alku": "2026-12-18T00:00:00Z",
-   "koti": "Washington Capitals",
-   "vieras": "Detroit Red Wings",
-   "kotiLyh": "WSH",
-   "vierasLyh": "DET",
-   "tila": "paattynyt",
-   "tulos": [
-    1,
-    4
-   ],
-   "lisa": ""
-  },
-  {
-   "laji": "NHL",
-   "alku": "2026-12-18T00:00:00Z",
-   "koti": "Columbus Blue Jackets",
-   "vieras": "Seattle Kraken",
-   "kotiLyh": "CBJ",
-   "vierasLyh": "SEA",
-   "tila": "paattynyt",
-   "tulos": [
-    4,
-    3
-   ],
-   "lisa": "ja"
-  },
-  {
-   "laji": "NHL",
-   "alku": "2026-12-18T00:30:00Z",
-   "koti": "New Jersey Devils",
-   "vieras": "Toronto Maple Leafs",
-   "kotiLyh": "NJD",
-   "vierasLyh": "TOR",
-   "tila": "paattynyt",
-   "tulos": [
-    2,
-    1
-   ],
-   "lisa": ""
-  },
-  {
-   "laji": "NHL",
-   "alku": "2026-12-18T01:00:00Z",
-   "koti": "Edmonton Oilers",
-   "vieras": "Dallas Stars",
-   "kotiLyh": "EDM",
-   "vierasLyh": "DAL",
-   "tila": "paattynyt",
-   "tulos": [
-    5,
-    1
-   ],
-   "lisa": ""
-  },
-  {
-   "laji": "NHL",
-   "alku": "2026-12-18T02:00:00Z",
-   "koti": "Utah Mammoth",
-   "vieras": "Carolina Hurricanes",
-   "kotiLyh": "UTA",
-   "vierasLyh": "CAR",
-   "tila": "paattynyt",
-   "tulos": [
-    1,
-    0
-   ],
-   "lisa": ""
-  },
-  {
-   "laji": "Liiga",
-   "alku": "2026-12-18T16:30:00Z",
-   "koti": "Jukurit",
-   "vieras": "Jokerit",
-   "tila": "paattynyt",
-   "tulos": [
-    4,
-    5
-   ],
-   "lisa": "",
-   "sarja": ""
-  },
-  {
-   "laji": "Liiga",
-   "alku": "2026-12-18T16:30:00Z",
-   "koti": "JYP",
-   "vieras": "Ässät",
-   "tila": "paattynyt",
-   "tulos": [
-    3,
-    0
-   ],
-   "lisa": "",
-   "sarja": ""
-  },
-  {
-   "laji": "Liiga",
-   "alku": "2026-12-18T16:30:00Z",
-   "koti": "Pelicans",
-   "vieras": "TPS",
-   "tila": "paattynyt",
-   "tulos": [
-    2,
-    1
-   ],
-   "lisa": "",
-   "sarja": ""
-  },
-  {
-   "laji": "Liiga",
-   "alku": "2026-12-18T16:30:00Z",
-   "koti": "SaiPa",
-   "vieras": "HPK",
-   "tila": "paattynyt",
-   "tulos": [
-    4,
-    0
-   ],
-   "lisa": "",
-   "sarja": ""
-  },
-  {
-   "laji": "Liiga",
-   "alku": "2026-12-18T16:30:00Z",
-   "koti": "HIFK",
-   "vieras": "Lukko",
-   "tila": "paattynyt",
-   "tulos": [
-    5,
-    4
-   ],
-   "lisa": "",
-   "sarja": ""
-  },
-  {
-   "laji": "Liiga",
-   "alku": "2026-12-18T17:30:00Z",
-   "koti": "Tappara",
-   "vieras": "KalPa",
-   "tila": "paattynyt",
-   "tulos": [
-    1,
-    2
-   ],
-   "lisa": "ja",
-   "sarja": ""
-  },
-  {
-   "laji": "NHL",
-   "alku": "2026-12-18T18:00:00Z",
-   "koti": "Ottawa Senators",
-   "vieras": "Chicago Blackhawks",
-   "kotiLyh": "OTT",
-   "vierasLyh": "CHI",
-   "tila": "paattynyt",
-   "tulos": [
-    1,
-    5
-   ],
-   "lisa": ""
-  },
-  {
-   "laji": "NHL",
-   "alku": "2026-12-19T00:00:00Z",
-   "koti": "New York Rangers",
-   "vieras": "Nashville Predators",
-   "kotiLyh": "NYR",
-   "vierasLyh": "NSH",
-   "tila": "paattynyt",
-   "tulos": [
-    1,
-    5
-   ],
-   "lisa": ""
-  },
-  {
-   "laji": "NHL",
-   "alku": "2026-12-19T00:00:00Z",
-   "koti": "Philadelphia Flyers",
-   "vieras": "Detroit Red Wings",
-   "kotiLyh": "PHI",
-   "vierasLyh": "DET",
-   "tila": "paattynyt",
-   "tulos": [
-    5,
-    2
-   ],
-   "lisa": ""
-  },
-  {
-   "laji": "NHL",
-   "alku": "2026-12-19T00:00:00Z",
-   "koti": "Pittsburgh Penguins",
-   "vieras": "Seattle Kraken",
-   "kotiLyh": "PIT",
-   "vierasLyh": "SEA",
-   "tila": "paattynyt",
-   "tulos": [
-    5,
-    4
-   ],
-   "lisa": "ja"
-  },
-  {
-   "laji": "NHL",
-   "alku": "2026-12-19T00:30:00Z",
-   "koti": "Buffalo Sabres",
-   "vieras": "Montréal Canadiens",
-   "kotiLyh": "BUF",
-   "vierasLyh": "MTL",
-   "tila": "paattynyt",
-   "tulos": [
-    4,
-    3
-   ],
-   "lisa": "ja"
-  },
-  {
-   "laji": "NHL",
-   "alku": "2026-12-19T01:00:00Z",
-   "koti": "Minnesota Wild",
-   "vieras": "Anaheim Ducks",
-   "kotiLyh": "MIN",
-   "vierasLyh": "ANA",
-   "tila": "paattynyt",
-   "tulos": [
-    3,
-    2
-   ],
-   "lisa": ""
-  },
-  {
-   "laji": "NHL",
-   "alku": "2026-12-19T02:00:00Z",
-   "koti": "Colorado Avalanche",
-   "vieras": "Carolina Hurricanes",
-   "kotiLyh": "COL",
-   "vierasLyh": "CAR",
-   "tila": "paattynyt",
-   "tulos": [
-    3,
-    4
-   ],
-   "lisa": "ja"
-  },
-  {
-   "laji": "NHL",
-   "alku": "2026-12-19T03:00:00Z",
-   "koti": "Vegas Golden Knights",
-   "vieras": "New York Islanders",
-   "kotiLyh": "VGK",
-   "vierasLyh": "NYI",
-   "tila": "paattynyt",
-   "tulos": [
-    2,
-    3
-   ],
-   "lisa": "ja"
-  },
-  {
-   "laji": "Valioliiga",
-   "alku": "2026-12-19T12:30:00Z",
-   "koti": "Brentford",
-   "vieras": "Newcastle",
-   "tila": "paattynyt",
-   "tulos": [
-    1,
-    4
-   ],
-   "lisa": "",
-   "aikaAuki": false
-  },
-  {
-   "laji": "Liiga",
-   "alku": "2026-12-19T15:00:00Z",
-   "koti": "HPK",
-   "vieras": "HIFK",
-   "tila": "paattynyt",
-   "tulos": [
-    2,
-    3
-   ],
-   "lisa": "",
-   "sarja": ""
-  },
-  {
-   "laji": "Liiga",
-   "alku": "2026-12-19T15:00:00Z",
-   "koti": "KalPa",
-   "vieras": "Tappara",
-   "tila": "paattynyt",
-   "tulos": [
-    2,
-    3
-   ],
-   "lisa": "",
-   "sarja": ""
-  },
-  {
-   "laji": "Liiga",
-   "alku": "2026-12-19T15:00:00Z",
-   "koti": "KooKoo",
-   "vieras": "Pelicans",
-   "tila": "paattynyt",
-   "tulos": [
-    3,
-    2
-   ],
-   "lisa": "vl",
-   "sarja": ""
-  },
-  {
-   "laji": "Liiga",
-   "alku": "2026-12-19T15:00:00Z",
-   "koti": "Lukko",
-   "vieras": "Ilves",
-   "tila": "paattynyt",
-   "tulos": [
-    4,
-    1
-   ],
-   "lisa": "",
-   "sarja": ""
-  },
-  {
-   "laji": "Liiga",
-   "alku": "2026-12-19T15:00:00Z",
-   "koti": "Sport",
-   "vieras": "Kärpät",
-   "tila": "paattynyt",
-   "tulos": [
-    1,
-    2
-   ],
-   "lisa": "vl",
-   "sarja": ""
-  },
-  {
-   "laji": "Liiga",
-   "alku": "2026-12-19T15:00:00Z",
-   "koti": "Ässät",
-   "vieras": "K-Espoo",
-   "tila": "paattynyt",
-   "tulos": [
-    1,
-    3
-   ],
-   "lisa": "",
-   "sarja": ""
-  },
-  {
-   "laji": "Valioliiga",
-   "alku": "2026-12-19T15:00:00Z",
-   "koti": "Bournemouth",
-   "vieras": "Coventry City",
-   "tila": "paattynyt",
-   "tulos": [
-    1,
-    1
-   ],
-   "lisa": "",
-   "aikaAuki": false
-  },
-  {
-   "laji": "Valioliiga",
-   "alku": "2026-12-19T15:00:00Z",
-   "koti": "Leeds",
-   "vieras": "Fulham",
-   "tila": "paattynyt",
-   "tulos": [
-    3,
-    0
-   ],
-   "lisa": "",
-   "aikaAuki": false
-  },
-  {
-   "laji": "Valioliiga",
-   "alku": "2026-12-19T15:00:00Z",
-   "koti": "Man City",
-   "vieras": "Hull City",
-   "tila": "paattynyt",
-   "tulos": [
-    2,
-    1
-   ],
-   "lisa": "",
-   "aikaAuki": false
-  },
-  {
-   "laji": "NHL",
-   "alku": "2026-12-19T17:00:00Z",
-   "koti": "New Jersey Devils",
-   "vieras": "Boston Bruins",
-   "kotiLyh": "NJD",
-   "vierasLyh": "BOS",
-   "tila": "paattynyt",
-   "tulos": [
-    5,
-    2
-   ],
-   "lisa": ""
-  },
-  {
-   "laji": "Valioliiga",
-   "alku": "2026-12-19T17:30:00Z",
-   "koti": "Liverpool",
-   "vieras": "Spurs",
-   "tila": "paattynyt",
-   "tulos": [
-    2,
-    1
-   ],
-   "lisa": "",
-   "aikaAuki": false
-  },
-  {
-   "laji": "NHL",
-   "alku": "2026-12-19T18:00:00Z",
-   "koti": "Florida Panthers",
-   "vieras": "Calgary Flames",
-   "kotiLyh": "FLA",
-   "vierasLyh": "CGY",
-   "tila": "paattynyt",
-   "tulos": [
-    4,
-    1
-   ],
-   "lisa": ""
-  },
-  {
-   "laji": "NHL",
-   "alku": "2026-12-19T20:30:00Z",
-   "koti": "Edmonton Oilers",
-   "vieras": "Utah Mammoth",
-   "kotiLyh": "EDM",
-   "vierasLyh": "UTA",
-   "tila": "paattynyt",
-   "tulos": [
-    3,
-    2
-   ],
-   "lisa": "ja"
-  },
-  {
-   "laji": "NHL",
-   "alku": "2026-12-20T00:00:00Z",
-   "koti": "Toronto Maple Leafs",
    "vieras": "Tampa Bay Lightning",
-   "kotiLyh": "TOR",
+   "kotiLyh": "DET",
    "vierasLyh": "TBL",
-   "tila": "paattynyt",
+   "tila": "kaynnissa",
    "tulos": [
-    1,
-    5
+    4,
+    1
    ],
    "lisa": ""
   },
   {
    "laji": "NHL",
-   "alku": "2026-12-20T00:00:00Z",
-   "koti": "Washington Capitals",
-   "vieras": "St. Louis Blues",
-   "kotiLyh": "WSH",
-   "vierasLyh": "STL",
-   "tila": "paattynyt",
-   "tulos": [
-    2,
-    5
-   ],
-   "lisa": ""
-  },
-  {
-   "laji": "NHL",
-   "alku": "2026-12-20T00:00:00Z",
-   "koti": "Columbus Blue Jackets",
-   "vieras": "Los Angeles Kings",
-   "kotiLyh": "CBJ",
-   "vierasLyh": "LAK",
-   "tila": "paattynyt",
-   "tulos": [
-    6,
-    5
-   ],
-   "lisa": "vl"
-  },
-  {
-   "laji": "NHL",
-   "alku": "2026-12-20T00:00:00Z",
-   "koti": "Minnesota Wild",
-   "vieras": "Montréal Canadiens",
-   "kotiLyh": "MIN",
-   "vierasLyh": "MTL",
-   "tila": "paattynyt",
-   "tulos": [
-    3,
-    4
-   ],
-   "lisa": "ja"
-  },
-  {
-   "laji": "NHL",
-   "alku": "2026-12-20T00:00:00Z",
+   "alku": "2026-12-20T22:00:00Z",
    "koti": "Winnipeg Jets",
    "vieras": "Dallas Stars",
    "kotiLyh": "WPG",
    "vierasLyh": "DAL",
-   "tila": "paattynyt",
+   "tila": "tulossa",
+   "tulos": null,
+   "lisa": ""
+  },
+  {
+   "laji": "NHL",
+   "alku": "2026-12-20T23:00:00Z",
+   "koti": "Buffalo Sabres",
+   "vieras": "Los Angeles Kings",
+   "kotiLyh": "BUF",
+   "vierasLyh": "LAK",
+   "tila": "kaynnissa",
    "tulos": [
-    4,
-    2
+    2,
+    1
    ],
    "lisa": ""
   },
   {
    "laji": "NHL",
-   "alku": "2026-12-20T03:00:00Z",
-   "koti": "Vancouver Canucks",
-   "vieras": "San Jose Sharks",
-   "kotiLyh": "VAN",
-   "vierasLyh": "SJS",
-   "tila": "paattynyt",
+   "alku": "2026-12-21T00:00:00Z",
+   "koti": "New Jersey Devils",
+   "vieras": "Nashville Predators",
+   "kotiLyh": "NJD",
+   "vierasLyh": "NSH",
+   "tila": "kaynnissa",
    "tulos": [
     1,
-    2
+    0
    ],
    "lisa": ""
   },
   {
-   "laji": "Liiga",
-   "alku": "2026-12-20T13:00:00Z",
-   "koti": "Jokerit",
-   "vieras": "SaiPa",
+   "laji": "NHL",
+   "alku": "2026-12-21T00:00:00Z",
+   "koti": "New York Islanders",
+   "vieras": "New York Rangers",
+   "kotiLyh": "NYI",
+   "vierasLyh": "NYR",
    "tila": "kaynnissa",
    "tulos": [
     0,
     1
    ],
+   "lisa": ""
+  },
+  {
+   "laji": "NHL",
+   "alku": "2026-12-21T00:00:00Z",
+   "koti": "Edmonton Oilers",
+   "vieras": "Anaheim Ducks",
+   "kotiLyh": "EDM",
+   "vierasLyh": "ANA",
+   "tila": "kaynnissa",
+   "tulos": [
+    0,
+    0
+   ],
+   "lisa": ""
+  },
+  {
+   "laji": "NHL",
+   "alku": "2026-12-21T01:00:00Z",
+   "koti": "Colorado Avalanche",
+   "vieras": "Seattle Kraken",
+   "kotiLyh": "COL",
+   "vierasLyh": "SEA",
+   "tila": "tulossa",
+   "tulos": null,
+   "lisa": ""
+  },
+  {
+   "laji": "Liiga",
+   "alku": "2026-12-21T16:00:00Z",
+   "koti": "TPS",
+   "vieras": "Kärpät",
+   "tila": "tulossa",
+   "tulos": null,
+   "lisa": "",
+   "sarja": ""
+  },
+  {
+   "laji": "Liiga",
+   "alku": "2026-12-21T16:30:00Z",
+   "koti": "Sport",
+   "vieras": "Tappara",
+   "tila": "tulossa",
+   "tulos": null,
    "lisa": "",
    "sarja": ""
   },
   {
    "laji": "NHL",
-   "alku": "2026-12-20T13:00:00Z",
-   "koti": "Chicago Blackhawks",
-   "vieras": "Ottawa Senators",
-   "kotiLyh": "CHI",
-   "vierasLyh": "OTT",
+   "alku": "2026-12-21T19:00:00Z",
+   "koti": "Toronto Maple Leafs",
+   "vieras": "Washington Capitals",
+   "kotiLyh": "TOR",
+   "vierasLyh": "WSH",
    "tila": "tulossa",
    "tulos": null,
    "lisa": ""
   },
   {
    "laji": "Valioliiga",
-   "alku": "2026-12-20T14:00:00Z",
-   "koti": "Brighton",
-   "vieras": "Ipswich Town",
-   "tila": "tulossa",
-   "tulos": null,
-   "lisa": "",
-   "aikaAuki": false
-  },
-  {
-   "laji": "Valioliiga",
-   "alku": "2026-12-20T14:00:00Z",
-   "koti": "Nott'm Forest",
-   "vieras": "Everton",
-   "tila": "tulossa",
-   "tulos": null,
-   "lisa": "",
-   "aikaAuki": false
-  },
-  {
-   "laji": "Valioliiga",
-   "alku": "2026-12-20T14:00:00Z",
-   "koti": "Sunderland",
-   "vieras": "Crystal Palace",
-   "tila": "tulossa",
-   "tulos": null,
-   "lisa": "",
-   "aikaAuki": false
-  },
-  {
-   "laji": "Valioliiga",
-   "alku": "2026-12-20T16:30:00Z",
-   "koti": "Arsenal",
-   "vieras": "Man Utd",
+   "alku": "2026-12-21T20:00:00Z",
+   "koti": "Chelsea",
+   "vieras": "Aston Villa",
    "tila": "tulossa",
    "tulos": null,
    "lisa": "",
@@ -1081,10 +140,476 @@
   },
   {
    "laji": "NHL",
-   "alku": "2026-12-20T18:00:00Z",
+   "alku": "2026-12-22T00:00:00Z",
+   "koti": "Florida Panthers",
+   "vieras": "St. Louis Blues",
+   "kotiLyh": "FLA",
+   "vierasLyh": "STL",
+   "tila": "tulossa",
+   "tulos": null,
+   "lisa": ""
+  },
+  {
+   "laji": "NHL",
+   "alku": "2026-12-22T00:00:00Z",
+   "koti": "Philadelphia Flyers",
+   "vieras": "Columbus Blue Jackets",
+   "kotiLyh": "PHI",
+   "vierasLyh": "CBJ",
+   "tila": "tulossa",
+   "tulos": null,
+   "lisa": ""
+  },
+  {
+   "laji": "NHL",
+   "alku": "2026-12-22T02:00:00Z",
+   "koti": "Vancouver Canucks",
+   "vieras": "Utah Mammoth",
+   "kotiLyh": "VAN",
+   "vierasLyh": "UTA",
+   "tila": "tulossa",
+   "tulos": null,
+   "lisa": ""
+  },
+  {
+   "laji": "NHL",
+   "alku": "2026-12-22T03:00:00Z",
+   "koti": "Vegas Golden Knights",
+   "vieras": "Carolina Hurricanes",
+   "kotiLyh": "VGK",
+   "vierasLyh": "CAR",
+   "tila": "tulossa",
+   "tulos": null,
+   "lisa": ""
+  },
+  {
+   "laji": "NHL",
+   "alku": "2026-12-23T00:00:00Z",
+   "koti": "Tampa Bay Lightning",
+   "vieras": "St. Louis Blues",
+   "kotiLyh": "TBL",
+   "vierasLyh": "STL",
+   "tila": "tulossa",
+   "tulos": null,
+   "lisa": ""
+  },
+  {
+   "laji": "NHL",
+   "alku": "2026-12-23T00:00:00Z",
+   "koti": "New York Islanders",
+   "vieras": "Boston Bruins",
+   "kotiLyh": "NYI",
+   "vierasLyh": "BOS",
+   "tila": "tulossa",
+   "tulos": null,
+   "lisa": ""
+  },
+  {
+   "laji": "NHL",
+   "alku": "2026-12-23T00:00:00Z",
+   "koti": "New York Rangers",
+   "vieras": "New Jersey Devils",
+   "kotiLyh": "NYR",
+   "vierasLyh": "NJD",
+   "tila": "tulossa",
+   "tulos": null,
+   "lisa": ""
+  },
+  {
+   "laji": "NHL",
+   "alku": "2026-12-23T00:00:00Z",
+   "koti": "Pittsburgh Penguins",
+   "vieras": "Buffalo Sabres",
+   "kotiLyh": "PIT",
+   "vierasLyh": "BUF",
+   "tila": "tulossa",
+   "tulos": null,
+   "lisa": ""
+  },
+  {
+   "laji": "NHL",
+   "alku": "2026-12-23T00:00:00Z",
+   "koti": "Columbus Blue Jackets",
+   "vieras": "Montréal Canadiens",
+   "kotiLyh": "CBJ",
+   "vierasLyh": "MTL",
+   "tila": "tulossa",
+   "tulos": null,
+   "lisa": ""
+  },
+  {
+   "laji": "NHL",
+   "alku": "2026-12-23T00:00:00Z",
+   "koti": "Detroit Red Wings",
+   "vieras": "Toronto Maple Leafs",
+   "kotiLyh": "DET",
+   "vierasLyh": "TOR",
+   "tila": "tulossa",
+   "tulos": null,
+   "lisa": ""
+  },
+  {
+   "laji": "NHL",
+   "alku": "2026-12-23T01:00:00Z",
+   "koti": "Nashville Predators",
+   "vieras": "Winnipeg Jets",
+   "kotiLyh": "NSH",
+   "vierasLyh": "WPG",
+   "tila": "tulossa",
+   "tulos": null,
+   "lisa": ""
+  },
+  {
+   "laji": "NHL",
+   "alku": "2026-12-23T01:00:00Z",
+   "koti": "Dallas Stars",
+   "vieras": "Calgary Flames",
+   "kotiLyh": "DAL",
+   "vierasLyh": "CGY",
+   "tila": "tulossa",
+   "tulos": null,
+   "lisa": ""
+  },
+  {
+   "laji": "NHL",
+   "alku": "2026-12-23T01:00:00Z",
+   "koti": "Minnesota Wild",
+   "vieras": "Los Angeles Kings",
+   "kotiLyh": "MIN",
+   "vierasLyh": "LAK",
+   "tila": "tulossa",
+   "tulos": null,
+   "lisa": ""
+  },
+  {
+   "laji": "NHL",
+   "alku": "2026-12-23T02:30:00Z",
+   "koti": "Anaheim Ducks",
+   "vieras": "Vegas Golden Knights",
+   "kotiLyh": "ANA",
+   "vierasLyh": "VGK",
+   "tila": "tulossa",
+   "tulos": null,
+   "lisa": ""
+  },
+  {
+   "laji": "NHL",
+   "alku": "2026-12-23T02:40:00Z",
+   "koti": "Seattle Kraken",
+   "vieras": "San Jose Sharks",
+   "kotiLyh": "SEA",
+   "vierasLyh": "SJS",
+   "tila": "tulossa",
+   "tulos": null,
+   "lisa": ""
+  },
+  {
+   "laji": "Valioliiga",
+   "alku": "2026-12-26T12:30:00Z",
+   "koti": "Aston Villa",
+   "vieras": "Leeds",
+   "tila": "tulossa",
+   "tulos": null,
+   "lisa": "",
+   "aikaAuki": false
+  },
+  {
+   "laji": "Liiga",
+   "alku": "2026-12-26T15:00:00Z",
+   "koti": "Jukurit",
+   "vieras": "SaiPa",
+   "tila": "tulossa",
+   "tulos": null,
+   "lisa": "",
+   "sarja": ""
+  },
+  {
+   "laji": "Liiga",
+   "alku": "2026-12-26T15:00:00Z",
+   "koti": "KalPa",
+   "vieras": "HIFK",
+   "tila": "tulossa",
+   "tulos": null,
+   "lisa": "",
+   "sarja": ""
+  },
+  {
+   "laji": "Liiga",
+   "alku": "2026-12-26T15:00:00Z",
+   "koti": "K-Espoo",
+   "vieras": "Pelicans",
+   "tila": "tulossa",
+   "tulos": null,
+   "lisa": "",
+   "sarja": ""
+  },
+  {
+   "laji": "Liiga",
+   "alku": "2026-12-26T15:00:00Z",
+   "koti": "Kärpät",
+   "vieras": "JYP",
+   "tila": "tulossa",
+   "tulos": null,
+   "lisa": "",
+   "sarja": ""
+  },
+  {
+   "laji": "Liiga",
+   "alku": "2026-12-26T15:00:00Z",
+   "koti": "TPS",
+   "vieras": "Ässät",
+   "tila": "tulossa",
+   "tulos": null,
+   "lisa": "",
+   "sarja": ""
+  },
+  {
+   "laji": "Liiga",
+   "alku": "2026-12-26T15:00:00Z",
+   "koti": "Sport",
+   "vieras": "Lukko",
+   "tila": "tulossa",
+   "tulos": null,
+   "lisa": "",
+   "sarja": ""
+  },
+  {
+   "laji": "Liiga",
+   "alku": "2026-12-26T15:00:00Z",
+   "koti": "Tappara",
+   "vieras": "KooKoo",
+   "tila": "tulossa",
+   "tulos": null,
+   "lisa": "",
+   "sarja": ""
+  },
+  {
+   "laji": "Liiga",
+   "alku": "2026-12-26T15:00:00Z",
+   "koti": "Jokerit",
+   "vieras": "HPK",
+   "tila": "tulossa",
+   "tulos": null,
+   "lisa": "",
+   "sarja": ""
+  },
+  {
+   "laji": "Valioliiga",
+   "alku": "2026-12-26T15:00:00Z",
+   "koti": "Everton",
+   "vieras": "Sunderland",
+   "tila": "tulossa",
+   "tulos": null,
+   "lisa": "",
+   "aikaAuki": false
+  },
+  {
+   "laji": "Valioliiga",
+   "alku": "2026-12-26T15:00:00Z",
+   "koti": "Fulham",
+   "vieras": "Brighton",
+   "tila": "tulossa",
+   "tulos": null,
+   "lisa": "",
+   "aikaAuki": false
+  },
+  {
+   "laji": "Valioliiga",
+   "alku": "2026-12-26T15:00:00Z",
+   "koti": "Ipswich Town",
+   "vieras": "Brentford",
+   "tila": "tulossa",
+   "tulos": null,
+   "lisa": "",
+   "aikaAuki": false
+  },
+  {
+   "laji": "Valioliiga",
+   "alku": "2026-12-26T15:00:00Z",
+   "koti": "Spurs",
+   "vieras": "Bournemouth",
+   "tila": "tulossa",
+   "tulos": null,
+   "lisa": "",
+   "aikaAuki": false
+  },
+  {
+   "laji": "Valioliiga",
+   "alku": "2026-12-26T17:30:00Z",
+   "koti": "Hull City",
+   "vieras": "Liverpool",
+   "tila": "tulossa",
+   "tulos": null,
+   "lisa": "",
+   "aikaAuki": false
+  },
+  {
+   "laji": "Valioliiga",
+   "alku": "2026-12-26T20:00:00Z",
+   "koti": "Newcastle",
+   "vieras": "Man City",
+   "tila": "tulossa",
+   "tulos": null,
+   "lisa": "",
+   "aikaAuki": false
+  },
+  {
+   "laji": "NHL",
+   "alku": "2026-12-26T23:00:00Z",
+   "koti": "Florida Panthers",
+   "vieras": "Tampa Bay Lightning",
+   "kotiLyh": "FLA",
+   "vierasLyh": "TBL",
+   "tila": "tulossa",
+   "tulos": null,
+   "lisa": ""
+  },
+  {
+   "laji": "NHL",
+   "alku": "2026-12-27T00:00:00Z",
    "koti": "Boston Bruins",
-   "vieras": "Philadelphia Flyers",
+   "vieras": "New York Islanders",
    "kotiLyh": "BOS",
+   "vierasLyh": "NYI",
+   "tila": "tulossa",
+   "tulos": null,
+   "lisa": ""
+  },
+  {
+   "laji": "NHL",
+   "alku": "2026-12-27T00:00:00Z",
+   "koti": "Buffalo Sabres",
+   "vieras": "New Jersey Devils",
+   "kotiLyh": "BUF",
+   "vierasLyh": "NJD",
+   "tila": "tulossa",
+   "tulos": null,
+   "lisa": ""
+  },
+  {
+   "laji": "NHL",
+   "alku": "2026-12-27T00:00:00Z",
+   "koti": "Montréal Canadiens",
+   "vieras": "Toronto Maple Leafs",
+   "kotiLyh": "MTL",
+   "vierasLyh": "TOR",
+   "tila": "tulossa",
+   "tulos": null,
+   "lisa": ""
+  },
+  {
+   "laji": "NHL",
+   "alku": "2026-12-27T00:00:00Z",
+   "koti": "Carolina Hurricanes",
+   "vieras": "Pittsburgh Penguins",
+   "kotiLyh": "CAR",
+   "vierasLyh": "PIT",
+   "tila": "tulossa",
+   "tulos": null,
+   "lisa": ""
+  },
+  {
+   "laji": "NHL",
+   "alku": "2026-12-27T00:00:00Z",
+   "koti": "Nashville Predators",
+   "vieras": "Detroit Red Wings",
+   "kotiLyh": "NSH",
+   "vierasLyh": "DET",
+   "tila": "tulossa",
+   "tulos": null,
+   "lisa": ""
+  },
+  {
+   "laji": "NHL",
+   "alku": "2026-12-27T00:00:00Z",
+   "koti": "Minnesota Wild",
+   "vieras": "Winnipeg Jets",
+   "kotiLyh": "MIN",
+   "vierasLyh": "WPG",
+   "tila": "tulossa",
+   "tulos": null,
+   "lisa": ""
+  },
+  {
+   "laji": "NHL",
+   "alku": "2026-12-27T01:00:00Z",
+   "koti": "Washington Capitals",
+   "vieras": "Columbus Blue Jackets",
+   "kotiLyh": "WSH",
+   "vierasLyh": "CBJ",
+   "tila": "tulossa",
+   "tulos": null,
+   "lisa": ""
+  },
+  {
+   "laji": "NHL",
+   "alku": "2026-12-27T03:00:00Z",
+   "koti": "Calgary Flames",
+   "vieras": "Vancouver Canucks",
+   "kotiLyh": "CGY",
+   "vierasLyh": "VAN",
+   "tila": "tulossa",
+   "tulos": null,
+   "lisa": ""
+  },
+  {
+   "laji": "NHL",
+   "alku": "2026-12-27T03:00:00Z",
+   "koti": "Los Angeles Kings",
+   "vieras": "Utah Mammoth",
+   "kotiLyh": "LAK",
+   "vierasLyh": "UTA",
+   "tila": "tulossa",
+   "tulos": null,
+   "lisa": ""
+  },
+  {
+   "laji": "NHL",
+   "alku": "2026-12-27T03:00:00Z",
+   "koti": "San Jose Sharks",
+   "vieras": "Vegas Golden Knights",
+   "kotiLyh": "SJS",
+   "vierasLyh": "VGK",
+   "tila": "tulossa",
+   "tulos": null,
+   "lisa": ""
+  },
+  {
+   "laji": "Valioliiga",
+   "alku": "2026-12-27T14:00:00Z",
+   "koti": "Coventry City",
+   "vieras": "Chelsea",
+   "tila": "tulossa",
+   "tulos": null,
+   "lisa": "",
+   "aikaAuki": false
+  },
+  {
+   "laji": "Valioliiga",
+   "alku": "2026-12-27T16:30:00Z",
+   "koti": "Man Utd",
+   "vieras": "Nott'm Forest",
+   "tila": "tulossa",
+   "tulos": null,
+   "lisa": "",
+   "aikaAuki": false
+  },
+  {
+   "laji": "Valioliiga",
+   "alku": "2026-12-27T19:00:00Z",
+   "koti": "Crystal Palace",
+   "vieras": "Arsenal",
+   "tila": "tulossa",
+   "tulos": null,
+   "lisa": "",
+   "aikaAuki": false
+  },
+  {
+   "laji": "NHL",
+   "alku": "2026-12-27T20:00:00Z",
+   "koti": "Chicago Blackhawks",
+   "vieras": "Philadelphia Flyers",
+   "kotiLyh": "CHI",
    "vierasLyh": "PHI",
    "tila": "tulossa",
    "tulos": null,
@@ -1094,61 +619,17 @@
  "virheet": {},
  "seuraava": {
   "viikko": {
-   "alku": "2026-12-21",
-   "loppu": "2026-12-27",
-   "numero": 52
+   "alku": "2026-12-28",
+   "loppu": "2027-01-03",
+   "numero": 53
   },
   "tapahtumat": [
    {
     "laji": "NHL",
-    "alku": "2026-12-20T22:00:00Z",
-    "koti": "Detroit Red Wings",
-    "vieras": "Tampa Bay Lightning",
-    "kotiLyh": "DET",
-    "vierasLyh": "TBL",
-    "tila": "tulossa",
-    "tulos": null,
-    "lisa": ""
-   },
-   {
-    "laji": "NHL",
-    "alku": "2026-12-20T22:00:00Z",
-    "koti": "Winnipeg Jets",
-    "vieras": "Dallas Stars",
-    "kotiLyh": "WPG",
-    "vierasLyh": "DAL",
-    "tila": "tulossa",
-    "tulos": null,
-    "lisa": ""
-   },
-   {
-    "laji": "NHL",
-    "alku": "2026-12-20T23:00:00Z",
-    "koti": "Buffalo Sabres",
-    "vieras": "Los Angeles Kings",
-    "kotiLyh": "BUF",
-    "vierasLyh": "LAK",
-    "tila": "tulossa",
-    "tulos": null,
-    "lisa": ""
-   },
-   {
-    "laji": "NHL",
-    "alku": "2026-12-21T00:00:00Z",
-    "koti": "New Jersey Devils",
-    "vieras": "Nashville Predators",
-    "kotiLyh": "NJD",
-    "vierasLyh": "NSH",
-    "tila": "tulossa",
-    "tulos": null,
-    "lisa": ""
-   },
-   {
-    "laji": "NHL",
-    "alku": "2026-12-21T00:00:00Z",
-    "koti": "New York Islanders",
+    "alku": "2026-12-27T22:00:00Z",
+    "koti": "St. Louis Blues",
     "vieras": "New York Rangers",
-    "kotiLyh": "NYI",
+    "kotiLyh": "STL",
     "vierasLyh": "NYR",
     "tila": "tulossa",
     "tulos": null,
@@ -1156,128 +637,32 @@
    },
    {
     "laji": "NHL",
-    "alku": "2026-12-21T00:00:00Z",
-    "koti": "Edmonton Oilers",
-    "vieras": "Anaheim Ducks",
-    "kotiLyh": "EDM",
-    "vierasLyh": "ANA",
+    "alku": "2026-12-27T23:00:00Z",
+    "koti": "Columbus Blue Jackets",
+    "vieras": "Edmonton Oilers",
+    "kotiLyh": "CBJ",
+    "vierasLyh": "EDM",
     "tila": "tulossa",
     "tulos": null,
     "lisa": ""
    },
    {
     "laji": "NHL",
-    "alku": "2026-12-21T01:00:00Z",
-    "koti": "Colorado Avalanche",
-    "vieras": "Seattle Kraken",
-    "kotiLyh": "COL",
-    "vierasLyh": "SEA",
-    "tila": "tulossa",
-    "tulos": null,
-    "lisa": ""
-   },
-   {
-    "laji": "Liiga",
-    "alku": "2026-12-21T16:00:00Z",
-    "koti": "TPS",
-    "vieras": "Kärpät",
-    "tila": "tulossa",
-    "tulos": null,
-    "lisa": "",
-    "sarja": ""
-   },
-   {
-    "laji": "Liiga",
-    "alku": "2026-12-21T16:30:00Z",
-    "koti": "Sport",
-    "vieras": "Tappara",
-    "tila": "tulossa",
-    "tulos": null,
-    "lisa": "",
-    "sarja": ""
-   },
-   {
-    "laji": "NHL",
-    "alku": "2026-12-21T19:00:00Z",
-    "koti": "Toronto Maple Leafs",
-    "vieras": "Washington Capitals",
-    "kotiLyh": "TOR",
-    "vierasLyh": "WSH",
-    "tila": "tulossa",
-    "tulos": null,
-    "lisa": ""
-   },
-   {
-    "laji": "Valioliiga",
-    "alku": "2026-12-21T20:00:00Z",
-    "koti": "Chelsea",
-    "vieras": "Aston Villa",
-    "tila": "tulossa",
-    "tulos": null,
-    "lisa": "",
-    "aikaAuki": false
-   },
-   {
-    "laji": "NHL",
-    "alku": "2026-12-22T00:00:00Z",
-    "koti": "Florida Panthers",
-    "vieras": "St. Louis Blues",
-    "kotiLyh": "FLA",
-    "vierasLyh": "STL",
+    "alku": "2026-12-28T00:00:00Z",
+    "koti": "Montréal Canadiens",
+    "vieras": "Dallas Stars",
+    "kotiLyh": "MTL",
+    "vierasLyh": "DAL",
     "tila": "tulossa",
     "tulos": null,
     "lisa": ""
    },
    {
     "laji": "NHL",
-    "alku": "2026-12-22T00:00:00Z",
-    "koti": "Philadelphia Flyers",
-    "vieras": "Columbus Blue Jackets",
-    "kotiLyh": "PHI",
-    "vierasLyh": "CBJ",
-    "tila": "tulossa",
-    "tulos": null,
-    "lisa": ""
-   },
-   {
-    "laji": "NHL",
-    "alku": "2026-12-22T02:00:00Z",
-    "koti": "Vancouver Canucks",
-    "vieras": "Utah Mammoth",
-    "kotiLyh": "VAN",
-    "vierasLyh": "UTA",
-    "tila": "tulossa",
-    "tulos": null,
-    "lisa": ""
-   },
-   {
-    "laji": "NHL",
-    "alku": "2026-12-22T03:00:00Z",
-    "koti": "Vegas Golden Knights",
-    "vieras": "Carolina Hurricanes",
-    "kotiLyh": "VGK",
-    "vierasLyh": "CAR",
-    "tila": "tulossa",
-    "tulos": null,
-    "lisa": ""
-   },
-   {
-    "laji": "NHL",
-    "alku": "2026-12-23T00:00:00Z",
-    "koti": "Tampa Bay Lightning",
-    "vieras": "St. Louis Blues",
-    "kotiLyh": "TBL",
-    "vierasLyh": "STL",
-    "tila": "tulossa",
-    "tulos": null,
-    "lisa": ""
-   },
-   {
-    "laji": "NHL",
-    "alku": "2026-12-23T00:00:00Z",
-    "koti": "New York Islanders",
+    "alku": "2026-12-28T00:00:00Z",
+    "koti": "New Jersey Devils",
     "vieras": "Boston Bruins",
-    "kotiLyh": "NYI",
+    "kotiLyh": "NJD",
     "vierasLyh": "BOS",
     "tila": "tulossa",
     "tulos": null,
@@ -1285,118 +670,31 @@
    },
    {
     "laji": "NHL",
-    "alku": "2026-12-23T00:00:00Z",
-    "koti": "New York Rangers",
-    "vieras": "New Jersey Devils",
-    "kotiLyh": "NYR",
-    "vierasLyh": "NJD",
+    "alku": "2026-12-28T00:00:00Z",
+    "koti": "New York Islanders",
+    "vieras": "Ottawa Senators",
+    "kotiLyh": "NYI",
+    "vierasLyh": "OTT",
     "tila": "tulossa",
     "tulos": null,
     "lisa": ""
    },
    {
     "laji": "NHL",
-    "alku": "2026-12-23T00:00:00Z",
-    "koti": "Pittsburgh Penguins",
-    "vieras": "Buffalo Sabres",
-    "kotiLyh": "PIT",
-    "vierasLyh": "BUF",
-    "tila": "tulossa",
-    "tulos": null,
-    "lisa": ""
-   },
-   {
-    "laji": "NHL",
-    "alku": "2026-12-23T00:00:00Z",
-    "koti": "Columbus Blue Jackets",
-    "vieras": "Montréal Canadiens",
-    "kotiLyh": "CBJ",
-    "vierasLyh": "MTL",
-    "tila": "tulossa",
-    "tulos": null,
-    "lisa": ""
-   },
-   {
-    "laji": "NHL",
-    "alku": "2026-12-23T00:00:00Z",
-    "koti": "Detroit Red Wings",
-    "vieras": "Toronto Maple Leafs",
-    "kotiLyh": "DET",
-    "vierasLyh": "TOR",
-    "tila": "tulossa",
-    "tulos": null,
-    "lisa": ""
-   },
-   {
-    "laji": "NHL",
-    "alku": "2026-12-23T01:00:00Z",
-    "koti": "Nashville Predators",
-    "vieras": "Winnipeg Jets",
-    "kotiLyh": "NSH",
-    "vierasLyh": "WPG",
-    "tila": "tulossa",
-    "tulos": null,
-    "lisa": ""
-   },
-   {
-    "laji": "NHL",
-    "alku": "2026-12-23T01:00:00Z",
-    "koti": "Dallas Stars",
-    "vieras": "Calgary Flames",
-    "kotiLyh": "DAL",
-    "vierasLyh": "CGY",
-    "tila": "tulossa",
-    "tulos": null,
-    "lisa": ""
-   },
-   {
-    "laji": "NHL",
-    "alku": "2026-12-23T01:00:00Z",
-    "koti": "Minnesota Wild",
-    "vieras": "Los Angeles Kings",
-    "kotiLyh": "MIN",
-    "vierasLyh": "LAK",
-    "tila": "tulossa",
-    "tulos": null,
-    "lisa": ""
-   },
-   {
-    "laji": "NHL",
-    "alku": "2026-12-23T02:30:00Z",
+    "alku": "2026-12-28T01:00:00Z",
     "koti": "Anaheim Ducks",
-    "vieras": "Vegas Golden Knights",
+    "vieras": "Colorado Avalanche",
     "kotiLyh": "ANA",
-    "vierasLyh": "VGK",
+    "vierasLyh": "COL",
     "tila": "tulossa",
     "tulos": null,
     "lisa": ""
-   },
-   {
-    "laji": "NHL",
-    "alku": "2026-12-23T02:40:00Z",
-    "koti": "Seattle Kraken",
-    "vieras": "San Jose Sharks",
-    "kotiLyh": "SEA",
-    "vierasLyh": "SJS",
-    "tila": "tulossa",
-    "tulos": null,
-    "lisa": ""
-   },
-   {
-    "laji": "Valioliiga",
-    "alku": "2026-12-26T12:30:00Z",
-    "koti": "Aston Villa",
-    "vieras": "Leeds",
-    "tila": "tulossa",
-    "tulos": null,
-    "lisa": "",
-    "aikaAuki": false
    },
    {
     "laji": "Liiga",
-    "alku": "2026-12-26T15:00:00Z",
-    "koti": "Jukurit",
-    "vieras": "SaiPa",
+    "alku": "2026-12-28T15:30:00Z",
+    "koti": "K-Espoo",
+    "vieras": "Tappara",
     "tila": "tulossa",
     "tulos": null,
     "lisa": "",
@@ -1404,8 +702,8 @@
    },
    {
     "laji": "Liiga",
-    "alku": "2026-12-26T15:00:00Z",
-    "koti": "KalPa",
+    "alku": "2026-12-28T16:30:00Z",
+    "koti": "JYP",
     "vieras": "HIFK",
     "tila": "tulossa",
     "tulos": null,
@@ -1414,8 +712,28 @@
    },
    {
     "laji": "Liiga",
-    "alku": "2026-12-26T15:00:00Z",
-    "koti": "K-Espoo",
+    "alku": "2026-12-28T16:30:00Z",
+    "koti": "KooKoo",
+    "vieras": "Kärpät",
+    "tila": "tulossa",
+    "tulos": null,
+    "lisa": "",
+    "sarja": ""
+   },
+   {
+    "laji": "Liiga",
+    "alku": "2026-12-28T16:30:00Z",
+    "koti": "Lukko",
+    "vieras": "KalPa",
+    "tila": "tulossa",
+    "tulos": null,
+    "lisa": "",
+    "sarja": ""
+   },
+   {
+    "laji": "Liiga",
+    "alku": "2026-12-28T16:30:00Z",
+    "koti": "SaiPa",
     "vieras": "Pelicans",
     "tila": "tulossa",
     "tulos": null,
@@ -1423,10 +741,87 @@
     "sarja": ""
    },
    {
+    "laji": "NHL",
+    "alku": "2026-12-28T19:00:00Z",
+    "koti": "Minnesota Wild",
+    "vieras": "Vegas Golden Knights",
+    "kotiLyh": "MIN",
+    "vierasLyh": "VGK",
+    "tila": "tulossa",
+    "tulos": null,
+    "lisa": ""
+   },
+   {
+    "laji": "NHL",
+    "alku": "2026-12-29T00:00:00Z",
+    "koti": "Buffalo Sabres",
+    "vieras": "Detroit Red Wings",
+    "kotiLyh": "BUF",
+    "vierasLyh": "DET",
+    "tila": "tulossa",
+    "tulos": null,
+    "lisa": ""
+   },
+   {
+    "laji": "NHL",
+    "alku": "2026-12-29T00:00:00Z",
+    "koti": "Florida Panthers",
+    "vieras": "Nashville Predators",
+    "kotiLyh": "FLA",
+    "vierasLyh": "NSH",
+    "tila": "tulossa",
+    "tulos": null,
+    "lisa": ""
+   },
+   {
+    "laji": "NHL",
+    "alku": "2026-12-29T00:00:00Z",
+    "koti": "Washington Capitals",
+    "vieras": "Edmonton Oilers",
+    "kotiLyh": "WSH",
+    "vierasLyh": "EDM",
+    "tila": "tulossa",
+    "tulos": null,
+    "lisa": ""
+   },
+   {
+    "laji": "NHL",
+    "alku": "2026-12-29T00:00:00Z",
+    "koti": "Carolina Hurricanes",
+    "vieras": "Tampa Bay Lightning",
+    "kotiLyh": "CAR",
+    "vierasLyh": "TBL",
+    "tila": "tulossa",
+    "tulos": null,
+    "lisa": ""
+   },
+   {
+    "laji": "NHL",
+    "alku": "2026-12-29T00:00:00Z",
+    "koti": "Winnipeg Jets",
+    "vieras": "San Jose Sharks",
+    "kotiLyh": "WPG",
+    "vierasLyh": "SJS",
+    "tila": "tulossa",
+    "tulos": null,
+    "lisa": ""
+   },
+   {
+    "laji": "NHL",
+    "alku": "2026-12-29T02:30:00Z",
+    "koti": "Vancouver Canucks",
+    "vieras": "Los Angeles Kings",
+    "kotiLyh": "VAN",
+    "vierasLyh": "LAK",
+    "tila": "tulossa",
+    "tulos": null,
+    "lisa": ""
+   },
+   {
     "laji": "Liiga",
-    "alku": "2026-12-26T15:00:00Z",
-    "koti": "Kärpät",
-    "vieras": "JYP",
+    "alku": "2026-12-29T15:30:00Z",
+    "koti": "Ässät",
+    "vieras": "Jukurit",
     "tila": "tulossa",
     "tulos": null,
     "lisa": "",
@@ -1434,9 +829,9 @@
    },
    {
     "laji": "Liiga",
-    "alku": "2026-12-26T15:00:00Z",
-    "koti": "TPS",
-    "vieras": "Ässät",
+    "alku": "2026-12-29T16:30:00Z",
+    "koti": "HPK",
+    "vieras": "TPS",
     "tila": "tulossa",
     "tulos": null,
     "lisa": "",
@@ -1444,29 +839,19 @@
    },
    {
     "laji": "Liiga",
-    "alku": "2026-12-26T15:00:00Z",
-    "koti": "Sport",
-    "vieras": "Lukko",
-    "tila": "tulossa",
-    "tulos": null,
-    "lisa": "",
-    "sarja": ""
-   },
-   {
-    "laji": "Liiga",
-    "alku": "2026-12-26T15:00:00Z",
-    "koti": "Tappara",
-    "vieras": "KooKoo",
-    "tila": "tulossa",
-    "tulos": null,
-    "lisa": "",
-    "sarja": ""
-   },
-   {
-    "laji": "Liiga",
-    "alku": "2026-12-26T15:00:00Z",
+    "alku": "2026-12-29T16:30:00Z",
     "koti": "Jokerit",
-    "vieras": "HPK",
+    "vieras": "K-Espoo",
+    "tila": "tulossa",
+    "tulos": null,
+    "lisa": "",
+    "sarja": ""
+   },
+   {
+    "laji": "Liiga",
+    "alku": "2026-12-29T16:30:00Z",
+    "koti": "Pelicans",
+    "vieras": "KalPa",
     "tila": "tulossa",
     "tulos": null,
     "lisa": "",
@@ -1474,9 +859,9 @@
    },
    {
     "laji": "Valioliiga",
-    "alku": "2026-12-26T15:00:00Z",
-    "koti": "Everton",
-    "vieras": "Sunderland",
+    "alku": "2026-12-29T19:30:00Z",
+    "koti": "Hull City",
+    "vieras": "Leeds",
     "tila": "tulossa",
     "tulos": null,
     "lisa": "",
@@ -1484,8 +869,8 @@
    },
    {
     "laji": "Valioliiga",
-    "alku": "2026-12-26T15:00:00Z",
-    "koti": "Fulham",
+    "alku": "2026-12-29T19:30:00Z",
+    "koti": "Spurs",
     "vieras": "Brighton",
     "tila": "tulossa",
     "tulos": null,
@@ -1494,38 +879,8 @@
    },
    {
     "laji": "Valioliiga",
-    "alku": "2026-12-26T15:00:00Z",
-    "koti": "Ipswich Town",
-    "vieras": "Brentford",
-    "tila": "tulossa",
-    "tulos": null,
-    "lisa": "",
-    "aikaAuki": false
-   },
-   {
-    "laji": "Valioliiga",
-    "alku": "2026-12-26T15:00:00Z",
-    "koti": "Spurs",
-    "vieras": "Bournemouth",
-    "tila": "tulossa",
-    "tulos": null,
-    "lisa": "",
-    "aikaAuki": false
-   },
-   {
-    "laji": "Valioliiga",
-    "alku": "2026-12-26T17:30:00Z",
-    "koti": "Hull City",
-    "vieras": "Liverpool",
-    "tila": "tulossa",
-    "tulos": null,
-    "lisa": "",
-    "aikaAuki": false
-   },
-   {
-    "laji": "Valioliiga",
-    "alku": "2026-12-26T20:00:00Z",
-    "koti": "Newcastle",
+    "alku": "2026-12-29T20:15:00Z",
+    "koti": "Everton",
     "vieras": "Man City",
     "tila": "tulossa",
     "tulos": null,
@@ -1534,87 +889,10 @@
    },
    {
     "laji": "NHL",
-    "alku": "2026-12-26T23:00:00Z",
-    "koti": "Florida Panthers",
-    "vieras": "Tampa Bay Lightning",
-    "kotiLyh": "FLA",
-    "vierasLyh": "TBL",
-    "tila": "tulossa",
-    "tulos": null,
-    "lisa": ""
-   },
-   {
-    "laji": "NHL",
-    "alku": "2026-12-27T00:00:00Z",
-    "koti": "Boston Bruins",
-    "vieras": "New York Islanders",
-    "kotiLyh": "BOS",
-    "vierasLyh": "NYI",
-    "tila": "tulossa",
-    "tulos": null,
-    "lisa": ""
-   },
-   {
-    "laji": "NHL",
-    "alku": "2026-12-27T00:00:00Z",
-    "koti": "Buffalo Sabres",
-    "vieras": "New Jersey Devils",
-    "kotiLyh": "BUF",
-    "vierasLyh": "NJD",
-    "tila": "tulossa",
-    "tulos": null,
-    "lisa": ""
-   },
-   {
-    "laji": "NHL",
-    "alku": "2026-12-27T00:00:00Z",
+    "alku": "2026-12-30T00:00:00Z",
     "koti": "Montréal Canadiens",
-    "vieras": "Toronto Maple Leafs",
-    "kotiLyh": "MTL",
-    "vierasLyh": "TOR",
-    "tila": "tulossa",
-    "tulos": null,
-    "lisa": ""
-   },
-   {
-    "laji": "NHL",
-    "alku": "2026-12-27T00:00:00Z",
-    "koti": "Carolina Hurricanes",
-    "vieras": "Pittsburgh Penguins",
-    "kotiLyh": "CAR",
-    "vierasLyh": "PIT",
-    "tila": "tulossa",
-    "tulos": null,
-    "lisa": ""
-   },
-   {
-    "laji": "NHL",
-    "alku": "2026-12-27T00:00:00Z",
-    "koti": "Nashville Predators",
-    "vieras": "Detroit Red Wings",
-    "kotiLyh": "NSH",
-    "vierasLyh": "DET",
-    "tila": "tulossa",
-    "tulos": null,
-    "lisa": ""
-   },
-   {
-    "laji": "NHL",
-    "alku": "2026-12-27T00:00:00Z",
-    "koti": "Minnesota Wild",
-    "vieras": "Winnipeg Jets",
-    "kotiLyh": "MIN",
-    "vierasLyh": "WPG",
-    "tila": "tulossa",
-    "tulos": null,
-    "lisa": ""
-   },
-   {
-    "laji": "NHL",
-    "alku": "2026-12-27T01:00:00Z",
-    "koti": "Washington Capitals",
     "vieras": "Columbus Blue Jackets",
-    "kotiLyh": "WSH",
+    "kotiLyh": "MTL",
     "vierasLyh": "CBJ",
     "tila": "tulossa",
     "tulos": null,
@@ -1622,42 +900,169 @@
    },
    {
     "laji": "NHL",
-    "alku": "2026-12-27T03:00:00Z",
-    "koti": "Calgary Flames",
-    "vieras": "Vancouver Canucks",
-    "kotiLyh": "CGY",
-    "vierasLyh": "VAN",
+    "alku": "2026-12-30T00:00:00Z",
+    "koti": "Ottawa Senators",
+    "vieras": "Dallas Stars",
+    "kotiLyh": "OTT",
+    "vierasLyh": "DAL",
     "tila": "tulossa",
     "tulos": null,
     "lisa": ""
    },
    {
     "laji": "NHL",
-    "alku": "2026-12-27T03:00:00Z",
-    "koti": "Los Angeles Kings",
-    "vieras": "Utah Mammoth",
-    "kotiLyh": "LAK",
-    "vierasLyh": "UTA",
+    "alku": "2026-12-30T00:00:00Z",
+    "koti": "Tampa Bay Lightning",
+    "vieras": "Nashville Predators",
+    "kotiLyh": "TBL",
+    "vierasLyh": "NSH",
     "tila": "tulossa",
     "tulos": null,
     "lisa": ""
    },
    {
     "laji": "NHL",
-    "alku": "2026-12-27T03:00:00Z",
-    "koti": "San Jose Sharks",
+    "alku": "2026-12-30T00:00:00Z",
+    "koti": "New York Rangers",
+    "vieras": "Detroit Red Wings",
+    "kotiLyh": "NYR",
+    "vierasLyh": "DET",
+    "tila": "tulossa",
+    "tulos": null,
+    "lisa": ""
+   },
+   {
+    "laji": "NHL",
+    "alku": "2026-12-30T00:00:00Z",
+    "koti": "Pittsburgh Penguins",
+    "vieras": "Carolina Hurricanes",
+    "kotiLyh": "PIT",
+    "vierasLyh": "CAR",
+    "tila": "tulossa",
+    "tulos": null,
+    "lisa": ""
+   },
+   {
+    "laji": "NHL",
+    "alku": "2026-12-30T01:00:00Z",
+    "koti": "Chicago Blackhawks",
     "vieras": "Vegas Golden Knights",
-    "kotiLyh": "SJS",
+    "kotiLyh": "CHI",
     "vierasLyh": "VGK",
     "tila": "tulossa",
     "tulos": null,
     "lisa": ""
    },
    {
+    "laji": "NHL",
+    "alku": "2026-12-30T01:00:00Z",
+    "koti": "Calgary Flames",
+    "vieras": "San Jose Sharks",
+    "kotiLyh": "CGY",
+    "vierasLyh": "SJS",
+    "tila": "tulossa",
+    "tulos": null,
+    "lisa": ""
+   },
+   {
+    "laji": "NHL",
+    "alku": "2026-12-30T02:00:00Z",
+    "koti": "Colorado Avalanche",
+    "vieras": "St. Louis Blues",
+    "kotiLyh": "COL",
+    "vierasLyh": "STL",
+    "tila": "tulossa",
+    "tulos": null,
+    "lisa": ""
+   },
+   {
+    "laji": "NHL",
+    "alku": "2026-12-30T02:00:00Z",
+    "koti": "Utah Mammoth",
+    "vieras": "New Jersey Devils",
+    "kotiLyh": "UTA",
+    "vierasLyh": "NJD",
+    "tila": "tulossa",
+    "tulos": null,
+    "lisa": ""
+   },
+   {
+    "laji": "NHL",
+    "alku": "2026-12-30T02:40:00Z",
+    "koti": "Seattle Kraken",
+    "vieras": "Philadelphia Flyers",
+    "kotiLyh": "SEA",
+    "vierasLyh": "PHI",
+    "tila": "tulossa",
+    "tulos": null,
+    "lisa": ""
+   },
+   {
+    "laji": "NHL",
+    "alku": "2026-12-30T03:00:00Z",
+    "koti": "Anaheim Ducks",
+    "vieras": "Toronto Maple Leafs",
+    "kotiLyh": "ANA",
+    "vierasLyh": "TOR",
+    "tila": "tulossa",
+    "tulos": null,
+    "lisa": ""
+   },
+   {
+    "laji": "Liiga",
+    "alku": "2026-12-30T16:30:00Z",
+    "koti": "JYP",
+    "vieras": "Sport",
+    "tila": "tulossa",
+    "tulos": null,
+    "lisa": "",
+    "sarja": ""
+   },
+   {
+    "laji": "Liiga",
+    "alku": "2026-12-30T16:30:00Z",
+    "koti": "KooKoo",
+    "vieras": "Jokerit",
+    "tila": "tulossa",
+    "tulos": null,
+    "lisa": "",
+    "sarja": ""
+   },
+   {
+    "laji": "Liiga",
+    "alku": "2026-12-30T16:30:00Z",
+    "koti": "Kärpät",
+    "vieras": "Tappara",
+    "tila": "tulossa",
+    "tulos": null,
+    "lisa": "",
+    "sarja": ""
+   },
+   {
+    "laji": "Liiga",
+    "alku": "2026-12-30T16:30:00Z",
+    "koti": "SaiPa",
+    "vieras": "Lukko",
+    "tila": "tulossa",
+    "tulos": null,
+    "lisa": "",
+    "sarja": ""
+   },
+   {
+    "laji": "Liiga",
+    "alku": "2026-12-30T16:30:00Z",
+    "koti": "TPS",
+    "vieras": "HPK",
+    "tila": "tulossa",
+    "tulos": null,
+    "lisa": "",
+    "sarja": ""
+   },
+   {
     "laji": "Valioliiga",
-    "alku": "2026-12-27T14:00:00Z",
+    "alku": "2026-12-30T19:30:00Z",
     "koti": "Coventry City",
-    "vieras": "Chelsea",
+    "vieras": "Brentford",
     "tila": "tulossa",
     "tulos": null,
     "lisa": "",
@@ -1665,8 +1070,38 @@
    },
    {
     "laji": "Valioliiga",
-    "alku": "2026-12-27T16:30:00Z",
+    "alku": "2026-12-30T19:30:00Z",
+    "koti": "Crystal Palace",
+    "vieras": "Bournemouth",
+    "tila": "tulossa",
+    "tulos": null,
+    "lisa": "",
+    "aikaAuki": false
+   },
+   {
+    "laji": "Valioliiga",
+    "alku": "2026-12-30T19:30:00Z",
+    "koti": "Fulham",
+    "vieras": "Arsenal",
+    "tila": "tulossa",
+    "tulos": null,
+    "lisa": "",
+    "aikaAuki": false
+   },
+   {
+    "laji": "Valioliiga",
+    "alku": "2026-12-30T19:30:00Z",
     "koti": "Man Utd",
+    "vieras": "Sunderland",
+    "tila": "tulossa",
+    "tulos": null,
+    "lisa": "",
+    "aikaAuki": false
+   },
+   {
+    "laji": "Valioliiga",
+    "alku": "2026-12-30T19:30:00Z",
+    "koti": "Newcastle",
     "vieras": "Nott'm Forest",
     "tila": "tulossa",
     "tulos": null,
@@ -1675,9 +1110,19 @@
    },
    {
     "laji": "Valioliiga",
-    "alku": "2026-12-27T19:00:00Z",
-    "koti": "Crystal Palace",
-    "vieras": "Arsenal",
+    "alku": "2026-12-30T20:15:00Z",
+    "koti": "Aston Villa",
+    "vieras": "Liverpool",
+    "tila": "tulossa",
+    "tulos": null,
+    "lisa": "",
+    "aikaAuki": false
+   },
+   {
+    "laji": "Valioliiga",
+    "alku": "2026-12-30T20:15:00Z",
+    "koti": "Ipswich Town",
+    "vieras": "Chelsea",
     "tila": "tulossa",
     "tulos": null,
     "lisa": "",
@@ -1685,11 +1130,543 @@
    },
    {
     "laji": "NHL",
-    "alku": "2026-12-27T20:00:00Z",
+    "alku": "2026-12-30T21:00:00Z",
+    "koti": "New York Islanders",
+    "vieras": "Washington Capitals",
+    "kotiLyh": "NYI",
+    "vierasLyh": "WSH",
+    "tila": "tulossa",
+    "tulos": null,
+    "lisa": ""
+   },
+   {
+    "laji": "NHL",
+    "alku": "2026-12-31T00:00:00Z",
+    "koti": "Florida Panthers",
+    "vieras": "Buffalo Sabres",
+    "kotiLyh": "FLA",
+    "vierasLyh": "BUF",
+    "tila": "tulossa",
+    "tulos": null,
+    "lisa": ""
+   },
+   {
+    "laji": "NHL",
+    "alku": "2026-12-31T00:30:00Z",
+    "koti": "Boston Bruins",
+    "vieras": "Edmonton Oilers",
+    "kotiLyh": "BOS",
+    "vierasLyh": "EDM",
+    "tila": "tulossa",
+    "tulos": null,
+    "lisa": ""
+   },
+   {
+    "laji": "NHL",
+    "alku": "2026-12-31T02:30:00Z",
+    "koti": "Vancouver Canucks",
+    "vieras": "Seattle Kraken",
+    "kotiLyh": "VAN",
+    "vierasLyh": "SEA",
+    "tila": "tulossa",
+    "tulos": null,
+    "lisa": ""
+   },
+   {
+    "laji": "NHL",
+    "alku": "2026-12-31T03:00:00Z",
+    "koti": "Los Angeles Kings",
+    "vieras": "Toronto Maple Leafs",
+    "kotiLyh": "LAK",
+    "vierasLyh": "TOR",
+    "tila": "tulossa",
+    "tulos": null,
+    "lisa": ""
+   },
+   {
+    "laji": "NHL",
+    "alku": "2026-12-31T19:00:00Z",
+    "koti": "Ottawa Senators",
+    "vieras": "Pittsburgh Penguins",
+    "kotiLyh": "OTT",
+    "vierasLyh": "PIT",
+    "tila": "tulossa",
+    "tulos": null,
+    "lisa": ""
+   },
+   {
+    "laji": "NHL",
+    "alku": "2026-12-31T19:00:00Z",
+    "koti": "Detroit Red Wings",
+    "vieras": "Carolina Hurricanes",
+    "kotiLyh": "DET",
+    "vierasLyh": "CAR",
+    "tila": "tulossa",
+    "tulos": null,
+    "lisa": ""
+   },
+   {
+    "laji": "NHL",
+    "alku": "2026-12-31T19:00:00Z",
+    "koti": "Tampa Bay Lightning",
+    "vieras": "Montréal Canadiens",
+    "kotiLyh": "TBL",
+    "vierasLyh": "MTL",
+    "tila": "tulossa",
+    "tulos": null,
+    "lisa": ""
+   },
+   {
+    "laji": "NHL",
+    "alku": "2026-12-31T19:00:00Z",
+    "koti": "Columbus Blue Jackets",
+    "vieras": "Washington Capitals",
+    "kotiLyh": "CBJ",
+    "vierasLyh": "WSH",
+    "tila": "tulossa",
+    "tulos": null,
+    "lisa": ""
+   },
+   {
+    "laji": "NHL",
+    "alku": "2026-12-31T20:00:00Z",
+    "koti": "Vegas Golden Knights",
+    "vieras": "St. Louis Blues",
+    "kotiLyh": "VGK",
+    "vierasLyh": "STL",
+    "tila": "tulossa",
+    "tulos": null,
+    "lisa": ""
+   },
+   {
+    "laji": "NHL",
+    "alku": "2026-12-31T23:00:00Z",
+    "koti": "Utah Mammoth",
+    "vieras": "Colorado Avalanche",
+    "kotiLyh": "UTA",
+    "vierasLyh": "COL",
+    "tila": "tulossa",
+    "tulos": null,
+    "lisa": ""
+   },
+   {
+    "laji": "NHL",
+    "alku": "2027-01-01T01:00:00Z",
+    "koti": "Calgary Flames",
+    "vieras": "Winnipeg Jets",
+    "kotiLyh": "CGY",
+    "vierasLyh": "WPG",
+    "tila": "tulossa",
+    "tulos": null,
+    "lisa": ""
+   },
+   {
+    "laji": "NHL",
+    "alku": "2027-01-01T02:00:00Z",
+    "koti": "Dallas Stars",
+    "vieras": "New York Rangers",
+    "kotiLyh": "DAL",
+    "vierasLyh": "NYR",
+    "tila": "tulossa",
+    "tulos": null,
+    "lisa": ""
+   },
+   {
+    "laji": "NHL",
+    "alku": "2027-01-01T19:00:00Z",
+    "koti": "Nashville Predators",
+    "vieras": "Florida Panthers",
+    "kotiLyh": "NSH",
+    "vierasLyh": "FLA",
+    "tila": "tulossa",
+    "tulos": null,
+    "lisa": ""
+   },
+   {
+    "laji": "NHL",
+    "alku": "2027-01-01T20:00:00Z",
     "koti": "Chicago Blackhawks",
-    "vieras": "Philadelphia Flyers",
+    "vieras": "Boston Bruins",
     "kotiLyh": "CHI",
+    "vierasLyh": "BOS",
+    "tila": "tulossa",
+    "tulos": null,
+    "lisa": ""
+   },
+   {
+    "laji": "Valioliiga",
+    "alku": "2027-01-01T20:00:00Z",
+    "koti": "Leeds",
+    "vieras": "Everton",
+    "tila": "tulossa",
+    "tulos": null,
+    "lisa": "",
+    "aikaAuki": false
+   },
+   {
+    "laji": "NHL",
+    "alku": "2027-01-01T21:00:00Z",
+    "koti": "Anaheim Ducks",
+    "vieras": "New Jersey Devils",
+    "kotiLyh": "ANA",
+    "vierasLyh": "NJD",
+    "tila": "tulossa",
+    "tulos": null,
+    "lisa": ""
+   },
+   {
+    "laji": "NHL",
+    "alku": "2027-01-01T21:00:00Z",
+    "koti": "San Jose Sharks",
+    "vieras": "Philadelphia Flyers",
+    "kotiLyh": "SJS",
     "vierasLyh": "PHI",
+    "tila": "tulossa",
+    "tulos": null,
+    "lisa": ""
+   },
+   {
+    "laji": "NHL",
+    "alku": "2027-01-01T23:00:00Z",
+    "koti": "Pittsburgh Penguins",
+    "vieras": "Minnesota Wild",
+    "kotiLyh": "PIT",
+    "vierasLyh": "MIN",
+    "tila": "tulossa",
+    "tulos": null,
+    "lisa": ""
+   },
+   {
+    "laji": "Valioliiga",
+    "alku": "2027-01-02T12:30:00Z",
+    "koti": "Brighton",
+    "vieras": "Man Utd",
+    "tila": "tulossa",
+    "tulos": null,
+    "lisa": "",
+    "aikaAuki": false
+   },
+   {
+    "laji": "Liiga",
+    "alku": "2027-01-02T14:00:00Z",
+    "koti": "HIFK",
+    "vieras": "Tappara",
+    "tila": "tulossa",
+    "tulos": null,
+    "lisa": "",
+    "sarja": ""
+   },
+   {
+    "laji": "Liiga",
+    "alku": "2027-01-02T15:00:00Z",
+    "koti": "Ilves",
+    "vieras": "TPS",
+    "tila": "tulossa",
+    "tulos": null,
+    "lisa": "",
+    "sarja": ""
+   },
+   {
+    "laji": "Liiga",
+    "alku": "2027-01-02T15:00:00Z",
+    "koti": "K-Espoo",
+    "vieras": "JYP",
+    "tila": "tulossa",
+    "tulos": null,
+    "lisa": "",
+    "sarja": ""
+   },
+   {
+    "laji": "Liiga",
+    "alku": "2027-01-02T15:00:00Z",
+    "koti": "Kärpät",
+    "vieras": "HPK",
+    "tila": "tulossa",
+    "tulos": null,
+    "lisa": "",
+    "sarja": ""
+   },
+   {
+    "laji": "Liiga",
+    "alku": "2027-01-02T15:00:00Z",
+    "koti": "Lukko",
+    "vieras": "KooKoo",
+    "tila": "tulossa",
+    "tulos": null,
+    "lisa": "",
+    "sarja": ""
+   },
+   {
+    "laji": "Liiga",
+    "alku": "2027-01-02T15:00:00Z",
+    "koti": "Pelicans",
+    "vieras": "Jukurit",
+    "tila": "tulossa",
+    "tulos": null,
+    "lisa": "",
+    "sarja": ""
+   },
+   {
+    "laji": "Liiga",
+    "alku": "2027-01-02T15:00:00Z",
+    "koti": "Ässät",
+    "vieras": "Sport",
+    "tila": "tulossa",
+    "tulos": null,
+    "lisa": "",
+    "sarja": ""
+   },
+   {
+    "laji": "Liiga",
+    "alku": "2027-01-02T15:00:00Z",
+    "koti": "Jokerit",
+    "vieras": "KalPa",
+    "tila": "tulossa",
+    "tulos": null,
+    "lisa": "",
+    "sarja": ""
+   },
+   {
+    "laji": "Valioliiga",
+    "alku": "2027-01-02T15:00:00Z",
+    "koti": "Arsenal",
+    "vieras": "Ipswich Town",
+    "tila": "tulossa",
+    "tulos": null,
+    "lisa": "",
+    "aikaAuki": false
+   },
+   {
+    "laji": "Valioliiga",
+    "alku": "2027-01-02T15:00:00Z",
+    "koti": "Brentford",
+    "vieras": "Crystal Palace",
+    "tila": "tulossa",
+    "tulos": null,
+    "lisa": "",
+    "aikaAuki": false
+   },
+   {
+    "laji": "Valioliiga",
+    "alku": "2027-01-02T15:00:00Z",
+    "koti": "Liverpool",
+    "vieras": "Coventry City",
+    "tila": "tulossa",
+    "tulos": null,
+    "lisa": "",
+    "aikaAuki": false
+   },
+   {
+    "laji": "Valioliiga",
+    "alku": "2027-01-02T15:00:00Z",
+    "koti": "Nott'm Forest",
+    "vieras": "Fulham",
+    "tila": "tulossa",
+    "tulos": null,
+    "lisa": "",
+    "aikaAuki": false
+   },
+   {
+    "laji": "Valioliiga",
+    "alku": "2027-01-02T15:00:00Z",
+    "koti": "Sunderland",
+    "vieras": "Hull City",
+    "tila": "tulossa",
+    "tulos": null,
+    "lisa": "",
+    "aikaAuki": false
+   },
+   {
+    "laji": "Valioliiga",
+    "alku": "2027-01-02T17:30:00Z",
+    "koti": "Bournemouth",
+    "vieras": "Aston Villa",
+    "tila": "tulossa",
+    "tulos": null,
+    "lisa": "",
+    "aikaAuki": false
+   },
+   {
+    "laji": "NHL",
+    "alku": "2027-01-02T18:00:00Z",
+    "koti": "Florida Panthers",
+    "vieras": "Montréal Canadiens",
+    "kotiLyh": "FLA",
+    "vierasLyh": "MTL",
+    "tila": "tulossa",
+    "tulos": null,
+    "lisa": ""
+   },
+   {
+    "laji": "NHL",
+    "alku": "2027-01-02T20:30:00Z",
+    "koti": "Detroit Red Wings",
+    "vieras": "Edmonton Oilers",
+    "kotiLyh": "DET",
+    "vierasLyh": "EDM",
+    "tila": "tulossa",
+    "tulos": null,
+    "lisa": ""
+   },
+   {
+    "laji": "NHL",
+    "alku": "2027-01-03T00:00:00Z",
+    "koti": "Tampa Bay Lightning",
+    "vieras": "Buffalo Sabres",
+    "kotiLyh": "TBL",
+    "vierasLyh": "BUF",
+    "tila": "tulossa",
+    "tulos": null,
+    "lisa": ""
+   },
+   {
+    "laji": "NHL",
+    "alku": "2027-01-03T00:00:00Z",
+    "koti": "Washington Capitals",
+    "vieras": "Ottawa Senators",
+    "kotiLyh": "WSH",
+    "vierasLyh": "OTT",
+    "tila": "tulossa",
+    "tulos": null,
+    "lisa": ""
+   },
+   {
+    "laji": "NHL",
+    "alku": "2027-01-03T00:00:00Z",
+    "koti": "Carolina Hurricanes",
+    "vieras": "Nashville Predators",
+    "kotiLyh": "CAR",
+    "vierasLyh": "NSH",
+    "tila": "tulossa",
+    "tulos": null,
+    "lisa": ""
+   },
+   {
+    "laji": "NHL",
+    "alku": "2027-01-03T00:00:00Z",
+    "koti": "Columbus Blue Jackets",
+    "vieras": "Boston Bruins",
+    "kotiLyh": "CBJ",
+    "vierasLyh": "BOS",
+    "tila": "tulossa",
+    "tulos": null,
+    "lisa": ""
+   },
+   {
+    "laji": "NHL",
+    "alku": "2027-01-03T00:00:00Z",
+    "koti": "Minnesota Wild",
+    "vieras": "St. Louis Blues",
+    "kotiLyh": "MIN",
+    "vierasLyh": "STL",
+    "tila": "tulossa",
+    "tulos": null,
+    "lisa": ""
+   },
+   {
+    "laji": "NHL",
+    "alku": "2027-01-03T00:00:00Z",
+    "koti": "Winnipeg Jets",
+    "vieras": "Calgary Flames",
+    "kotiLyh": "WPG",
+    "vierasLyh": "CGY",
+    "tila": "tulossa",
+    "tulos": null,
+    "lisa": ""
+   },
+   {
+    "laji": "NHL",
+    "alku": "2027-01-03T00:00:00Z",
+    "koti": "San Jose Sharks",
+    "vieras": "Toronto Maple Leafs",
+    "kotiLyh": "SJS",
+    "vierasLyh": "TOR",
+    "tila": "tulossa",
+    "tulos": null,
+    "lisa": ""
+   },
+   {
+    "laji": "NHL",
+    "alku": "2027-01-03T01:00:00Z",
+    "koti": "Dallas Stars",
+    "vieras": "Chicago Blackhawks",
+    "kotiLyh": "DAL",
+    "vierasLyh": "CHI",
+    "tila": "tulossa",
+    "tulos": null,
+    "lisa": ""
+   },
+   {
+    "laji": "NHL",
+    "alku": "2027-01-03T02:00:00Z",
+    "koti": "Los Angeles Kings",
+    "vieras": "New Jersey Devils",
+    "kotiLyh": "LAK",
+    "vierasLyh": "NJD",
+    "tila": "tulossa",
+    "tulos": null,
+    "lisa": ""
+   },
+   {
+    "laji": "NHL",
+    "alku": "2027-01-03T03:00:00Z",
+    "koti": "Utah Mammoth",
+    "vieras": "Vancouver Canucks",
+    "kotiLyh": "UTA",
+    "vierasLyh": "VAN",
+    "tila": "tulossa",
+    "tulos": null,
+    "lisa": ""
+   },
+   {
+    "laji": "NHL",
+    "alku": "2027-01-03T03:00:00Z",
+    "koti": "Vegas Golden Knights",
+    "vieras": "Colorado Avalanche",
+    "kotiLyh": "VGK",
+    "vierasLyh": "COL",
+    "tila": "tulossa",
+    "tulos": null,
+    "lisa": ""
+   },
+   {
+    "laji": "NHL",
+    "alku": "2027-01-03T03:00:00Z",
+    "koti": "Seattle Kraken",
+    "vieras": "New York Islanders",
+    "kotiLyh": "SEA",
+    "vierasLyh": "NYI",
+    "tila": "tulossa",
+    "tulos": null,
+    "lisa": ""
+   },
+   {
+    "laji": "Valioliiga",
+    "alku": "2027-01-03T14:00:00Z",
+    "koti": "Chelsea",
+    "vieras": "Newcastle",
+    "tila": "tulossa",
+    "tulos": null,
+    "lisa": "",
+    "aikaAuki": false
+   },
+   {
+    "laji": "Valioliiga",
+    "alku": "2027-01-03T16:30:00Z",
+    "koti": "Man City",
+    "vieras": "Spurs",
+    "tila": "tulossa",
+    "tulos": null,
+    "lisa": "",
+    "aikaAuki": false
+   },
+   {
+    "laji": "NHL",
+    "alku": "2027-01-03T20:00:00Z",
+    "koti": "Pittsburgh Penguins",
+    "vieras": "Edmonton Oilers",
+    "kotiLyh": "PIT",
+    "vierasLyh": "EDM",
     "tila": "tulossa",
     "tulos": null,
     "lisa": ""
@@ -1697,5 +1674,5 @@
   ],
   "virheet": {}
  },
- "paivitetty": "2026-12-20T13:12:20Z"
+ "paivitetty": "2026-12-21T00:40:31Z"
 }
