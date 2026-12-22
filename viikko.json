@@ -108,10 +108,10 @@
    "alku": "2026-12-21T16:00:00Z",
    "koti": "TPS",
    "vieras": "Kärpät",
-   "tila": "kaynnissa",
+   "tila": "paattynyt",
    "tulos": [
-    0,
-    0
+    1,
+    3
    ],
    "lisa": "",
    "sarja": ""
@@ -121,12 +121,12 @@
    "alku": "2026-12-21T16:30:00Z",
    "koti": "Sport",
    "vieras": "Tappara",
-   "tila": "kaynnissa",
+   "tila": "paattynyt",
    "tulos": [
-    2,
-    0
+    3,
+    2
    ],
-   "lisa": "",
+   "lisa": "ja",
    "sarja": ""
   },
   {
@@ -136,8 +136,11 @@
    "vieras": "Washington Capitals",
    "kotiLyh": "TOR",
    "vierasLyh": "WSH",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    0,
+    3
+   ],
    "lisa": ""
   },
   {
@@ -145,8 +148,11 @@
    "alku": "2026-12-21T20:00:00Z",
    "koti": "Chelsea",
    "vieras": "Aston Villa",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    0,
+    2
+   ],
    "lisa": "",
    "aikaAuki": false
   },
@@ -157,8 +163,11 @@
    "vieras": "St. Louis Blues",
    "kotiLyh": "FLA",
    "vierasLyh": "STL",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    5,
+    7
+   ],
    "lisa": ""
   },
   {
@@ -168,9 +177,12 @@
    "vieras": "Columbus Blue Jackets",
    "kotiLyh": "PHI",
    "vierasLyh": "CBJ",
-   "tila": "tulossa",
-   "tulos": null,
-   "lisa": ""
+   "tila": "paattynyt",
+   "tulos": [
+    3,
+    4
+   ],
+   "lisa": "ja"
   },
   {
    "laji": "NHL",
@@ -179,8 +191,11 @@
    "vieras": "Utah Mammoth",
    "kotiLyh": "VAN",
    "vierasLyh": "UTA",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "kaynnissa",
+   "tulos": [
+    1,
+    0
+   ],
    "lisa": ""
   },
   {
@@ -1686,5 +1701,5 @@
   ],
   "virheet": {}
  },
- "paivitetty": "2026-12-21T16:48:44Z"
+ "paivitetty": "2026-12-22T02:50:35Z"
 }
