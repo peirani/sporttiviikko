@@ -191,10 +191,10 @@
    "vieras": "Utah Mammoth",
    "kotiLyh": "VAN",
    "vierasLyh": "UTA",
-   "tila": "kaynnissa",
+   "tila": "paattynyt",
    "tulos": [
-    1,
-    0
+    5,
+    1
    ],
    "lisa": ""
   },
@@ -205,8 +205,11 @@
    "vieras": "Carolina Hurricanes",
    "kotiLyh": "VGK",
    "vierasLyh": "CAR",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    4,
+    1
+   ],
    "lisa": ""
   },
   {
@@ -1701,5 +1704,5 @@
   ],
   "virheet": {}
  },
- "paivitetty": "2026-12-22T02:50:35Z"
+ "paivitetty": "2026-12-22T14:56:05Z"
 }
