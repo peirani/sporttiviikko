@@ -219,8 +219,11 @@
    "vieras": "St. Louis Blues",
    "kotiLyh": "TBL",
    "vierasLyh": "STL",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "kaynnissa",
+   "tulos": [
+    0,
+    1
+   ],
    "lisa": ""
   },
   {
@@ -230,8 +233,11 @@
    "vieras": "Boston Bruins",
    "kotiLyh": "NYI",
    "vierasLyh": "BOS",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "kaynnissa",
+   "tulos": [
+    3,
+    1
+   ],
    "lisa": ""
   },
   {
@@ -241,8 +247,11 @@
    "vieras": "New Jersey Devils",
    "kotiLyh": "NYR",
    "vierasLyh": "NJD",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "kaynnissa",
+   "tulos": [
+    3,
+    1
+   ],
    "lisa": ""
   },
   {
@@ -252,8 +261,11 @@
    "vieras": "Buffalo Sabres",
    "kotiLyh": "PIT",
    "vierasLyh": "BUF",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "kaynnissa",
+   "tulos": [
+    3,
+    2
+   ],
    "lisa": ""
   },
   {
@@ -263,8 +275,11 @@
    "vieras": "Montréal Canadiens",
    "kotiLyh": "CBJ",
    "vierasLyh": "MTL",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "kaynnissa",
+   "tulos": [
+    3,
+    2
+   ],
    "lisa": ""
   },
   {
@@ -274,8 +289,11 @@
    "vieras": "Toronto Maple Leafs",
    "kotiLyh": "DET",
    "vierasLyh": "TOR",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "kaynnissa",
+   "tulos": [
+    3,
+    1
+   ],
    "lisa": ""
   },
   {
@@ -285,8 +303,11 @@
    "vieras": "Winnipeg Jets",
    "kotiLyh": "NSH",
    "vierasLyh": "WPG",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "kaynnissa",
+   "tulos": [
+    0,
+    1
+   ],
    "lisa": ""
   },
   {
@@ -296,8 +317,11 @@
    "vieras": "Calgary Flames",
    "kotiLyh": "DAL",
    "vierasLyh": "CGY",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "kaynnissa",
+   "tulos": [
+    2,
+    0
+   ],
    "lisa": ""
   },
   {
@@ -307,8 +331,11 @@
    "vieras": "Los Angeles Kings",
    "kotiLyh": "MIN",
    "vierasLyh": "LAK",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "kaynnissa",
+   "tulos": [
+    2,
+    3
+   ],
    "lisa": ""
   },
   {
@@ -1704,5 +1731,5 @@
   ],
   "virheet": {}
  },
- "paivitetty": "2026-12-22T14:56:05Z"
+ "paivitetty": "2026-12-23T01:40:44Z"
 }
