@@ -371,8 +371,11 @@
    "alku": "2026-12-26T12:30:00Z",
    "koti": "Aston Villa",
    "vieras": "Leeds",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "kaynnissa",
+   "tulos": [
+    2,
+    0
+   ],
    "lisa": "",
    "aikaAuki": false
   },
@@ -1737,5 +1740,5 @@
   ],
   "virheet": {}
  },
- "paivitetty": "2026-12-26T01:36:29Z"
+ "paivitetty": "2026-12-26T14:06:04Z"
 }
