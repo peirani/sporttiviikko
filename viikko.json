@@ -568,9 +568,9 @@
    "vieras": "Tampa Bay Lightning",
    "kotiLyh": "FLA",
    "vierasLyh": "TBL",
-   "tila": "kaynnissa",
+   "tila": "paattynyt",
    "tulos": [
-    3,
+    4,
     1
    ],
    "lisa": ""
@@ -582,10 +582,10 @@
    "vieras": "New York Islanders",
    "kotiLyh": "BOS",
    "vierasLyh": "NYI",
-   "tila": "kaynnissa",
+   "tila": "paattynyt",
    "tulos": [
-    2,
-    1
+    5,
+    2
    ],
    "lisa": ""
   },
@@ -596,10 +596,10 @@
    "vieras": "New Jersey Devils",
    "kotiLyh": "BUF",
    "vierasLyh": "NJD",
-   "tila": "kaynnissa",
+   "tila": "paattynyt",
    "tulos": [
-    2,
-    0
+    5,
+    1
    ],
    "lisa": ""
   },
@@ -610,12 +610,12 @@
    "vieras": "Toronto Maple Leafs",
    "kotiLyh": "MTL",
    "vierasLyh": "TOR",
-   "tila": "kaynnissa",
+   "tila": "paattynyt",
    "tulos": [
-    1,
-    1
+    3,
+    2
    ],
-   "lisa": ""
+   "lisa": "ja"
   },
   {
    "laji": "NHL",
@@ -624,10 +624,10 @@
    "vieras": "Pittsburgh Penguins",
    "kotiLyh": "CAR",
    "vierasLyh": "PIT",
-   "tila": "kaynnissa",
+   "tila": "paattynyt",
    "tulos": [
-    1,
-    1
+    8,
+    2
    ],
    "lisa": ""
   },
@@ -638,10 +638,10 @@
    "vieras": "Detroit Red Wings",
    "kotiLyh": "NSH",
    "vierasLyh": "DET",
-   "tila": "kaynnissa",
+   "tila": "paattynyt",
    "tulos": [
-    0,
-    0
+    3,
+    1
    ],
    "lisa": ""
   },
@@ -652,10 +652,10 @@
    "vieras": "Winnipeg Jets",
    "kotiLyh": "MIN",
    "vierasLyh": "WPG",
-   "tila": "kaynnissa",
+   "tila": "paattynyt",
    "tulos": [
-    0,
-    2
+    2,
+    3
    ],
    "lisa": ""
   },
@@ -666,8 +666,11 @@
    "vieras": "Columbus Blue Jackets",
    "kotiLyh": "WSH",
    "vierasLyh": "CBJ",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    6,
+    4
+   ],
    "lisa": ""
   },
   {
@@ -677,8 +680,11 @@
    "vieras": "Vancouver Canucks",
    "kotiLyh": "CGY",
    "vierasLyh": "VAN",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    2,
+    1
+   ],
    "lisa": ""
   },
   {
@@ -688,8 +694,11 @@
    "vieras": "Utah Mammoth",
    "kotiLyh": "LAK",
    "vierasLyh": "UTA",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    4,
+    0
+   ],
    "lisa": ""
   },
   {
@@ -699,17 +708,23 @@
    "vieras": "Vegas Golden Knights",
    "kotiLyh": "SJS",
    "vierasLyh": "VGK",
-   "tila": "tulossa",
-   "tulos": null,
-   "lisa": ""
+   "tila": "paattynyt",
+   "tulos": [
+    4,
+    3
+   ],
+   "lisa": "vl"
   },
   {
    "laji": "Valioliiga",
    "alku": "2026-12-27T14:00:00Z",
    "koti": "Coventry City",
    "vieras": "Chelsea",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "kaynnissa",
+   "tulos": [
+    0,
+    1
+   ],
    "lisa": "",
    "aikaAuki": false
   },
@@ -1803,5 +1818,5 @@
   ],
   "virheet": {}
  },
- "paivitetty": "2026-12-27T01:00:24Z"
+ "paivitetty": "2026-12-27T14:27:29Z"
 }
