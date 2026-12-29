@@ -245,10 +245,10 @@
    "vieras": "Los Angeles Kings",
    "kotiLyh": "VAN",
    "vierasLyh": "LAK",
-   "tila": "kaynnissa",
+   "tila": "paattynyt",
    "tulos": [
     2,
-    1
+    3
    ],
    "lisa": ""
   },
@@ -257,8 +257,11 @@
    "alku": "2026-12-29T15:30:00Z",
    "koti": "Ässät",
    "vieras": "Jukurit",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "kaynnissa",
+   "tulos": [
+    0,
+    0
+   ],
    "lisa": "",
    "sarja": ""
   },
@@ -2041,5 +2044,5 @@
   ],
   "virheet": {}
  },
- "paivitetty": "2026-12-29T03:57:23Z"
+ "paivitetty": "2026-12-29T15:43:50Z"
 }
