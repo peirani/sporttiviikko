@@ -800,9 +800,9 @@
    "vieras": "Colorado Avalanche",
    "kotiLyh": "UTA",
    "vierasLyh": "COL",
-   "tila": "kaynnissa",
+   "tila": "paattynyt",
    "tulos": [
-    1,
+    2,
     1
    ],
    "lisa": ""
@@ -814,10 +814,10 @@
    "vieras": "Winnipeg Jets",
    "kotiLyh": "CGY",
    "vierasLyh": "WPG",
-   "tila": "kaynnissa",
+   "tila": "paattynyt",
    "tulos": [
-    2,
-    0
+    5,
+    2
    ],
    "lisa": ""
   },
@@ -828,8 +828,11 @@
    "vieras": "New York Rangers",
    "kotiLyh": "DAL",
    "vierasLyh": "NYR",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    4,
+    5
+   ],
    "lisa": ""
   },
   {
@@ -2167,5 +2170,5 @@
   ],
   "virheet": {}
  },
- "paivitetty": "2027-01-01T02:03:51Z"
+ "paivitetty": "2027-01-01T15:45:31Z"
 }
