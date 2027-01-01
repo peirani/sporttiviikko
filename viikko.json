@@ -730,8 +730,11 @@
    "vieras": "Pittsburgh Penguins",
    "kotiLyh": "OTT",
    "vierasLyh": "PIT",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    6,
+    3
+   ],
    "lisa": ""
   },
   {
@@ -741,8 +744,11 @@
    "vieras": "Carolina Hurricanes",
    "kotiLyh": "DET",
    "vierasLyh": "CAR",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    3,
+    5
+   ],
    "lisa": ""
   },
   {
@@ -752,8 +758,11 @@
    "vieras": "Montréal Canadiens",
    "kotiLyh": "TBL",
    "vierasLyh": "MTL",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    1,
+    4
+   ],
    "lisa": ""
   },
   {
@@ -763,8 +772,11 @@
    "vieras": "Washington Capitals",
    "kotiLyh": "CBJ",
    "vierasLyh": "WSH",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    3,
+    8
+   ],
    "lisa": ""
   },
   {
@@ -774,8 +786,11 @@
    "vieras": "St. Louis Blues",
    "kotiLyh": "VGK",
    "vierasLyh": "STL",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    2,
+    4
+   ],
    "lisa": ""
   },
   {
@@ -785,8 +800,11 @@
    "vieras": "Colorado Avalanche",
    "kotiLyh": "UTA",
    "vierasLyh": "COL",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "kaynnissa",
+   "tulos": [
+    1,
+    1
+   ],
    "lisa": ""
   },
   {
@@ -796,8 +814,11 @@
    "vieras": "Winnipeg Jets",
    "kotiLyh": "CGY",
    "vierasLyh": "WPG",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "kaynnissa",
+   "tulos": [
+    2,
+    0
+   ],
    "lisa": ""
   },
   {
@@ -2146,5 +2167,5 @@
   ],
   "virheet": {}
  },
- "paivitetty": "2026-12-31T15:13:59Z"
+ "paivitetty": "2027-01-01T02:03:51Z"
 }
