@@ -842,9 +842,12 @@
    "vieras": "Florida Panthers",
    "kotiLyh": "NSH",
    "vierasLyh": "FLA",
-   "tila": "tulossa",
-   "tulos": null,
-   "lisa": ""
+   "tila": "paattynyt",
+   "tulos": [
+    4,
+    3
+   ],
+   "lisa": "vl"
   },
   {
    "laji": "NHL",
@@ -853,8 +856,11 @@
    "vieras": "Boston Bruins",
    "kotiLyh": "CHI",
    "vierasLyh": "BOS",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    3,
+    2
+   ],
    "lisa": ""
   },
   {
@@ -862,8 +868,11 @@
    "alku": "2027-01-01T20:00:00Z",
    "koti": "Leeds",
    "vieras": "Everton",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    3,
+    1
+   ],
    "lisa": "",
    "aikaAuki": false
   },
@@ -874,8 +883,11 @@
    "vieras": "New Jersey Devils",
    "kotiLyh": "ANA",
    "vierasLyh": "NJD",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    3,
+    1
+   ],
    "lisa": ""
   },
   {
@@ -885,8 +897,11 @@
    "vieras": "Philadelphia Flyers",
    "kotiLyh": "SJS",
    "vierasLyh": "PHI",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    1,
+    2
+   ],
    "lisa": ""
   },
   {
@@ -896,8 +911,11 @@
    "vieras": "Minnesota Wild",
    "kotiLyh": "PIT",
    "vierasLyh": "MIN",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "paattynyt",
+   "tulos": [
+    2,
+    5
+   ],
    "lisa": ""
   },
   {
@@ -2170,5 +2188,5 @@
   ],
   "virheet": {}
  },
- "paivitetty": "2027-01-01T15:45:31Z"
+ "paivitetty": "2027-01-02T02:10:16Z"
 }
