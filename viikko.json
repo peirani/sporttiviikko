@@ -923,8 +923,11 @@
    "alku": "2027-01-02T12:30:00Z",
    "koti": "Brighton",
    "vieras": "Man Utd",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "kaynnissa",
+   "tulos": [
+    4,
+    2
+   ],
    "lisa": "",
    "aikaAuki": false
   },
@@ -933,8 +936,11 @@
    "alku": "2027-01-02T14:00:00Z",
    "koti": "HIFK",
    "vieras": "Tappara",
-   "tila": "tulossa",
-   "tulos": null,
+   "tila": "kaynnissa",
+   "tulos": [
+    0,
+    0
+   ],
    "lisa": "",
    "sarja": ""
   },
@@ -2188,5 +2194,5 @@
   ],
   "virheet": {}
  },
- "paivitetty": "2027-01-02T02:10:16Z"
+ "paivitetty": "2027-01-02T14:24:12Z"
 }
